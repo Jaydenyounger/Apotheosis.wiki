@@ -4,4 +4,8 @@
 
 ---
 
-We will organize files based on 
+All assets and systems are organized within the Content folder, which serves as the central workspace for the project. Inside this directory, files are grouped by discipline and functionality such as SFX, Game, Proto, Levels, Characters, UI, Music, and Art and Visuals, making it easier to locate and manage content across teams.
+
+Each category is further structured into specialized subfolders such as systems, managers, assets, and development tools, ensuring a clear separation between gameplay logic, supporting systems, and production assets.
+
+This structure is designed to support efficient collaboration, maintain clear separation of concerns, and scale with the project as it grows. By keeping files organized and responsibilities well defined, it also helps minimize merge conflicts and reduces friction during development.
