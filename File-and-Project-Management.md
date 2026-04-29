@@ -12,12 +12,19 @@ This structure is designed to support efficient collaboration, maintain clear se
 
 # Task
 
-## Locating task in GitHub
+**Locating task in GitHub**
+
 <img alt="Task Location" src="https://github.com/user-attachments/assets/622cdc9b-b0b9-45cc-86ba-cda26419c56f" />
+
+Navigate to the GitHub repository, click on the Projects tab, then choose one of the task boards to view its contents.
 
 ---
 
-Locate the GitHub repo, select the Projects option, and then select one of the other taskboards.
+**Task board**
+
+<img width="1912" height="942" alt="Task board" src="https://github.com/user-attachments/assets/ed5691fe-0d25-4f75-8875-331b5773bbd6" />
+
+
 
 # Task Formatting
 
