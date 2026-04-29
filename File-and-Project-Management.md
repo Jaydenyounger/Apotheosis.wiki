@@ -22,7 +22,7 @@ Navigate to the GitHub repository, click on the Projects tab, then choose one of
 
 **Task board**
 
-<img width="1912" height="942" alt="Task board" src="https://github.com/user-attachments/assets/ed5691fe-0d25-4f75-8875-331b5773bbd6" />
+<img alt="Task board" src="https://github.com/user-attachments/assets/ed5691fe-0d25-4f75-8875-331b5773bbd6" />
 
 
 
