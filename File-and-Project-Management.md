@@ -1,6 +1,6 @@
 # File Structure
 
-<img width="1341" height="531" alt="FileStructures" src="https://github.com/user-attachments/assets/18ba5b94-6870-43a9-b20d-20e3b4a5a5d8" />
+<img alt="FileStructures" src="https://github.com/user-attachments/assets/18ba5b94-6870-43a9-b20d-20e3b4a5a5d8" />
 
 ---
 
@@ -13,7 +13,7 @@ This structure is designed to support efficient collaboration, maintain clear se
 # Task
 
 ## Locating task in GitHub
-<img width="1911" height="813" alt="Task Location" src="https://github.com/user-attachments/assets/622cdc9b-b0b9-45cc-86ba-cda26419c56f" />
+<img alt="Task Location" src="https://github.com/user-attachments/assets/622cdc9b-b0b9-45cc-86ba-cda26419c56f" />
 
 ---
 
