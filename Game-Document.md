@@ -20,6 +20,12 @@ Set in 2087 New York, you take the role of an unnamed Private investigator, draw
 
 ---
 
+# Our development goal
+
+To create an offensive shield-centric game where the player is rewarded for timing and proper placement. In tightly interwoven worlds that force the player to think and strategise whether they should play the field and come in guns blazing, or slow down and think without getting spotted.
+
+---
+
 # Setting
 
 A fusion of cyberpunk and Lovecraftian horror, the game centers on a player investigating a hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. This entity exists beyond conventional digital frameworks, something not just programmed, but awakened.
@@ -156,9 +162,4 @@ I want to lean into horror elements that blend with the cyberpunk aesthetic, all
 > Level 2: The music becomes increasingly oppressive, with heavier textures and a stronger presence that reinforces the growing tension and hostility of the environment.
 
 > Level 3: The music moves to the forefront, becoming otherworldly and overwhelming, less like a traditional score and more like an extension of the space itself, reflecting the player’s descent into something beyond human comprehension.
-
----
-
-# Our development goal
-
-To create an offensive shield-centric game where the player is rewarded for timing and proper placement. In tightly interwoven worlds that force the player to think and strategise whether they should play the field and come in guns blazing, or slow down and think without getting spotted. 
+ 
