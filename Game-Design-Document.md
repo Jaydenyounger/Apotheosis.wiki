@@ -49,3 +49,119 @@ As the player pushes deeper into the investigation, their descent begins to feel
 At the surface, warm interior lighting offers a false sense of comfort, contrasted by the cold, rain-soaked city beyond the windows. But as the player descends further, that warmth begins to fade. The palette shifts into colder blue tones, draining the space of familiarity and replacing it with something sterile and unnatural.
 
 By the time the player reaches the lowest depths, the world is consumed by deep reds, an overwhelming, suffocating hue that mirrors the scale of the cult’s influence and the chaos it has unleashed.
+
+---
+
+# How the game will start
+
+The player arrives at the hotel and ascends to the 30th floor. From there, they step into the penthouse suite, the site of the most recent disappearance, marking the beginning of the investigation. What starts as a routine investigation quickly begins to unravel into something far more disturbing.
+
+---
+
+# How will the transition between levels look
+
+The game is designed as a single seamless environment rather than a series of disconnected levels. Simply put, as the player crosses specific trigger points, new sections of the environment are loaded in while their current progress is saved.
+
+---
+
+# How the game will end
+
+At the end of the descent, the player confronts the Perfect Host, the culmination of the cult’s work. Once defeated, the outcome depends on the player’s actions throughout the game:
+
+> 1. If the player has not collected all the fragments from the failed hosts, the investigation concludes. The case is closed, the immediate threat contained… but the truth remains buried, and the full extent of the cult’s plan is never realized.
+
+> 2. If the player has absorbed every fragment, the truth becomes unavoidable. The player does not simply defeat the Perfect Host; they replace it. The fragments converge, the transformation completes, and the player becomes the new Perfect Host. The screen fades with a chilling implication: the cult did not fail. It succeeded, through you.
+
+---
+
+# Gameplay
+
+The game unfolds in a first-person perspective, placing the player at the center of an investigation that quickly begins to unravel. What starts as a straightforward investigation soon turns on its head, as a far greater and more unsettling influence reveals itself. With no clear way out, the player is backed into a corner. Escape is no longer an option; the only path forward is deeper into the hotel.
+
+Most of our inspiration comes from games like Dishonored, drawing from its emphasis on player freedom, systemic gameplay, and the ability to approach encounters in multiple ways.
+
+Players are free to define their own playstyle, charging in head-on and confronting enemies with force, taking a more methodical approach by moving through shadows and avoiding detection, and lining up shield shots, or blending both styles to adapt to the situation.
+
+The player is equipped with a compact, foldable **shield** that absorbs and redirects kinetic energy, allowing it to ricochet off surfaces and strike enemies or objects. 
+
+Kinetic energy is stored in the shield and can be dispersed at will to do many things, like:
+> * Dispel raw Kinetic energy and blast enemies away
+> * Use kinetic energy to rebound the shield off objects
+> * Use and shield Related ability gained from fragments
+
+Kinetic energy is generated through interactions with the shield. The player gains Kinetic when the shield makes impactful contact with the environment or through deliberate actions. Kinetic is not generated when it is actively being spent to trigger abilities. Instead, it is built through moments such as:
+> * Throwing the shield without chaining a rebound
+> * Successfully blocking incoming attacks
+> * Intentionally striking or recalling the shield for direct impact
+
+Kinetic energy has a limited capacity, preventing the player from storing excessive amounts and encouraging active use.
+
+Secondary to that, the player will be armed with a **pistol-like weapon** that does not deal much damage but has a powerful effect that spreads and can temporarily stagger enemies, giving time for the player to line up shots. 
+
+Progression is driven through **exploration and investigation**, as players uncover the horrors concealed beneath the city’s surface. Across three levels, the truth reveals itself piece by piece, leading to a final descent.
+
+Throughout the journey, players can discover **Fragments** from failed hosts, granting powerful upgrades at a cost, and becoming closer to the perfect host.
+| Fragments           | What do they do?                                                                 |
+|--------------------|----------------------------------------------------------------------------------|
+| Deflect            | Use kinetic energy to deflect incoming projectiles while blocking.              |
+| Focus Enhancement  | Temporarily slow down time, allowing for precise throws, rebounds, and positioning. |
+| Gravitate          | Instead of recalling the shield, launch yourself toward it.                     |
+| Mark Targets       | Tag enemies or surfaces to guide the shield’s trajectory for controlled ricochets. |
+| Visibility Mask    | Become invisible for a short duration, allowing stealth approaches or repositioning. |
+| Shield Bash        | Propel yourself forward into groups of enemies.                                 |
+| Charge Gun Shot    | Charge your pistol to deal increased damage and ricochet shots off surfaces.    |
+
+---
+
+# The vision
+
+An FPS, offense-driven, shield-centric experience where players are rewarded for precise timing, positioning, and mastery of momentum. Set within tightly interwoven environments inspired by cyberpunk and Dishonored, the game challenges players to constantly make tactical decisions, whether to dominate encounters head-on or slow down, observe, and move unseen.
+
+At its core is a focused, small-scale narrative: a cult hidden within a hotel, abducting individuals in an attempt to fuse a human host with an incomprehensibly advanced AI. This story is not told through cutscenes or heavy dialogue, but through the environment itself, uncovered piece by piece as the player investigates deeper.
+
+The visual identity reflects the player’s descent, shifting from grounded and familiar to dark and oppressive, and ultimately into something otherworldly and incomprehensible.
+
+---
+
+# Our Design Pillars
+
+> 1. The shield at the center of gameplay: The shield is the core of the player’s experience, serving as both weapon and defense. Every system is built around mastering its mechanics, from precise throws and rebounds to timing, positioning, and momentum.
+
+> 2. Playing as an investigator: The player is not just a fighter, but an investigator. Progression is driven by exploration, observation, and uncovering hidden truths within the environment, rather than direct exposition.
+
+> 3. Lovecraftian horror undertones in the Cyberpunk-like future: A cyberpunk-inspired world layered with Lovecraftian horror. Advanced technology and incomprehensible forces intertwine, creating a setting where the line between machine, mind, and something far beyond begins to collapse.
+
+---
+
+# Themes
+
+_**The horrors that emerge when human ambition and self-interest are left unchecked.**_
+
+> Note: This might hit the mark with themes around massive AI investment driven by the worst of human behavior, as well as the way trends are fueled by speculation. It’s an interesting concept, but I’m not sure if I want it to be a central focus of the game. This is something I am just realizing as I am writing this.
+
+---
+
+# Visual Style
+
+A stylized realism approach, utilizing standard realistic asset workflows while shaping a visual identity more in line with Dishonored. The focus is placed on strong silhouettes and intentional design details, rather than pure visual fidelity.
+
+---
+
+# Music
+
+I want to lean into horror elements that blend with the cyberpunk aesthetic, allowing the audio to evolve as the player descends deeper into the hotel.
+
+> Level 1: The music remains subtle and restrained, sitting mostly in the background to support the atmosphere rather than dominate it.
+
+> Level 2: The music grows more oppressive, with heavier textures and a stronger presence that reinforces the increasing tension and hostility of the environment.
+
+> Level 3: The music moves to the forefront, becoming otherworldly and overwhelming, less like a traditional score and more like an extension of the space itself, reflecting the player’s descent into something beyond human comprehension.
+
+---
+
+# Our development goal
+
+To create an offensive shield-centric game where the player is reward from timing and proper placement. In tightly interwoven worlds that force the player to think and strategise whether they should play the field and come in guns blazing, or slow down and think without getting spotted. 
+
+---
+
