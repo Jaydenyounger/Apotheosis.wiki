@@ -41,19 +41,19 @@ The music moves to the forefront, becoming otherworldly and overwhelming. It is 
 
 # All Music Tracks
 
-## Level 1 Music Tracks
-- Basic Track  
-- Boss Track  
-- Combat Track  
+**Level 1 Music Tracks**
+> - Basic Track  
+> - Boss Track  
+> - Combat Track  
 
-## Level 2 Music Tracks
-- Basic Track  
-- Boss Track  
-- Combat Track  
+**Level 2 Music Tracks**
+> - Basic Track  
+> - Boss Track  
+> - Combat Track  
 
-## Level 3 Music Tracks
-- Basic Track  
-- Boss Track  
-- Combat Track  
+**Level 3 Music Tracks**
+> - Basic Track  
+> - Boss Track  
+> - Combat Track  
 
-## Main Menu
+**Main Menu**
