@@ -136,3 +136,19 @@ To address this, Blueprint development should prioritize:
 Since I do not want to make this document way too long, I highly recommend watching this video. It is a long video, but it contains a lot of useful things to keep in mind when developing systems for this game. 
 
 https://youtu.be/i_7p8-DE15g?si=bYuaZCYzDZo8rEHg
+
+---
+
+# Weekly Meeting
+
+We will hold weekly development meetings to ensure consistent communication and alignment across the team. These meetings will serve as a structured checkpoint for the project’s progress and overall direction.
+
+During each session, we will:
+
+> * Review current development progress across all teams and disciplines
+
+> * Go over active tasks, updates, and any blockers
+
+> * Reassess priorities and adjust workloads if needed
+
+> * Perform scheduled merges into Main, ensuring stable integration of completed work
