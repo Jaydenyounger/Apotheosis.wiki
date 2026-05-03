@@ -55,7 +55,7 @@ We will maintain three separate project boards throughout development, each alig
 
 Developers will be assigned tasks by the project lead to ensure clear ownership and accountability across the project. Each task is intended to have a single owner to maintain focus, reduce overlap, and streamline communication.
 
-However, developers are also encouraged to take initiative. If a task is unassigned and not currently in progress, team members may step in and claim it. Just let the project lead know and update the task. 
+However, developers are also encouraged to take initiative. If a task is unassigned and not currently in progress, team members may step in and claim it. Just let the project lead know and update the task.
 
 By default, tasks will be limited to one developer at a time. In cases where a task is more complex, time-sensitive, or requires collaboration across disciplines, multiple developers may be assigned. These exceptions will be determined based on the task’s scope, priority, and current development needs.
 
@@ -63,8 +63,9 @@ By default, tasks will be limited to one developer at a time. In cases where a t
 
 ## Task labels
 
-
-<img width="282" height="94" alt="Labels" src="https://github.com/user-attachments/assets/98195a87-94ae-4165-8941-c90e26484577" />
+<p align="center">
+  <img width="282" height="94" alt="Labels" src="https://github.com/user-attachments/assets/98195a87-94ae-4165-8941-c90e26484577" />
+</p>
 
 Tasks are categorized by discipline to streamline workflow and improve collaboration across the team. These categories include Level Design, Project Management, Gameplay, AI, Framework, Art & Visuals, Documentation, and Sound & Audio. Each category contains its own set of tasks, allowing team members to quickly locate relevant work, track progress, and maintain focus within their area of expertise.
 
@@ -72,13 +73,15 @@ Tasks are categorized by discipline to streamline workflow and improve collabora
 
 ## Task stats
 
-<img width="288" height="318" alt="Task stats" src="https://github.com/user-attachments/assets/f0ebf3d5-de42-49f9-bfe4-ab692317f9b6" />
+<p align="center">
+  <img width="288" height="318" alt="Task stats" src="https://github.com/user-attachments/assets/f0ebf3d5-de42-49f9-bfe4-ab692317f9b6" />
+</p>
 
 Each task includes key status information to clearly communicate its importance, progress, and placement within the development pipeline.
 
 > * Priority: Indicates the urgency and importance of the task (e.g., Low, Medium, High, Critical), helping developers focus on what matters most.
 
-> * Time Duration: Provides an estimated timeframe for completion, allowing for better planning, workload distribution, and milestone tracking.
+> * Time Duration: Provides an estimated timeframe for completion, enabling better planning, workload distribution, and milestone tracking.
 
 > * Status: Reflects the current state of the task (e.g., Not Started, In Progress, Blocked, Completed), giving quick insight into progress.
 
@@ -86,8 +89,17 @@ Each task includes key status information to clearly communicate its importance,
 
 ---
 
+## Relationships
 
+<p align="center">
+  <img width="298" height="279" alt="Relationship" src="https://github.com/user-attachments/assets/beb42b60-edc4-492a-b05f-f2d9db144dfb" />
+</p>
 
+Tasks must be structured using hierarchical relationships to clearly represent dependencies and workflow. Each task can have a parent task, meaning its progress is directly dependent on the completion of that higher-level task.
+
+Child tasks should not be started until the parent task has been completed. This ensures that all prerequisite work is finished first, maintaining a logical development sequence and reducing the risk of rework or misalignment.
+
+---
 
 # Task Formatting
 
