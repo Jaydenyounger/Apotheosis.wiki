@@ -101,12 +101,38 @@ Child tasks should not be started until the parent task has been completed. This
 
 ---
 
-# Task Formatting
+# Repo Management
+
+<img width="842" height="361" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/a0866e91-afe7-4e5b-8f2b-9c2ff52e2df8" />
+
+The Main branch will serve as the stable, up-to-date version of the project and will not be modified directly. It acts as the official build branch, meaning all production-ready builds will be created from this branch. Only thoroughly tested and validated changes should ever reach Main.
+
+A secondary branch, Test, will be used as the integration and validation layer. All new features, systems, and fixes are merged into Test first, where they are reviewed and tested to ensure stability and compatibility before being promoted to Main.
+
+Developers will create their own branches off the Test branch. This ensures that all active development is based on the most recent integrated work, reducing conflicts and improving consistency across the team.
+
+We will perform weekly merges every Saturday, integrating completed work into the Test branch and generating a test build regardless of the project’s current state. If we get build errors, those will be a imediatly promoted to the highest priority and must be fixed ASAP.
+
+---
 
 # Coding Practices
 
-# Commit Style
+All development work should follow consistent coding standards to ensure readability, maintainability, and scalability across the project.
 
-# Repo Management
+We will be using Unreal Engine’s Blueprints, a visual scripting system designed to make gameplay logic more accessible and easier to understand across the entire team. This approach allows both programmers and non-programmers to quickly interpret and contribute to gameplay systems.
+
+However, Blueprints also introduce a key challenge at scale: as systems grow in complexity, they can become difficult to read, debug, and maintain. Large or overly connected graphs can reduce clarity and make it harder to quickly understand logic flow or identify issues.
+
+To address this, Blueprint development should prioritize:
+
+> * Modular design, breaking systems into smaller, reusable Blueprint components
+
+> * Clear organization, using comments, rerouting nodes, and consistent layout practices
+
+> * Separation of concerns, avoiding overly complex or multi-purpose graphs
+
+> * Readable flow, ensuring logic can be followed step-by-step without confusion
+
+---
 
 # Weekly meetings
