@@ -133,10 +133,6 @@ To address this, Blueprint development should prioritize:
 
 > * Readable flow, ensuring logic can be followed step-by-step without confusion
 
-Since I do not want to make this document way too long, I highly recommend watching this video. It is a long video, but it contains a lot of useful things in mind when developing systems for this game. 
+Since I do not want to make this document way too long, I highly recommend watching this video. It is a long video, but it contains a lot of useful things to keep in mind when developing systems for this game. 
 
 https://youtu.be/i_7p8-DE15g?si=bYuaZCYzDZo8rEHg
-
----
-
-# Weekly meetings
