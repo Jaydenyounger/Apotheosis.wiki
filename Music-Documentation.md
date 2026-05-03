@@ -14,8 +14,6 @@ As tension escalates, the music culminates in instability: breaking in and out, 
 
 <img alt="the-sci-fi-art-of-tim-razumovsky-02" src="https://github.com/user-attachments/assets/293bb314-671e-4a92-a8ec-5b7cc777d804" style="max-width:450px; width:100%; height:auto; display:block; margin:12px 0;" />
 
-<img alt="PASS_11_bar_M_rt" src="https://github.com/user-attachments/assets/bbe9d19f-1cf2-4e8a-b664-208bae0602c7" style="max-width:450px; width:100%; height:auto; display:block; margin:12px 0;" />
-
 <img alt="the-art-deco-sci-fi-world-of-prey-2017-v0-9o176dedwvk71" src="https://github.com/user-attachments/assets/d8f91ec7-e0e0-4ae7-8adc-5c657db68af6" style="max-width:450px; width:100%; height:auto; display:block; margin:12px 0;" />
 
 ---
