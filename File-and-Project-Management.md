@@ -139,7 +139,7 @@ https://youtu.be/i_7p8-DE15g?si=bYuaZCYzDZo8rEHg
 
 ---
 
-# Weekly Meeting
+# Weekly Meetings
 
 We will hold weekly development meetings to ensure consistent communication and alignment across the team. These meetings will serve as a structured checkpoint for the project’s progress and overall direction.
 
@@ -152,3 +152,6 @@ During each session, we will:
 > * Reassess priorities and adjust workloads if needed
 
 > * Perform scheduled merges into Main, ensuring stable integration of completed work
+
+---
+
