@@ -23,8 +23,6 @@ The music becomes more oppressive, with denser textures and a stronger overall p
 
 <img alt="stuart-macdonald-cantilever-hallway" src="https://github.com/user-attachments/assets/387ff993-79a0-4abc-aa35-aa26d671e1f4" style="max-width:450px; width:100%; height:auto; display:block; margin:12px 0;" />
 
-<img alt="fallout3brutalism" src="https://github.com/user-attachments/assets/341cb72d-97d9-4b0d-880d-5d51ca504467" style="max-width:450px; width:100%; height:auto; display:block; margin:12px 0;" />
-
 <img alt="control_ps4-1024x576" src="https://github.com/user-attachments/assets/a7dbf8f1-4b07-455d-a23f-973d4d5fa88d" style="max-width:450px; width:100%; height:auto; display:block; margin:12px 0;" />
 
 ---
