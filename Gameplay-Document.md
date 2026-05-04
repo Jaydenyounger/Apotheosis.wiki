@@ -1,5 +1,7 @@
 # Gameplay Overview
 
+The player takes on the role of an unnamed Private investigator, drawn into a case in the central district of the city due to a string of unexplained disappearances tied to a single hotel. Beneath the polished exterior of a once-thriving hotel hides something far more sinister: a cult lurking in the shadows.
+
 
 
 ---
