@@ -2,7 +2,7 @@
 
 The player takes on the role of an unnamed Private investigator, drawn into a case in the central district of the city due to a string of unexplained disappearances tied to a single hotel. Beneath the polished exterior of a once-thriving hotel hides something far more sinister: a cult lurking in the shadows.
 
-
+The player is dropped into the heart of a growing crisis, trapped within a hotel they cannot escape. Underprepared and alone, they possess only a shield and a defensive stun gun. With no exit and danger closing in, the only option is to descend further, adapt under pressure, and rely on ingenuity to survive what lies ahead.
 
 ---
 
