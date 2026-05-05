@@ -12,7 +12,7 @@ A first-person action-adventure experience inspired by Dishonored and BioShock, 
 
 Drawing heavily from Dishonored’s philosophy of player agency and systemic design, the experience is built around offering multiple solutions to every encounter. Players can approach situations aggressively by pushing forward and overwhelming enemies, move carefully through spaces using stealth and precision, or combine both styles to adapt in real time.
 
-At its core, the game empowers players to define their own playstyle—whether that means mastering shield-based combat, exploiting environmental opportunities, or seamlessly shifting between confrontation and calculated control.
+At its core, the game empowers players to define their own playstyle, whether that means mastering shield-based combat, exploiting environmental opportunities, or seamlessly shifting between confrontation and calculated control.
 
 ---
 
