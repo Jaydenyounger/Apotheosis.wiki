@@ -8,9 +8,11 @@ The player is dropped into the heart of a growing crisis, trapped within a hotel
 
 # Game genre
 
-A _**first-person action-adventure experience**_ inspired by Dishonored and BioShock, where players wield a versatile shield and a ranged weapon to engage in fluid combat, strategic positioning, and dynamic environmental interaction. Most of our inspiration comes from games like Dishonored, drawing from its emphasis on player freedom, systemic gameplay, and the ability to approach encounters in multiple ways.
+A first-person action-adventure experience inspired by Dishonored and BioShock, where players wield a versatile shield alongside a ranged weapon to create fluid, reactive combat encounters. The design emphasizes momentum, positioning, and meaningful interaction with the environment, encouraging players to think tactically rather than rely on brute force alone.
 
-Players are free to define their own playstyle, charging in head-on and confronting enemies with force, taking a more methodical approach by moving through shadows and avoiding detection, and lining up shield shots, or blending both styles to adapt to the situation.
+Drawing heavily from Dishonored’s philosophy of player agency and systemic design, the experience is built around offering multiple solutions to every encounter. Players can approach situations aggressively by pushing forward and overwhelming enemies, move carefully through spaces using stealth and precision, or combine both styles to adapt in real time.
+
+At its core, the game empowers players to define their own playstyle—whether that means mastering shield-based combat, exploiting environmental opportunities, or seamlessly shifting between confrontation and calculated control.
 
 ---
 
