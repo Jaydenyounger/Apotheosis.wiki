@@ -14,12 +14,13 @@ Drawing heavily from Dishonored’s philosophy of player agency and systemic des
 
 At its core, the game empowers players to define their own playstyle, whether that means mastering shield-based combat, exploiting environmental opportunities, or seamlessly shifting between confrontation and calculated control.
 
-Dishonered Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
+Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 
 ---
 
 # Gameplay principles
+
 
 
 ---
