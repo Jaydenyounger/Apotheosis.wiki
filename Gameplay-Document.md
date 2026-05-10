@@ -66,7 +66,7 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 ---
 
-# Fragments/ Upgrades
+# Upgrades and progression
 
 
 ---
