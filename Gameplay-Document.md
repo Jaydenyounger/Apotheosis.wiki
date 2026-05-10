@@ -27,6 +27,7 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 # Game flow
 
+<img width="844" height="851" alt="Game Flow Chart" src="https://github.com/user-attachments/assets/39c9b3e4-8697-40bb-b0f0-11affdaf0809" />
 
 ---
 
