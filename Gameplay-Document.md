@@ -65,7 +65,6 @@ Overall, the core gameplay loop consists of:
 
 # Health and Death
 
-
 ---
 
 # Player
