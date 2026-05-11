@@ -1,6 +1,4 @@
-# Enemies
-
-
+# How will encounters play out?
 
 ---
 
