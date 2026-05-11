@@ -37,6 +37,29 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 # Gameloop
 
+The gameplay experience is designed to combine tension, exploration, combat, and environmental storytelling to create a constant sense of unease and discovery throughout the player’s journey.
+
+The player is dropped into an investigation that quickly spirals into something far more disturbing than expected. What begins as a routine search for answers soon turns into a desperate fight for survival as the player becomes trapped within the hotel, cut off from the outside world with no clear escape. With every path leading deeper into the building’s dark and decaying interior, the player is forced to uncover the truth behind the events unfolding within its walls.
+
+Throughout the journey, the player will encounter hostile cultists who actively guard the secrets hidden inside the hotel. These cultists play a major role in the larger mystery surrounding the building’s history and the experiments conducted within it. As the player progresses, they must survive dangerous encounters, adapt to escalating threats, and slowly uncover the horrifying reality behind the investigation.
+
+Alongside the cultists, the player will come face-to-face with failed experiments — twisted remnants of unnatural procedures and forbidden research. These creatures vary in behavior, appearance, and aggression, creating unpredictable encounters that reinforce the hotel’s oppressive atmosphere and constant tension.
+
+Exploration plays a major role in the core gameplay loop. Players are encouraged to navigate interconnected environments, search abandoned rooms and hidden areas, gather clues, and uncover pieces of environmental storytelling that reveal more about the hotel and its inhabitants. Progression is driven by investigation, survival, and discovery, rewarding players who carefully explore and pay attention to their surroundings.
+
+The core gameplay loop consists of:
+
+> * Exploring interconnected areas of the hotel
+
+> * Investigating clues and uncovering hidden information
+
+> * Surviving encounters against cultists and failed experiments
+
+> * Managing tension through resource awareness and environmental hazards
+
+> * Unlocking new paths and descending deeper into the hotel
+
+> * Piecing together the truth behind the investigation and the experiments conducted within the building
 
 ---
 
