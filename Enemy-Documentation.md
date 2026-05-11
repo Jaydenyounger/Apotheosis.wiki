@@ -1,40 +1,42 @@
-Enemies
+# Enemies
+
+
 
 ---
 
-Failed experiments
+# Failed experiments
 
 ---
 
-Bosses
+# Bosses
 
 ---
 
-General behaviors and systems
+# General behaviors and systems
 
 ---
 
-The Heavy Cultsman
+# The Heavy Cultsman
 
 ---
 
-Cultsman
+# Cultsman
 
 ---
 
-Failed Host
+# Failed Host
 
 ---
 
-The Head Cultsman
+# The Head Cultsman
 
 ---
 
-The Perfect Host
+# The Perfect Host
 
 ---
 
-Cultsmen Brute
+# Cultsmen Brute
 
 ---
 
