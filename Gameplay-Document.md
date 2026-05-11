@@ -39,27 +39,27 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 The gameplay experience is designed to combine tension, exploration, combat, and environmental storytelling to create a constant sense of unease and discovery throughout the player’s journey.
 
-The player is dropped into an investigation that quickly spirals into something far more disturbing than expected. What begins as a routine search for answers soon turns into a desperate fight for survival as the player becomes trapped within the hotel, cut off from the outside world with no clear escape. With every path leading deeper into the building’s dark and decaying interior, the player is forced to uncover the truth behind the events unfolding within its walls.
+The player is dropped into an investigation that quickly spirals into something far more disturbing than expected. What begins as a routine search for answers soon turns into a desperate fight for survival as the player becomes trapped within the hotel, cut off from the outside world with no clear escape. Armed with only a stun gun and a compact shield, the player is forced deeper into the building’s dark interior to uncover the truth behind the events unfolding within its walls.
 
-Throughout the journey, the player will encounter hostile cultists who actively guard the secrets hidden inside the hotel. These cultists play a major role in the larger mystery surrounding the building’s history and the experiments conducted within it. As the player progresses, they must survive dangerous encounters, adapt to escalating threats, and slowly uncover the horrifying reality behind the investigation.
+Throughout the journey, the player encounters hostile cultists guarding the hotel’s secrets and carrying out a plan to merge advanced AI with human hosts. Alongside them are failed hosts, victims of incomplete fusion whose minds have been completely fractured, leaving behind unstable and dangerous remnants of what they once were.
 
-Alongside the cultists, the player will come face-to-face with failed experiments — twisted remnants of unnatural procedures and forbidden research. These creatures vary in behavior, appearance, and aggression, creating unpredictable encounters that reinforce the hotel’s oppressive atmosphere and constant tension.
+During these encounters, the player can choose to spare the failed hosts or end their suffering. Killing a host releases a Fragment, an unstable remnant of the failed fusion that bonds with the player. These Fragments act as upgrades that enhance abilities while also revealing pieces of the larger mystery surrounding the cult and its ultimate objective.
 
-Exploration plays a major role in the core gameplay loop. Players are encouraged to navigate interconnected environments, search abandoned rooms and hidden areas, gather clues, and uncover pieces of environmental storytelling that reveal more about the hotel and its inhabitants. Progression is driven by investigation, survival, and discovery, rewarding players who carefully explore and pay attention to their surroundings.
+Exploration plays a major role in the gameplay loop, encouraging players to navigate interconnected environments, uncover hidden information, and piece together the horrifying reality behind the investigation.
 
-The core gameplay loop consists of:
+Overall, the core gameplay loop consists of:
 
-> * Exploring interconnected areas of the hotel
+> * Exploring interconnected areas
 
 > * Investigating clues and uncovering hidden information
 
-> * Surviving encounters against cultists and failed experiments
+> * Surviving encounters against cultists and failed hosts
 
-> * Managing tension through resource awareness and environmental hazards
+> * Managing tension through resources and environmental hazards
 
-> * Unlocking new paths and descending deeper into the hotel
+> * Collecting Fragments to gain new abilities
 
-> * Piecing together the truth behind the investigation and the experiments conducted within the building
+> * Piecing together the truth behind the hotel and its experiments
 
 ---
 
