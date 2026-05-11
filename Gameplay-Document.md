@@ -21,7 +21,11 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 # Gameplay principles
 
+> **The shield:** The rebounding shield is the core of the game’s identity and the primary offensive tool in combat. Its mechanics, throwing, ricocheting, timing, and placement, should remain the central focus of development. 
 
+> **Supporting systems:** Develop gameplay and AI systems that reinforce and elevate the shield mechanic, ensuring enemy behavior, encounters, and player abilities all support the core combat loop. 
+
+> **Investigation:** Preserve the player’s role as an investigator, utilizing clues, exploration, and world interaction to drive progression and uncover the truth behind the victims' disappearance. 
 
 ---
 
