@@ -74,6 +74,20 @@ Overall, the core gameplay loop consists of:
 
 # Kinetic
 
+Kinetic energy is stored in the shield and can be dispersed at will to do many things, like:
+
+> * Dispel raw Kinetic energy and blast enemies away
+> * Use kinetic energy to rebound the shield off objects
+> * Use and shield Related ability gained from fragments
+
+Kinetic energy is generated through interactions with the shield. The player gains Kinetic when the shield makes impactful contact with the environment or through deliberate actions. Kinetic is not generated when it is actively being spent to trigger abilities. Instead, it is built through moments such as:
+
+> * Throwing the shield without chaining a rebound
+> * Successfully blocking incoming attacks
+> * Intentionally striking or recalling the shield for direct impact
+
+Kinetic energy has a limited capacity, preventing the player from storing excessive amounts and encouraging active use.
+
 
 ---
 
