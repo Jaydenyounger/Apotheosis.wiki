@@ -1,18 +1,20 @@
 # Gameplay Overview
 
-The player takes on the role of an unnamed Private investigator, drawn into a case in the central district of the city due to a string of unexplained disappearances tied to a single hotel. Beneath the polished exterior of a once-thriving hotel hides something far more sinister: a cult lurking in the shadows.
+The player takes on the role of an unnamed private investigator drawn into a case in the central district of the city after a string of unexplained disappearances becomes tied to a single hotel. What initially appears to be a routine investigation quickly reveals something far more disturbing beneath the surface. Behind the polished exterior of a once-thriving luxury hotel lies a hidden cult operating in secrecy, conducting horrifying experiments beyond public knowledge.
 
-The player is dropped into the heart of a growing crisis, trapped within a hotel they cannot escape. Underprepared and alone, they possess only a shield and a defensive stun gun. With no exit and danger closing in, the only option is to descend further, adapt under pressure, and rely on ingenuity to survive what lies ahead.
+The player is thrust directly into the center of a growing crisis and becomes trapped within the hotel with no clear path of escape. Underprepared and isolated from the outside world, they possess only limited defensive equipment: a compact shield that can be thrown and a stun gun intended more for survival than outright combat. As the situation escalates, the player is forced deeper into the hotel’s increasingly hostile interior, uncovering evidence of failed experiments, hidden rituals, and the terrifying reality behind the disappearances.
+
+Survival depends on adaptability, observation, and resourcefulness. Players must investigate their surroundings, uncover clues, and overcome increasingly dangerous threats while slowly piecing together the truth hidden beneath the hotel.
 
 ---
 
 # Game genre
 
-A first-person action-adventure experience inspired by Dishonored and BioShock, where players wield a versatile shield alongside a ranged weapon to create fluid, reactive combat encounters. The design emphasizes momentum, positioning, and meaningful interaction with the environment, encouraging players to think tactically rather than just rely on brute force alone.
+A first-person action-adventure experience inspired by Dishonored and BioShock, where players wield a versatile rebounding shield alongside a ranged weapon to create fluid, reactive combat encounters. The gameplay emphasizes momentum, positioning, timing, and meaningful interaction with the environment, encouraging players to think tactically rather than relying solely on brute force.
 
-Drawing heavily from Dishonored’s philosophy of player agency and systemic design, the experience is built around offering multiple solutions to every encounter. Players can approach situations aggressively by pushing forward and overwhelming enemies, move carefully through spaces using stealth and precision, or combine both styles to adapt in real time.
+Drawing heavily from Dishonored’s philosophy of player agency and systemic design, the experience is built around providing multiple solutions to encounters and exploration challenges. Players can choose to aggressively push forward through combat encounters, move cautiously using stealth and environmental awareness, or dynamically blend both playstyles depending on the situation.
 
-At its core, the game empowers players to define their own playstyle, whether that means mastering shield-based combat, exploiting environmental opportunities, or seamlessly shifting between confrontation and calculated control.
+At its core, the game is designed around player expression. Whether players prefer mastering shield ricochets, carefully controlling enemy positioning, exploiting environmental hazards, or balancing stealth with confrontation, the systems are intended to support a wide range of approaches without forcing a singular playstyle.
 
 Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
@@ -21,11 +23,15 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 # Gameplay principles
 
-> **The shield:** The rebounding shield is the core of the game’s identity and the primary offensive tool in combat. Its mechanics, throwing, ricocheting, timing, and placement, should remain the central focus of development. 
+> **The Shield:** The rebounding shield is the core identity of the game and the primary focus of combat design. Its mechanics, throwing, ricocheting, timing, trajectory control, and environmental interaction should remain central to both gameplay and system development.
 
-> **Supporting systems:** Develop gameplay and AI systems that reinforce and elevate the shield mechanic, ensuring enemy behavior, encounters, and player abilities all support the core combat loop. 
+> **Supporting Systems:** Enemy AI, level layouts, traversal mechanics, upgrades, and environmental systems should all reinforce and elevate shield-based gameplay. Every major gameplay system should contribute toward making shield interactions more meaningful and dynamic.
 
-> **Investigation:** Preserve the player’s role as an investigator, utilizing clues, exploration, and world interaction to drive progression and uncover the truth behind the victims' disappearance. 
+> **Player Agency:** Encounters should support multiple approaches, allowing players to combine combat, stealth, positioning, environmental manipulation, and ability usage to solve situations in their own way.
+
+> **Investigation:** The player’s role as an investigator should remain central to progression. Exploration, clue gathering, environmental storytelling, and observation should drive both narrative discovery and gameplay progression.
+
+> **Environmental Interaction:** The environment should actively participate in gameplay through destructible elements, ricochet surfaces, hazards, hidden pathways, and systemic interactions that reward experimentation.
 
 ---
 
@@ -37,13 +43,15 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 # Gameloop
 
-The gameplay experience is designed to combine tension, exploration, combat, and environmental storytelling to create a constant sense of unease and discovery throughout the player’s journey.
+The gameplay experience is designed to combine tension, exploration, combat, investigation, and environmental storytelling to create a constant sense of unease and discovery throughout the player’s journey.
 
-The player is dropped into an investigation that quickly spirals into something far more disturbing than expected. What begins as a routine search for answers soon turns into a desperate fight for survival as the player becomes trapped within the hotel, cut off from the outside world with no clear escape. Armed with only a stun gun and a compact shield, the player is forced deeper into the building’s dark interior to uncover the truth behind the events unfolding within its walls.
+The player enters the hotel searching for answers surrounding the disappearances, but the investigation rapidly spirals into a desperate fight for survival. Trapped inside with no means of escape, the player must descend deeper into the hotel’s increasingly corrupted interior while uncovering the horrifying truth hidden within its walls.
 
-Throughout the journey, the player encounters hostile cultists guarding the hotel’s secrets and carrying out a plan to merge advanced AI with human hosts. Alongside them are failed hosts, victims of incomplete fusion whose minds have been completely fractured, leaving behind unstable and dangerous remnants of what they once were.
+Throughout the journey, the player encounters hostile cultists protecting the hotel’s secrets and carrying out experiments intended to merge advanced AI with human hosts. Alongside them are failed hosts, victims of incomplete fusion whose minds and bodies have become unstable remnants of what they once were.
 
-During these encounters, the player can choose to spare the failed hosts or end their suffering. Killing a host releases a Fragment, an unstable remnant of the failed fusion that bonds with the player. These Fragments act as upgrades that enhance abilities while also revealing pieces of the larger mystery surrounding the cult and its ultimate objective.
+Combat encounters are designed around mobility, positioning, and creative problem-solving. The shield acts as both a defensive and offensive tool, allowing players to block attacks, ricochet projectiles, strike enemies indirectly, and manipulate encounters through movement and timing.
+
+Players are also faced with moral and mechanical decisions regarding failed hosts. Choosing to kill a host releases a Fragment, an unstable remnant of the failed fusion process that bonds with the player and grants new abilities. These Fragments function as both progression systems and narrative devices, slowly revealing more information about the cult, the experiments, and the entity driving the events within the hotel.
 
 Exploration plays a major role in the gameplay loop, encouraging players to navigate interconnected environments, uncover hidden information, and piece together the horrifying reality behind the investigation.
 
@@ -64,12 +72,11 @@ Overall, the core gameplay loop consists of:
 ---
 
 # Health and Death
+Certain actors, enemies, and the player possess a limited resource known as HP (Health Points), which determines their current physical state and survivability within the game world. The Health System acts as a core gameplay mechanic responsible for handling damage, healing, death states, combat feedback, and survivability interactions across all applicable entities.
 
-Certain actors, enemies, and the player will possess a limited resource known as HP (Health Points), which determines their current physical state and overall survivability within the game world. The Health System serves as a core gameplay mechanic that governs damage handling, death states, healing interactions, and combat feedback across all applicable entities.
+Whenever an entity takes damage, its HP is reduced based on incoming attacks, environmental hazards, or scripted gameplay events. Damage feedback is intended to feel impactful through animation reactions, visual effects, sound design, and gameplay responses that reinforce the intensity of combat encounters.
 
-Whenever an entity takes damage, its HP value is reduced based on the incoming attack, environmental hazard, or scripted gameplay event.
-
-When an entity’s HP reaches zero, the actor enters a death state.
+When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths may trigger unique animations, ragdoll behavior, AI shutdowns, scripted events, or Fragment releases depending on the enemy type. Player death may result in checkpoint resets.
 
 ---
 
@@ -94,6 +101,7 @@ Kinetic energy has a limited capacity, preventing the player from storing excess
 
 # The Shield
 
+Players can throw the shield to ricochet between enemies and surfaces, creating dynamic combat chains that reward positioning, timing, and environmental awareness. The shield can also be recalled at any moment, allowing players to redirect its path, interrupt enemies, or create layered offensive opportunities during encounters.
 
 ---
 
