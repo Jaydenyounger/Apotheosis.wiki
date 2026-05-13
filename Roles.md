@@ -58,7 +58,19 @@ Responsible for contributing to the project’s audio design through music compo
 
 # Erriele Seigal - UI artist and Concept artist
 
-...
+## 2D Art
+* Develop visual concepts during the preproduction phase to help establish the game’s artistic direction, tone, and visual identity.
+* Create concept art for environments, props, enemies, characters, UI elements, and gameplay ideas to support both artistic and gameplay development.
+* Design and produce a wide range of 2D assets used throughout the project, including:
+> Promotional artwork
+> Textures and decals
+> Environmental graphics
+> In-game signage and supporting visual assets
+
+## UI
+Develop UI assets
+
+
 
 ---
 
