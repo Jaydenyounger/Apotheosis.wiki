@@ -40,7 +40,12 @@ The head hancho. I am responsible for overseeing the project’s development fro
 
 # Garrick Springer - Music Composer and audio engineer
 
-...
+Responsible for contributing to the project’s audio design through music composition and sound systems implementation. 
+
+## SFX
+* Assists with general sound effects work across the project.
+
+
 
 ---
 
