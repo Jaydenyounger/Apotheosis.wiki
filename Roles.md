@@ -1,6 +1,6 @@
 # Jayden Younger - Project Lead and Game Designer
 
-Responsible for overseeing the project’s development from both a creative and production standpoint, ensuring the team remains aligned with the game’s overall vision, quality standards, and development goals.
+The head hancho. I am responsible for overseeing the project’s development from both a creative and production standpoint, ensuring the team remains aligned with the game’s overall vision, quality standards, and development goals.
 
 ## Leadership and Project Management
 * Manages project direction, development priorities, and overall team progress throughout production.
@@ -12,7 +12,7 @@ Responsible for overseeing the project’s development from both a creative and 
 * Designs and oversees all player combat systems, including core mechanics, player interactions, combat flow, weapon behavior, and gameplay balancing.
 
 ## Development Contributions
-* Assists across all areas of development when needed, supporting programming, gameplay implementation, technical systems, design iteration, and overall production tasks.
+* Assists across all areas of development when needed.
 * Contributes to problem-solving and feature implementation throughout the project.
 
 ## Creative Direction
