@@ -70,7 +70,15 @@ Responsible for contributing to the project’s audio design through music compo
 
 # Brandon Parks - Technical and VFX artist
 
-...
+## VFX
+* Develop and implement particle effects that enhance combat, environmental storytelling, player feedback, and the overall atmosphere of the game.
+
+## Technical art
+* Bridge the gap between art and programming by developing workflows, tools, and systems that improve visual implementation and production efficiency.
+* Assist in optimizing shaders, materials, particle systems, lighting, and rendering performance to ensure stable gameplay performance across environments and combat encounters.
+* Develop and maintain technical pipelines for integrating visual assets into the project efficiently and consistently.
+* Collaborate with artists and programmers to troubleshoot technical limitations and create scalable visual solutions for gameplay systems.
+* Ensure visual systems remain modular, maintainable, and adaptable as the project expands throughout development.
 
 ---
 
