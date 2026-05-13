@@ -1,16 +1,16 @@
-Jayden Younger: 
+# Jayden Younger - Project Lead and Game Designer
 
-Bryson Pitzer:
+# Bryson Pitzer - Music Composer and Narrative designer
 
-Garrick Springer:
+# Garrick Springer - Music Composer and audio engineer
 
-Erriele Seigal: 
+# Erriele Seigal - UI artist and Concept artist
 
-Brandon Parks:
+# Brandon Parks - Technical and VFX artist
 
-Annette Lau:
+# Annette Lau - 2D and UI artist
 
-Darbee Green:
+# Darbee Green - Concept and 3D artist
 
-Conner Touchet: 
+# Conner Touchet - AI programmer 
 
