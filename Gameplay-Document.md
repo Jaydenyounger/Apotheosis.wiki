@@ -65,6 +65,12 @@ Overall, the core gameplay loop consists of:
 
 # Health and Death
 
+Certain actors, enemies, and the player will possess a limited resource known as HP (Health Points), which determines their current physical state and overall survivability within the game world. The Health System serves as a core gameplay mechanic that governs damage handling, death states, healing interactions, and combat feedback across all applicable entities.
+
+Whenever an entity takes damage, its HP value is reduced based on the incoming attack, environmental hazard, or scripted gameplay event.
+
+When an entity’s HP reaches zero, the actor enters a death state.
+
 ---
 
 # Player
