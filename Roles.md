@@ -23,7 +23,18 @@ The head hancho. I am responsible for overseeing the project’s development fro
 
 # Bryson Pitzer - Music Composer and Narrative designer
 
-...
+## Music Composition
+* Composes original soundtracks for Levels 2 and 3.
+* Creates music designed to match the atmosphere, pacing, and emotional tone of each level.
+* Works closely with gameplay and environmental design to ensure the music complements player progression and key gameplay moments.
+
+## Sound Design and Audio Systems
+* Assists with general sound effects work across the project.
+
+## Narrative and Environmental Storytelling
+* Assists with visual narrative design and environmental storytelling.
+* Helps flesh out and refine established story concepts, lore, and narrative details.
+* Contributes to delivering narrative information naturally through level design, atmosphere, environmental cues, and player discovery rather than relying heavily on dialogue or cutscenes.
 
 ---
 
