@@ -28,7 +28,7 @@ The head hancho. I am responsible for overseeing the project’s development fro
 * Creates music designed to match the atmosphere, pacing, and emotional tone of each level.
 * Works closely with gameplay and environmental design to ensure the music complements player progression and key gameplay moments.
 
-## Sound Design and Audio Systems
+## SFX
 * Assists with general sound effects work across the project.
 
 ## Narrative and Environmental Storytelling
