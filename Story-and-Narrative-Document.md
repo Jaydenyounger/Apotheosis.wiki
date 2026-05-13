@@ -6,7 +6,7 @@ The storytelling will remain intentionally focused and limited, with the narrati
 
 The story will take place within a contained game world centered around a single hotel environment divided into 3 distinct areas. Each area will contribute to the progression of the investigation while gradually revealing more about the cult, the experiments, and the failed hosts.
 
-**The overall experience is intended to be completed in approximately 5 hours, allowing the narrative to remain concise, atmospheric, and focused without unnecessary expansion or feature creep.**
+**The overall experience is intended to be completed in approximately 5 hours or less, allowing the narrative to remain concise, atmospheric, and focused without unnecessary expansion or feature creep.**
 
 The hotel itself will act as the primary storytelling tool. Environmental details such as abandoned rooms, damaged technology, failed experiments, barricades, bloodstains, ritualistic imagery, and changes in the environment will communicate the history of the location and the events that occurred before the player’s arrival.
 
