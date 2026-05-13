@@ -42,9 +42,16 @@ The head hancho. I am responsible for overseeing the project’s development fro
 
 Responsible for contributing to the project’s audio design through music composition and sound systems implementation. 
 
+## Music Composition
+* Composes original soundtracks for Levels 1
+* Creates music designed to match the atmosphere, pacing, and emotional tone of the level.
+* Works closely with gameplay and environmental design to ensure the music complements player progression and key gameplay moments.
+
+
 ## SFX
 * Assists with general sound effects work across the project.
-
+* Develop adaptive music systems that respond dynamically to gameplay states such as exploration, combat, investigation, danger escalation, and scripted events.
+* Design and implement the core SFX systems used throughout gameplay, ensuring consistent handling of sound playback, triggering, layering, and environmental audio interactions.
 
 
 ---
