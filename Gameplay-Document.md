@@ -73,11 +73,6 @@ When an entity’s HP reaches zero, the actor enters a death state.
 
 ---
 
-# Player
-
-
----
-
 # Kinetic
 
 Kinetic energy is stored in the shield and can be dispersed at will to do many things, like:
