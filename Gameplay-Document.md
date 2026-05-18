@@ -81,6 +81,8 @@ Whenever an entity takes damage, its HP is reduced based on incoming attacks, en
 
 When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths may trigger unique animations, ragdoll behavior, AI shutdowns, scripted events, or Fragment releases depending on the enemy type. Player death may result in checkpoint resets.
 
+<img width="452" height="682" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/6ced8417-b37b-4ee2-9c4a-1fa0ff26d798" />
+
 ---
 
 # Kinetic
