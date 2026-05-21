@@ -56,10 +56,6 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 # Gameloop
 
-The player enters the hotel searching for answers surrounding the disappearances, but the investigation rapidly spirals into a desperate fight for survival. Trapped inside with no means of escape, the player must descend deeper into the hotel’s increasingly corrupted interior while uncovering the horrifying truth hidden within its walls.
-
-The gameplay experience is designed to give players meaningful options and choices in how they approach situations, navigate the environment, and uncover the mystery that lies ahead. Rather than forcing a single path or playstyle, the game encourages experimentation, adaptability, and player-driven problem-solving throughout both combat and exploration. 
-
 Overall, the core gameplay loop consists of:
 
 > * Exploring and navigating interconnected areas
@@ -71,6 +67,13 @@ Overall, the core gameplay loop consists of:
 > * Collecting Fragments from failed hoasts to gain new abilities
 
 > * Piecing together the truth behind the hotel and its experiments
+
+---
+
+# Our design pillars
+
+<img width="781" height="461" alt="Pillars of design" src="https://github.com/user-attachments/assets/95f6fd5f-8b0e-44bc-a7e1-0d427503abee" />
+
 
 
 ---
