@@ -64,11 +64,11 @@ Overall, the core gameplay loop consists of:
 
 > * Exploring and navigating interconnected areas
 
-> * Investigating clues and uncovering hidden information
+> * Investigating clues and uncovering hidden information, and the failed hosts
 
-> * Surviving encounters against cultists and failed hosts
+> * Surviving encounters against cultists
 
-> * Collecting Fragments to gain new abilities
+> * Collecting Fragments from failed hoasts to gain new abilities
 
 > * Piecing together the truth behind the hotel and its experiments
 
