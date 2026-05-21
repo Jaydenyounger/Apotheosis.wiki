@@ -10,6 +10,11 @@ The player is thrust directly into the center of a growing crisis and becomes tr
 
 Survival depends on adaptability, observation, and resourcefulness. Players must carefully investigate their surroundings, uncover hidden clues, and overcome increasingly dangerous threats while slowly piecing together the truth buried beneath the hotel. Through environmental storytelling, scattered documents, and disturbing remnants of failed experiments, the player gradually connects the dots behind the disappearances, the cult’s true intentions, and the horrifying purpose of the AI they worship 
 
+---
+
+# Our design pillars
+
+<img width="781" height="461" alt="Pillars of design" src="https://github.com/user-attachments/assets/95f6fd5f-8b0e-44bc-a7e1-0d427503abee" />
 
 ---
 
@@ -67,14 +72,6 @@ Overall, the core gameplay loop consists of:
 > * Collecting Fragments from failed hoasts to gain new abilities
 
 > * Piecing together the truth behind the hotel and its experiments
-
----
-
-# Our design pillars
-
-<img width="781" height="461" alt="Pillars of design" src="https://github.com/user-attachments/assets/95f6fd5f-8b0e-44bc-a7e1-0d427503abee" />
-
-
 
 ---
 
