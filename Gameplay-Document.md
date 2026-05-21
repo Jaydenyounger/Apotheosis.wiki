@@ -89,6 +89,13 @@ When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths
 
 ---
 
+# The Shield
+
+Players can throw the shield to ricochet between enemies and surfaces, creating dynamic combat chains that reward positioning, timing, and environmental awareness. The shield can also be recalled at any moment, allowing players to redirect its path, interrupt enemies, or create layered offensive opportunities during encounters.
+
+
+---
+
 # Kinetic
 
 Kinetic energy is stored in the shield and can be dispersed at will to do many things, like:
@@ -105,12 +112,6 @@ Kinetic energy is generated through interactions with the shield. The player gai
 
 Kinetic energy has a limited capacity, preventing the player from storing excessive amounts and encouraging active use.
 
-
----
-
-# The Shield
-
-Players can throw the shield to ricochet between enemies and surfaces, creating dynamic combat chains that reward positioning, timing, and environmental awareness. The shield can also be recalled at any moment, allowing players to redirect its path, interrupt enemies, or create layered offensive opportunities during encounters.
 
 ---
 
