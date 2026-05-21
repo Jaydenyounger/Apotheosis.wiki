@@ -15,7 +15,13 @@ Survival depends on adaptability, observation, and resourcefulness. Players must
 
 # Game genre
 
-<img width="1920" height="1080" alt="ss_32d76a6ff4b216410b90ff2cdb7107a28a1baed2 1920x1080" src="https://github.com/user-attachments/assets/8179037c-6d16-4973-854d-ecd8bb8eda1d" />
+<p align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/8179037c-6d16-4973-854d-ecd8bb8eda1d" 
+    alt="Game Genre Screenshot"
+    width="100%"
+  />
+</p>
 
 A first-person action-adventure experience inspired by Dishonored and BioShock, where players wield a versatile rebounding shield alongside a ranged weapon to create fluid, reactive combat encounters. The gameplay emphasizes momentum, positioning, timing, and meaningful interaction with the environment, encouraging players to think tactically rather than relying solely on brute force.
 
