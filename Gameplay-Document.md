@@ -56,31 +56,22 @@ Dishonored Gameplay: https://youtu.be/366P5JjdO0g?si=E4T4IFlRhkQjmyVS
 
 # Gameloop
 
-The gameplay experience is designed to combine tension, exploration, combat, investigation, and environmental storytelling to create a constant sense of unease and discovery throughout the player’s journey.
-
 The player enters the hotel searching for answers surrounding the disappearances, but the investigation rapidly spirals into a desperate fight for survival. Trapped inside with no means of escape, the player must descend deeper into the hotel’s increasingly corrupted interior while uncovering the horrifying truth hidden within its walls.
 
-Throughout the journey, the player encounters hostile cultists protecting the hotel’s secrets and carrying out experiments intended to merge advanced AI with human hosts. Alongside them are failed hosts, victims of incomplete fusion whose minds and bodies have become unstable remnants of what they once were.
-
-Combat encounters are designed around mobility, positioning, and creative problem-solving. The shield acts as both a defensive and offensive tool, allowing players to block attacks, ricochet projectiles, strike enemies indirectly, and manipulate encounters through movement and timing.
-
-Players are also faced with moral and mechanical decisions regarding failed hosts. Choosing to kill a host releases a Fragment, an unstable remnant of the failed fusion process that bonds with the player and grants new abilities. These Fragments function as both progression systems and narrative devices, slowly revealing more information about the cult, the experiments, and the entity driving the events within the hotel.
-
-Exploration plays a major role in the gameplay loop, encouraging players to navigate interconnected environments, uncover hidden information, and piece together the horrifying reality behind the investigation.
+The gameplay experience is designed to give players meaningful options and choices in how they approach situations, navigate the environment, and uncover the mystery that lies ahead. Rather than forcing a single path or playstyle, the game encourages experimentation, adaptability, and player-driven problem-solving throughout both combat and exploration. 
 
 Overall, the core gameplay loop consists of:
 
-> * Exploring interconnected areas
+> * Exploring and navigating interconnected areas
 
 > * Investigating clues and uncovering hidden information
 
 > * Surviving encounters against cultists and failed hosts
 
-> * Managing tension through resources and environmental hazards
-
 > * Collecting Fragments to gain new abilities
 
 > * Piecing together the truth behind the hotel and its experiments
+
 
 ---
 
