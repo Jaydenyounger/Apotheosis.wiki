@@ -1,10 +1,13 @@
 # Gameplay Overview
 
-The player takes on the role of an unnamed private investigator drawn into a case in the central district of the city after a string of unexplained disappearances becomes tied to a single hotel. What initially appears to be a routine investigation quickly reveals something far more disturbing beneath the surface. Behind the polished exterior of a once-thriving luxury hotel lies a hidden cult operating in secrecy, conducting horrifying experiments beyond public knowledge.
+The player takes on the role of an unnamed private investigator drawn into a case in the central district of the city after a string of unexplained disappearances becomes tied to a single hotel. 
 
-The player is thrust directly into the center of a growing crisis and becomes trapped within the hotel with no clear path of escape. Underprepared and isolated from the outside world, they possess only limited defensive equipment: a compact shield that can be thrown and a stun gun intended more for survival than outright combat. As the situation escalates, the player is forced deeper into the hotel’s increasingly hostile interior, uncovering evidence of failed experiments, hidden rituals, and the terrifying reality behind the disappearances.
+What initially appears to be a routine investigation quickly reveals something far more disturbing beneath the surface: a hotel overrun by cultists devoted to the worship of an AI of unknown origin, whose ultimate goal is to merge a human with their artificial god.
+Behind the polished exterior of a once-thriving luxury hotel, the cult conducts horrifying experiments hidden from the public eye. Deep within the hotel’s restricted floors and sealed maintenance areas, unwilling victims are subjected to brutal procedures designed to fuse human consciousness with the cult’s artificial deity. Many of these experiments end in catastrophic failure, leaving behind unstable hosts whose bodies and minds have been permanently destroyed by the attempted integration.
+The player is thrust directly into the center of a growing crisis and becomes trapped within the hotel with no clear path of escape. Underprepared and isolated from the outside world, they possess only limited defensive equipment: a compact shield that can be thrown and bounced around and a custom-built stun gun intended more for defense than outright combat. 
 
-Survival depends on adaptability, observation, and resourcefulness. Players must investigate their surroundings, uncover clues, and overcome increasingly dangerous threats while slowly piecing together the truth hidden beneath the hotel.
+Survival depends on adaptability, observation, and resourcefulness. Players must carefully investigate their surroundings, uncover hidden clues, and overcome increasingly dangerous threats while slowly piecing together the truth buried beneath the hotel. Through environmental storytelling, scattered documents, and disturbing remnants of failed experiments, the player gradually connects the dots behind the disappearances, the cult’s true intentions, and the horrifying purpose of the AI they worship 
+
 
 ---
 
