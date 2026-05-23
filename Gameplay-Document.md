@@ -93,42 +93,14 @@ When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths
 
 Players can throw the shield to ricochet between enemies and surfaces, creating dynamic combat chains that reward positioning, timing, and environmental awareness. The shield can also be recalled at any moment, allowing players to redirect its path, interrupt enemies, or create layered offensive opportunities during encounters.
 
-
----
-
-# Kinetic
-
-Kinetic energy is stored in the shield and can be dispersed at will to do many things, like:
-
-> * Dispel raw Kinetic energy and blast enemies away
-> * Use kinetic energy to rebound the shield off objects
-> * Use and shield Related ability gained from fragments
-
-Kinetic energy is generated through interactions with the shield. The player gains Kinetic when the shield makes impactful contact with the environment or through deliberate actions. Kinetic is not generated when it is actively being spent to trigger abilities. Instead, it is built through moments such as:
-
-> * Throwing the shield without chaining a rebound
-> * Successfully blocking incoming attacks
-> * Intentionally striking or recalling the shield for direct impact
-
-Kinetic energy has a limited capacity, preventing the player from storing excessive amounts and encouraging active use.
-
-
 ---
 
 # The Pistol
 
+The player will be armed with a pistol-like weapon that does not deal much damage but has a powerful effect that spreads and can temporarily stagger enemies, giving time for the player to line up shots. 
 
 ---
 
-# Player Movement
-
-
----
-
-# Upgrades and progression
-
-
----
 
 
 
