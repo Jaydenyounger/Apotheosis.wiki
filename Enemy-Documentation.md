@@ -1,7 +1,3 @@
-# How will encounters play out?
-
----
-
 # Failed experiments
 
 ---
@@ -34,7 +30,7 @@
 
 ---
 
-# Cultsmen Brute
+# The cult general
 
 ---
 
