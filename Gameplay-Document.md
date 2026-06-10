@@ -91,6 +91,8 @@ When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths
 
 # The Shield
 
+<img width="762" height="362" alt="Shield Overview" src="https://github.com/user-attachments/assets/a92ce5d2-1ca2-442e-9812-e74b8cf03268" />
+
 Players can throw the shield to ricochet between enemies and surfaces, creating dynamic combat chains that reward positioning, timing, and environmental awareness. The shield can also be recalled at any moment, allowing players to redirect its path, interrupt enemies, or create layered offensive opportunities during encounters.
 
 ---
