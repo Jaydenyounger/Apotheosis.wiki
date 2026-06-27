@@ -4,9 +4,7 @@
 
 ## Enemies
 
-### Cultsman
-
-| Sound |
+| Cultsman Sound |
 |--------|
 | Footstep |
 | Jump |
