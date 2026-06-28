@@ -1,16 +1,16 @@
 # SFX Documentation
 
-**Current goal:** Create nested list of all sounds needed for the game
+**Current goal:** Create a nested list of all sounds needed for the game
 
 ## Enemies
 
 | Cultsman Sound |
 |--------|
-| Footstep |
+| Footsteps |
 | Jump |
 | Idle |
 | Damaged |
-| Dead |
+| Death |
 | Curious (investigating) |
 | Combat yelp |
 | Ready (Siege mode) |
