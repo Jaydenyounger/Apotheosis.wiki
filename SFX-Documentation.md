@@ -1,146 +1,209 @@
 # SFX Documentation
 
-**Current goal:** Create a nested list of all sounds needed for the game
+# Range Cultsman Sound
 
-## Enemies
+| **Sound** | **Description** |
+|------------|-----------------|
+| Footsteps | Light steps |
+| Jump | Quick and brief |
+| Land from a jump or while falling | Light for shorter heights and heavy for higher heights |
+| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. |
+| Taking damage | A few variations of getting hit. |
+| Staggered | Heavy version of taking damage. Add some variations. |
+| Death | grunts and dying sounds. |
+| Curious (investigating) | Call out that something is wrong or they see something. |
+| Combat yelp (Initializing combat state) | Calling out that they see the player. |
+| Ready (Siege mode) | reign hell, firing at the player. |
+| Shoot | Weapons that are attached to firing at the player |
+| Disappointment (miss) | Short and subtle grunts of disappointment |
+| Celebration (hit) | Got em… |
 
-### Heavy Cultsman
+---
 
-| Sound |
-|--------|
-| Footsteps |
-| Jump |
-| Idle |
-| Damaged |
-| Death |
-| Curious (investigating) |
-| Combat yelp |
-| Ready (Siege mode) |
-| Shoot |
-| Disappointment (miss) |
-| Celebration (hit) |
+# Heavy Cultsman Sound
 
-### Heavy Cultsman
+| **Sound** | **Description** |
+|------------|-----------------|
+| Footsteps | Heavy steps |
+| Jump | Slow and Heavy |
+| Land from a jump or while falling | Light for shorter heights and heavy for higher heights |
+| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. |
+| Taking damage | A few variations of getting hit. |
+| Staggered | Heavy version of taking damage. Add some variations. |
+| Death | grunts and dying sounds. |
+| Curious (investigating) | Call out that something is wrong or they see something. |
+| Combat yelp (Initializing combat state) | Calling out that they see the player. |
+| Disappointment (miss) | Short and subtle grunts of disappointment |
+| Celebration (hit) | Got em… |
+| Weapon Ready (Readying for a hit) | Breathing in and some vocal lines. |
+| Swing | Grunt and yell |
+| Slam | Impact from a hit. |
 
-| Sound |
-|--------|
-| Footstep |
-| Jump |
-| Idle |
-| Damaged |
-| Dead |
-| Curious (investigating) |
-| Combat yelp |
-| Weapon Ready |
-| Swing |
-| Slam |
+---
 
-### Failed Host 2050
+# Failed Host 2050
 
-| Sound |
-|--------|
-| Footstep |
-| Idle |
-| Damaged |
-| Dead |
-| Timestop start |
-| Timestop end |
-| Attack |
+| **Sound** | **Description** |
+|------------|-----------------|
+| Footstep | slow out-of-phase steps |
+| Idle | Mumbling and incoherent ramblings that don’t make sense. |
+| Damaged | Yells of agony and suffering. |
+| Death | A scream that has no pain and loud audio, like their suffering is over. |
+| Timestop start | Bassy sound that slows down to a halt. |
+| Timestop end | similar to time start, but in reverse. |
 
-### Failed Host 2217
+---
 
-| Sound |
-|--------|
-| Footstep |
-| Idle |
-| Damaged |
-| Dead |
-| Summon gravity thingy |
-| Attack |
+# Failed Host 2217
 
-### Failed Host 2319
+| **Sound** | **Description** |
+|------------|-----------------|
+| Idle | Mumbling and incoherent ramblings that don’t make sense. |
+| Damaged | Yells of agony and suffering. |
+| Death | A scream that has no pain and loud audio, like their suffering is over. |
+| Summon gravity | Go wild with the design. |
 
-| Sound |
-|--------|
-| Footstep |
-| Idle |
-| Damaged |
-| Dead |
-| Become invisible |
-| Become visible |
-| Attack |
+---
 
-### Cult Leader
+# Failed Host 2319
 
-| Sound |
-|--------|
-| Footstep |
-| Idle |
-| Damaged |
-| Dead |
-| Teleport |
-| Taunt |
-| Activate platform |
-| Attack |
+| **Sound** | **Description** |
+|------------|-----------------|
+| Idle | Mumbling and incoherent ramblings that don’t make sense. |
+| Damaged | Yells of agony and suffering. |
+| Death | A scream that has no pain and loud audio, like their suffering is over. |
+| Footstep | slow out-of-phase steps |
 
-### Perfect Host
+---
 
-| Sound |
-|--------|
-| Footstep |
-| Idle |
-| Shield damaged |
-| Damaged |
-| Dead |
-| Teleport |
-| Activate platform |
-| Attack |
-| Summon help |
+# Cult Leader
 
-### Cult General
+| **Sound** | **Description** |
+|------------|-----------------|
+| Teleport | go wild with the sound design. |
+| Death | One final line before disappearing into the ritual room, and one final sound before his death, one final line to cement him in our main character’s head. |
+| Taunt | When the player misses an attack, the cultist leader will look down on him. |
+| Activate platform | Raises his arm, and the environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. |
+| Attack | Manifesting projectiles that explode on impact. |
+| Footsteps | Normal steps |
+| Taking damage | A few variations of getting hit. |
 
-| Sound |
-|--------|
-| Footstep |
-| Idle |
-| Damaged |
-| Weak point hit |
-| Dead |
-| Attack (machine gun) |
-| Environment destruction |
+---
 
-## Player
+# Perfect host
 
-| Sound |
-|--------|
-| Idle |
-| Damaged |
-| Dead |
+| **Sound** | **Description** |
+|------------|-----------------|
+| Floating SFX | Distortions in the air. To be clear, the animations will show them floating in the air. |
+| Idle | Ancient and otherworld talking and mumbling. |
+| Shield damaged | Cracking, fracturing, and all things sci-fi. |
+| Death | The quiet desperation as the host clings to life. |
+| Taking damage | A few variations of getting hit. |
+| Teleport | go wild with the sound design. |
+| Activate platform | The environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. |
+| Summons help | Call for enemies |
+| Range attack | Barrage the player with explosive projectiles. |
+| Melee attack | Infuse energy into each attack and disperse it on hit. |
 
-### Shield
+---
 
-| Sound |
-|--------|
-| Throw |
-| Rebound |
-| Hit |
-| Miss |
-| Catch |
+# Cult General
 
-### Pistol
+| **Sound** | **Description** |
+|------------|-----------------|
+| Footsteps | Heavy steps |
+| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. |
+| Taking damage | A few variations of getting hit. |
+| Weak Points hit and damaged | Metal breaking and followed by an electric burst. |
+| Death | grunts and dying sounds and maybe some vocal lines. |
+| Melee attack | Heavy, slow melee attacks that have a lot of weight. |
+| Gatlin gun attack | Whatever a Gatlin gun sounds like, but give it some build-up and a slow release. |
 
-| Sound |
-|--------|
-| Charge |
-| Activate |
-| Cooldown fail |
+---
 
-### Fragments
+# Player
 
-| Sound |
-|--------|
-| Summon gravity thingy |
-| Timestop start |
-| Timestop end |
-| Become invisible |
-| Become visible |
+| **Sound** | **Description** |
+|------------|-----------------|
+| Running | Fast and heavier footsteps |
+| Taking damage | Short burst grunts and maybe some lines to follow up with. |
+| Walking | Slow and calm steps |
+| Crouch | Quiet and soft steps |
+| Death | Whatever a man sounds like when they are about to die. Might need some volunteers. |
+| Jump | Reaction from the main character. |
+| Land | feet slamming into the ground followed by a grunt. We need variations in low and high heights. |
+
+---
+
+# Shield
+
+| **Sound** | **Description** |
+|------------|-----------------|
+| Throw | A lot of force behind the throw, Wind getting pushed, and the player sounding like he went all out with the throw. |
+| Rebound | Sound from the shield hitting an object, and the shield's carrying force from impact and bouncing off. |
+| In the air | An idle sound of shield gliding in the air. |
+| Hit | Hitting an enemy or target. |
+| Catch | The catch of a heavy and fast metal object. Go all out. |
+
+---
+
+# The stun gun emphasizes the gun part
+
+| **Sound** | **Description** |
+|------------|-----------------|
+| Charging | Electric static that builds up over time. |
+| Shoot | Boom |
+| Projectile impact | The projectiles hitting a object or thing. |
+| Electric effect | Electricity is bad for electronics. |
+| Can’t shoot | Some indication that you can not shoot. |
+
+---
+
+# UI
+
+| **Sound** | **Description** |
+|------------|-----------------|
+| Option Hovered | When the player hovers over an option. |
+| On option selected | When the player selects an option. |
+| On option Unhovered | When the player stops hovering over an option. |
+
+---
+
+# Level 1: The hotel
+
+| **Audio** | **Description** |
+|------------|-----------------|
+| Music | The music that we associate with this level. |
+| Ambience | Quiet hotel atmosphere with distant HVAC hums, soft electrical buzzing, occasional settling noises, muffled elevator movement, pipes, and ventilation. |
+
+---
+
+# Level 2: The labs
+
+| **Audio** | **Description** |
+|------------|-----------------|
+| Music | The music that we associate with this level. |
+| Ambience | Cold and winds that echo through the caverns and tunnels, distant machinery, quiet scream of suffering. |
+
+---
+
+# Level 3: The Ritual Room
+
+| **Audio** | **Description** |
+|------------|-----------------|
+| Music | The music that we associate with this level. |
+| Ambience | the ancient and otherworldly sounds of the AI echoing through the area, distorted whispers, pulsing energy, resonating metallic structures, electrical interference, and distant ritualistic chanting. |
+
+---
+
+# Environmental Destruction
+
+| **Material** |
+|--------------|
+| Breaking Metal |
+| Breaking Concrete |
+| Breaking Stone |
+| Breaking Wood |
+| Breaking Dirt |
+| Breaking Electronics breaking |
+| Breaking Ceramic |
