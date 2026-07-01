@@ -65,7 +65,7 @@ The player faces the cult leader and defeats the cult leader - Player will have 
 
 Player reaches the ritual room - Player reaches the ritual room, where the experiments come to assimilate with the grand AI that the cult worships. 
 
-The player faces the assimilated cult leader - The cult leader assimilates with the AI, gaining new powers and stronger control over his followers. The player must face him in a critical battle. 
+The player faces the assimilated AI - The cult leader assimilates with the AI with the most recent victim. The player must face it in a critical battle. 
 
 Player Kills the Cult Leader - The player defeats the Cult Leader, and the AI is left in a bodyless state. If the player has killed and collected all failed host fragments, the player will assimilate with the AI. If the player does not collect all host fragments, the player will manage to prevent the AI from assimilating. 
 > Instead of the cult leader, the most recent person who disappeared becomes assimilated. 
