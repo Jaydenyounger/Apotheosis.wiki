@@ -37,21 +37,25 @@ Player opens the menu - The main menu will be presented as an interactive invest
 
 Player enters the hotel lobby and navigates to the 3rd floor - The player will experience the atmosphere of the hotel as it was meant to be seen: clean, elegant, and seemingly untouched by the horrors hidden beneath its surface. Despite its polished appearance, the building feels unnaturally empty, with long vacant hallways and silent rooms creating a constant sense of unease. Soft music echoes throughout the hotel, but something feels wrong. The melodies seem out of place, belonging to a different era, and occasionally fall out of sync as if the building itself is struggling to maintain the illusion of normality. These subtle disturbances hint that something beneath the surface is deeply broken.
 > Meet with the owner of the hotel to get access to the room 3027
+
 > The owner is the main suspect of the most recent disappearance; the player will build a case against this man.
 
 Player enters room 3027 - The player enters the room to investigate the most recent disappearance. At first glance, the scene appears undisturbed, but closer inspection reveals subtle clues that something is wrong. By searching the environment, examining evidence, and piecing together scattered information, the player begins to reconstruct the events leading up to the victim's disappearance.
 > A friend reported to our main player about the most recent disappearance and the last place they were at.
 
 Room 3027 gets invaded - Player will navigate their way down to get out of the hotel through the lobby. On the way down, the player will need to navigate around or fight against the cultists.
-> The owner/the right-hand man is waiting for the playerto come down to end him and any potential future investigations.
+> The owner/the right-hand man is waiting for the player to come down to end him and any potential future investigations.
+
 > He sent some men to get the player or kill him. 
 
 Player reaches the lobby - The entrance is blocked by debris brought in by the cultist's right-hand man.
 > They welded it shut.
+
 > Glass is bulletproof
 
 Player Defeats the Cultist's right-hand man - The player manages to defeat the right-hand man of the cult, but with no way out, and a large case that goes beyond what he thought. He dives deeper and finds the entry point that the cultists used to get into the hotel.
 > He is the guy who does the dirty work.
+
 > Owner of the hotel
 
 Player reaches the entry point beyond the hotel - The player reaches a series of caverns and tunnels, broken up by gathering points and labs that host different experiments.
@@ -65,6 +69,7 @@ The player faces the assimilated cult leader - The cult leader assimilates with 
 
 Player Kills the Cult Leader - The player defeats the Cult Leader, and the AI is left in a bodyless state. If the player has killed and collected all failed host fragments, the player will assimilate with the AI. If the player does not collect all host fragments, the player will manage to prevent the AI from assimilating. 
 > Instead of the cult leader, the most recent person who disappeared becomes assimilated. 
+
 > Cult leader dies with one final sacrifice.
 
 ---
