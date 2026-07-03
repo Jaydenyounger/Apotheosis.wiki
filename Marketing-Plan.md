@@ -21,6 +21,10 @@ I want to target a few audiences:
 
 ## Market analysis and future outlook of our game
 
+There is an open market of people who want to see a Captain America game come to the market. Besides Marvel 1943: Rise of Hydra, which is in utter development hell as of somewhat recently, the game’s release has been pushed back indefinitely, and there is no release date in sight. 
+Most games that use a shield as a primary weapon are always used as a defensive weapon to allow offensive play, or when the shield can be used in offensive play, particularly when it comes to throwing it. The shield is used as a basic tracking projectile that moves to a random target in a given area.  
+There are a small number of games that fulfill this niche, but are restricted when it comes to verticality (Besides the critically acclaimed game Aegis…).
+
 
 ---
 
