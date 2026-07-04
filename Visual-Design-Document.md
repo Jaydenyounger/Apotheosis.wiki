@@ -182,7 +182,9 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 ---
 
-# Asset List
+# Assets and concepts
+
+This is a list of all assets needed in the project, and concept art will be attached to each 
 
 
 
