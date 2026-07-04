@@ -38,9 +38,21 @@ The world is set in **2087 New York**, blending **cyberpunk** aesthetics with **
 
 The player will enter a hotel to investigate a recent disappearance. A fusion of sci-fi and art deco, clean architectural forms, elegant geometric detailing, and warm lighting that is polished.
 
+<img width="800" height="530" alt="image" src="https://github.com/user-attachments/assets/1f0c8b05-632b-4009-9d82-1ba1cad8694e" />
+<img width="800" height="530" alt="image" src="https://github.com/user-attachments/assets/7f15eda4-becf-466d-9fea-248008d7f6a5" />
+
+
 After that, the player descends beneath the hotel into a sprawling network of tunnels, defined by brutalist architecture, cold, imposing concrete forms that feel oppressive and monolithic. 
 
-Finally, ending with the player reaching the central hub of the game, a convergence point where the cult gathers to worship the AI and perform forced merges with their captured victims. This area feels distinctly otherworldly, purpose-built for ritualistic and sinister ends.
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/39c35baf-75ab-410d-9f16-09905c675d6c" />
+<img width="528" height="704" alt="image" src="https://github.com/user-attachments/assets/7139964a-9b51-49b6-bd67-78d5f8f54ae6" />
+<img width="750" height="563" alt="image" src="https://github.com/user-attachments/assets/56ef8843-9a43-4217-a41e-e6d2635e5845" />
+
+
+Finally, the player reaches the central hub of the game, a convergence point where the cult gathers to worship the AI and perform forced mergers with their captured victims. This area feels distinctly otherworldly, purpose-built for ritualistic and sinister ends.
+
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/098fb3e9-cabb-4d55-b21a-624882e0b799" />
+<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/76830caa-1da4-44cc-9a4f-6f2d1d770a02" />
 
 
 ---
