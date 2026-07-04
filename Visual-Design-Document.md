@@ -22,11 +22,25 @@ This project board contains the Art teams' unified Idea and vision for the proje
 
 # Setting
 
-The world is set in 2087 New York. A fusion of cyberpunk and Lovecraftian horror, the game centers on a player investigating a hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. This entity exists beyond conventional digital frameworks, something not just programmed, but awakened.
+The world is set in **2087 New York**, blending **cyberpunk** aesthetics with **Lovecraftian horror**. The player investigates a once-luxurious hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. Rather than being a conventional artificial intelligence, this entity exists beyond modern digital frameworks—something not merely programmed, but awakened.
 
-<img width="1126" height="536" alt="image" src="https://github.com/user-attachments/assets/edc05cf8-4934-4496-8216-5d0ec3b3c099" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/edc05cf8-4934-4496-8216-5d0ec3b3c099"
+       alt="Concept Art 1"
+       width="850">
+</p>
 
-<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/4fe93813-e8b8-4e0f-b622-16af290fa1d6" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4fe93813-e8b8-4e0f-b622-16af290fa1d6"
+       alt="Concept Art 2"
+       width="850">
+</p>
+
+The player will enter a hotel to investigate a recent disappearance. A fusion of sci-fi and art deco, clean architectural forms, elegant geometric detailing, and warm lighting that is polished.
+
+After that, the player descends beneath the hotel into a sprawling network of tunnels, defined by brutalist architecture, cold, imposing concrete forms that feel oppressive and monolithic. 
+
+Finally, ending with the player reaching the central hub of the game, a convergence point where the cult gathers to worship the AI and perform forced merges with their captured victims. This area feels distinctly otherworldly, purpose-built for ritualistic and sinister ends.
 
 
 ---
