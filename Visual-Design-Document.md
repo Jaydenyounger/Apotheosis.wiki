@@ -21,7 +21,6 @@ This project board contains the Art teams' unified Idea and vision for the proje
 ---
 
 # Setting
-
 The world is set in **2087 New York**, blending **cyberpunk** aesthetics with **Lovecraftian horror**. The player investigates a once-luxurious hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. Rather than being a conventional artificial intelligence, this entity exists beyond modern digital frameworks—something not merely programmed, but awakened.
 
 <table>
@@ -62,6 +61,9 @@ As the investigation progresses, the player descends beneath the hotel into an e
 <tr>
 <td align="center">
 <img src="https://github.com/user-attachments/assets/39c35baf-75ab-410d-9f16-09905c675d6c" alt="Tunnel Concept 1" width="260">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/7139964a-9b51-49b6-bd67-78d5f8f54ae6" alt="Tunnel Concept 2" width="260">
 </td>
 <td align="center">
 <img src="https://github.com/user-attachments/assets/56ef8843-9a43-4217-a41e-e6d2635e5845" alt="Tunnel Concept 3" width="260">
