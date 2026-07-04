@@ -1,6 +1,10 @@
 # About this document
 
+This document serves as the primary reference for the project's Sanity art direction, visual style, and production standards. It outlines the artistic vision, technical workflows, and design principles that guide the creation of environments, characters, props, visual effects, and user interface elements throughout development.
 
+The purpose of this document is to ensure consistency across all visual assets while providing clear expectations for the development team. By defining the project's artistic goals and technical requirements, team members can create content that fits within a unified visual identity and production pipeline.
+
+As development progresses, this document should be treated as a living reference. New guidelines, examples, and technical standards may be added or revised as the project's scope and artistic direction evolve.
 
 ---
 
