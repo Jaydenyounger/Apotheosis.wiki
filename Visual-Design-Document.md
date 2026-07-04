@@ -95,7 +95,7 @@ The final destination is the cult's central sanctuary—a vast ritual chamber wh
 
 ## Stylised Realism
 
-> Often referred to as **semi-realism**, stylised realism bridges the gap between photorealism and highly stylised art. It preserves believable proportions, physically based materials, lighting, and textures while intentionally exaggerating silhouettes, simplifying surface detail, and enhancing colour and contrast. The result is a visual style that feels grounded and immersive while remaining distinctive, expressive, and memorable.
+> Often referred to as **semi-realism**, stylised realism bridges the gap between photorealism and highly stylised art. It preserves believable proportions, physically based materials, lighting, and textures while intentionally exaggerating silhouettes, simplifying surface detail, and enhancing colour and contrast. The result is a visual style that feels grounded and immersive, yet remains distinctive, expressive, and memorable.
 
 <table>
 <tr>
@@ -111,14 +111,17 @@ The final destination is the cult's central sanctuary—a vast ritual chamber wh
 </tr>
 </table>
 
+
+
 ## Why This Style?
 
 > Stylised realism aligns well with the team's current skill set and production pipeline. Throughout our time at TU, we have developed experience using **Physically Based Rendering (PBR)** workflows, allowing us to create believable materials and lighting without pursuing the significant time investment required for full photorealism or highly stylised assets.
 
 > Choosing a stylised direction also gives the project a stronger visual identity. Exaggerated forms, cleaner shapes, and deliberate artistic choices make environments and characters more recognisable while reducing the need for extremely high-detail assets. Although stylised assets can require additional artistic iteration, the relatively small scope of the game, combined with the availability of high-quality marketplace assets that can be adapted to fit the art direction, makes this approach achievable within the project's development timeline.
 
-Our visual target draws inspiration from games such as **Dishonored** and **Bloodborne**. We aim to capture their oppressive atmosphere, memorable silhouettes, environmental storytelling, and Lovecraftian themes while reinterpreting these influences through a **cyberpunk** lens. The result is a world that blends decaying architecture with futuristic technology, neon lighting, and incomprehensible AI-driven horror into a cohesive visual identity.
 
+
+Our visual target draws inspiration from games such as **Dishonored** and **Bloodborne**. We aim to capture their oppressive atmosphere, memorable silhouettes, environmental storytelling, and Lovecraftian themes while reinterpreting these influences through a **cyberpunk** lens. The result is a world that blends decaying architecture with futuristic technology, neon lighting, and incomprehensible AI-driven horror into a cohesive visual identity.
 <table>
 <tr>
 <td align="center">
