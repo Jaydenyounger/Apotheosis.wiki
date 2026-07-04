@@ -25,6 +25,7 @@ This project board contains the Art teams' unified Idea and vision for the proje
 The world is set in 2087 New York. A fusion of cyberpunk and Lovecraftian horror, the game centers on a player investigating a hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. This entity exists beyond conventional digital frameworks, something not just programmed, but awakened.
 
 <img width="1126" height="536" alt="image" src="https://github.com/user-attachments/assets/edc05cf8-4934-4496-8216-5d0ec3b3c099" />
+
 <img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/4fe93813-e8b8-4e0f-b622-16af290fa1d6" />
 
 
