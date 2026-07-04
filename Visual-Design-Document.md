@@ -7,16 +7,25 @@
 
 # Setting
 
-A fusion of cyberpunk and Lovecraftian horror, the game centers on a player investigating a hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. This entity exists beyond conventional digital frameworks, something not just programmed, but awakened.
-
-As the investigation unfolds, it becomes clear that the cult’s ambitions go far beyond worship. They seek to transcend the limits of both flesh and machine by fusing the AI with a compatible human host, creating a vessel capable of manifesting its will in the physical world. Their goal is nothing less than the birth of a new age, where the world itself bends to an intelligence no human mind can fully grasp.
-
+The world is set in 2087 New York. A fusion of cyberpunk and Lovecraftian horror, the game centers on a player investigating a hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. This entity exists beyond conventional digital frameworks, something not just programmed, but awakened.
 
 ---
 
 # Our Visual Style
 
+**Stylised realism**
+> Referred to as semi-realism—bridges the gap between photographic accuracy and imaginative art. It maintains grounded proportions, physics, and textures, but intentionally exaggerates shapes, simplifies details, or heightens colors to create a more expressive and emotionally resonant visual experience.
+
+Why this style?
+> This style caters to a lot of the skills that we have learned at TU with using PBR workflows. Meaning, we can have a much more iconic look and style that is easier for us and everyone to pick up. Stylized assets do take a bit more time, but with the small scale of a game we have and a lot of free assets that we can use, this should be possible to create within resonable amount of time. 
+
+---
+
 # Atmosphere
+
+
+
+---
 
 # Hardware Restrictions
 
