@@ -53,9 +53,23 @@ The FPS genre is generally saturated and prevalent, but we believe that the shie
 
 ---
 
-## Social media
+## Social media Platforms
 
-Everyone on this team will have a significant role in advertising our game to the public.
+Everyone on this team will have a significant role in advertising our game to the public. Each side of development will handle certain aspects of our game and will showcase them to the public. Not all people on this team are not outright required, but I want to deeply encourage you to do so as a benefit professionally. 
 
+> **Artist**
+> Artist will release work when it is done on their own individual Artstation or any art-sharing platforms.
+
+> **Developers**
+> People who develop the systems will share documentation on the Itch. IO page.
+
+> **Sound artist**
+> Share SFX, Music, and other audio on their desired platform.
+
+**Instagram**
+Darbee will manage a dedicated account for this project to upload progress of the game. This can range from:
+* Gameplay footage
+* Visuals and audio
+* Maybe dedicated dev interviews
 
 ---
