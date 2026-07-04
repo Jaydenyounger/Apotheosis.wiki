@@ -256,3 +256,22 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ### Level 3: Environmental effects
 
 ---
+
+Scaling
+
+Asset production
+
+Character asset rigging
+
+UI production
+
+Level Production
+
+Asset formatting and organization (In engine)
+
+Asset formatting and organization (In Blender)
+
+VFX process
+
+Optimization
+
