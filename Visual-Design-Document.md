@@ -249,5 +249,10 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 ### The Assimilated AI attacks and actions
 
+### Level 1: Environmental effects
+
+### Level 2: Environmental effects
+
+### Level 3: Environmental effects
 
 ---
