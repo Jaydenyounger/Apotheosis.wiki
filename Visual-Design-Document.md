@@ -257,21 +257,57 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 ---
 
-Scaling
+# Scaling
 
-Asset production
 
-Character asset rigging
 
-UI production
+---
 
-Level Production
+# Asset production
 
-Asset formatting and organization (In engine)
 
-Asset formatting and organization (In Blender)
 
-VFX process
+---
 
-Optimization
+# Character asset rigging
+
+
+
+---
+
+# UI production
+
+
+
+---
+
+# Level Production
+
+
+
+---
+
+# Asset formatting and organization (In engine)
+
+
+
+---
+
+# Asset formatting and organization (In Blender)
+
+
+
+---
+
+# VFX process
+
+
+
+---
+
+# Optimization
+
+
+
+---
 
