@@ -25,7 +25,11 @@ Our visual target draws inspiration from games such as Dishonored and Bloodborne
 
 # Atmosphere
 
+As the player pushes deeper into the investigation, their descent begins to feel less like a search for answers and more like a fall into hell. The atmosphere reflects this unraveling.
 
+At the surface, warm interior lighting offers a false sense of comfort, contrasted by the cold, rain-soaked city beyond the windows. But as the player descends further, that warmth begins to fade. The palette shifts into colder blue tones, draining the space of familiarity and replacing it with something sterile and unnatural.
+
+By the time the player reaches the lowest depths, the world is consumed by deep reds, an overwhelming, suffocating hue that mirrors the scale of the cult’s influence and the chaos it has unleashed.
 
 ---
 
