@@ -191,7 +191,11 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 ### **Stun gun**
 
-### **Failed Host**
+### **Failed experiment 2050**
+
+### **Failed experiment 2217**
+
+### **Failed experiment 2319**
 
 ### **The Cultsman right hand man**
 
@@ -227,5 +231,23 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ### Enemy UI
 
 ### Boss UI
+
+## VFX concepts
+### Main character attacks and actions
+
+### Failed experiment 2050 actions and behaviors
+
+### Failed experiment 2217 actions and behaviors
+
+### Failed experiment 2319 actions and behaviors
+
+### The heavy Cultsman attacks and actions
+
+### The light Cultsman attacks and actions
+
+### The Cult leader attacks and actions
+
+### The Assimilated AI attacks and actions
+
 
 ---
