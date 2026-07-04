@@ -179,6 +179,8 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ---
 
 # Enemies
+## Overall cultist design
+
 
 ## The Heavy cultist
 
@@ -186,15 +188,16 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ## The cultist
 
 
+## The Cult Leader
+
+
+## The Cult Leader's right-hand man
+
+
+
 ---
 
 # Main character
-
-
-
----
-
-# Bosses
 
 
 
@@ -207,18 +210,6 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ---
 
 # The AI
-
-
-
----
-
-# The Cult Leader
-
-
-
----
-
-# The Cult Leader's right-hand man
 
 
 
@@ -243,6 +234,8 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ---
 
 # Level 3: The ritual room
+
+
 
 ---
 
