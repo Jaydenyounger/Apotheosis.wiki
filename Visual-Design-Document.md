@@ -288,6 +288,9 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ---
 
 # Asset formatting and organization (In engine)
+### Asset manager
+
+
 ### Asset naming convention
 | Prefix | Description |
 |--------|-------------|
@@ -312,6 +315,9 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 | `NiaE_AssetName` | Niagara Emitter |
 | `NiaP_AssetName` | Niagara Particle System |
 
+File organization
+
+
 ---
 
 # Asset formatting and organization (In Blender)
@@ -332,7 +338,7 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 ---
 
-Asset flipping guidelines and processes
+# Asset flipping guidelines and processes
 
 
 
