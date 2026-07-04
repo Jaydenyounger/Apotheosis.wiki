@@ -2,6 +2,12 @@
 
 ---
 
+## Advantages
+
+We are entering a subset of FPS that is not saturated that can help us stand out 
+
+---
+
 ## Platforms
 
 Project: Sanity (Name still pending), will release January 7th, 2027, to the PC market. The game will be hosted on Steam and Itch.io starting on August 10th and will remain till the eventual final release of the game. 
@@ -33,10 +39,13 @@ There are a small number of games that fulfill this niche, but are restricted wh
 
 ## Competitors
 
+The FPS genre is generally saturated and prevalent, but we believe that the shield mechanic will help us stand out from the crowd. Most games tend to focus either on firearms or heavily narrative-driven gameplay, which often feels simple. We hope our unique approach will make a difference.
 
 ---
 
 ## Social media
+
+Everyone on this team will have a significant role in advertising our game to the public.
 
 
 ---
