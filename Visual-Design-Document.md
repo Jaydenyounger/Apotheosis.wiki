@@ -219,11 +219,6 @@ The primary attributes of their design are:
 - Slow, deliberate movement that conveys immense weight and strength.
 - A visual contrast between ancient ritualistic clothing and advanced futuristic technology.
 
-<img width="236" height="393" alt="image" src="https://github.com/user-attachments/assets/fb5b64f6-85bc-43ed-ba27-633e5d1730c0" />
-<img width="236" height="338" alt="image" src="https://github.com/user-attachments/assets/ac50cff0-971f-4633-a367-84647cf30c4f" />
-<img width="1000" height="1153" alt="image" src="https://github.com/user-attachments/assets/74767dee-7050-4cb5-ade8-0d67edc08b17" />
-<img width="570" height="570" alt="image" src="https://github.com/user-attachments/assets/a7bd6666-7819-4870-91fb-62e5c41ca4f1" />
-
 <table>
 <tr>
 <td align="center">
