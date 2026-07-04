@@ -178,6 +178,74 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 ---
 
+# Enemies
+
+## The Heavy cultist
+
+
+## The cultist
+
+
+---
+
+# Main character
+
+
+
+---
+
+# Bosses
+
+
+
+---
+
+# Victim
+
+
+
+---
+
+# The AI
+
+
+
+---
+
+# The Cult Leader
+
+
+
+---
+
+# The Cult Leader's right-hand man
+
+
+
+---
+
+# The Failed Experiments
+
+
+
+---
+
+# Level 1: The Hotel
+
+
+
+---
+
+# Level 2: The caves and caverns
+
+
+
+---
+
+# Level 3: The ritual room
+
+---
+
 # VFX and Particle Effects
 
 
