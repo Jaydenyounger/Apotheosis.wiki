@@ -138,13 +138,17 @@ Our visual target draws inspiration from games such as **Dishonored** and **Bloo
 
 # Atmosphere
 
-<img width="2041" height="402" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/08a1a110-01f0-4046-b199-3dbeef5270c5" />
+<img src="https://github.com/user-attachments/assets/08a1a110-01f0-4046-b199-3dbeef5270c5"
+     alt="Colour Progression Diagram"
+     width="900">
 
-As the player pushes deeper into the investigation, their descent begins to feel less like a search for answers and more like a fall into hell. The atmosphere reflects this unraveling.
+As the player pushes deeper into the investigation, their descent gradually transforms from a search for answers into a journey through a living nightmare. The game's colour palette reinforces this progression, visually reflecting the player's descent into the cult's hidden world.
 
-At the surface, warm interior lighting offers a false sense of comfort, contrasted by the cold, rain-soaked city beyond the windows. But as the player descends further, that warmth begins to fade. The palette shifts into colder blue tones, draining the space of familiarity and replacing it with something sterile and unnatural.
+The experience begins with **warm amber lighting** inside the hotel, creating an inviting atmosphere that contrasts with the **cold, rain-soaked blues** of the city outside. Although the hotel appears welcoming, subtle visual inconsistencies hint that something is deeply wrong beneath its polished surface.
 
-By the time the player reaches the lowest depths, the world is consumed by deep reds, an overwhelming, suffocating hue that mirrors the scale of the cult’s influence and the chaos it has unleashed.
+As the player descends into the underground tunnels, the warmth slowly disappears. Cool blue lighting dominates the environment, creating spaces that feel sterile, oppressive, and devoid of life. The architecture becomes increasingly industrial and monolithic, reinforcing the feeling that the player is moving further away from the familiar world.
+
+At the lowest depths, the palette shifts almost entirely to **deep crimson reds**. This overwhelming colour represents the cult's domain—a place consumed by ritual, violence, and the incomprehensible influence of the awakened AI. The transition from warm to cold to red serves as a visual narrative, guiding the player through each stage of the investigation while reinforcing the growing sense of dread and the descent into horror.
 
 ---
 
