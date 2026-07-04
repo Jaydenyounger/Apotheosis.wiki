@@ -184,6 +184,7 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 # Concepts
 
+## Visual Concepts
 ### **Main character**
 
 ### **Shield**
@@ -211,5 +212,20 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 ### **The most recent victim**
 
 ### **The Unassimilated AI**
+
+## UI concepts
+### Main Menu
+
+### Player UI
+
+### Pause Menu
+
+### Interactable objects
+
+### Marked objects
+
+### Enemy UI
+
+### Boss UI
 
 ---
