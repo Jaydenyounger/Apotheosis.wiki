@@ -24,35 +24,70 @@ This project board contains the Art teams' unified Idea and vision for the proje
 
 The world is set in **2087 New York**, blending **cyberpunk** aesthetics with **Lovecraftian horror**. The player investigates a once-luxurious hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. Rather than being a conventional artificial intelligence, this entity exists beyond modern digital frameworks—something not merely programmed, but awakened.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/edc05cf8-4934-4496-8216-5d0ec3b3c099"
-       alt="Concept Art 1"
-       width="850">
-</p>
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/edc05cf8-4934-4496-8216-5d0ec3b3c099" alt="Cyberpunk Concept Art" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/4fe93813-e8b8-4e0f-b622-16af290fa1d6" alt="Lovecraftian AI Concept Art" width="400">
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4fe93813-e8b8-4e0f-b622-16af290fa1d6"
-       alt="Concept Art 2"
-       width="850">
-</p>
+---
 
-The player will enter a hotel to investigate a recent disappearance. A fusion of sci-fi and art deco, clean architectural forms, elegant geometric detailing, and warm lighting that is polished.
+## The Hotel
 
-<img width="800" height="530" alt="image" src="https://github.com/user-attachments/assets/1f0c8b05-632b-4009-9d82-1ba1cad8694e" />
-<img width="800" height="530" alt="image" src="https://github.com/user-attachments/assets/7f15eda4-becf-466d-9fea-248008d7f6a5" />
+The player begins their investigation inside a once-prestigious hotel after a recent disappearance. The environment combines **science fiction** with **Art Deco** influences, featuring clean architectural forms, elegant geometric detailing, polished materials, and warm lighting. While the hotel appears refined and inviting, subtle inconsistencies hint that something beneath the surface is deeply wrong.
 
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/1f0c8b05-632b-4009-9d82-1ba1cad8694e" alt="Hotel Interior Concept 1" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/7f15eda4-becf-466d-9fea-248008d7f6a5" alt="Hotel Interior Concept 2" width="400">
+</td>
+</tr>
+</table>
 
-After that, the player descends beneath the hotel into a sprawling network of tunnels, defined by brutalist architecture, cold, imposing concrete forms that feel oppressive and monolithic. 
+---
 
-<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/39c35baf-75ab-410d-9f16-09905c675d6c" />
-<img width="528" height="704" alt="image" src="https://github.com/user-attachments/assets/7139964a-9b51-49b6-bd67-78d5f8f54ae6" />
-<img width="750" height="563" alt="image" src="https://github.com/user-attachments/assets/56ef8843-9a43-4217-a41e-e6d2635e5845" />
+## Underground Tunnels
 
+As the investigation progresses, the player descends beneath the hotel into an expansive network of underground tunnels. The visual style shifts toward **brutalist architecture**, replacing elegance with massive concrete structures, stark geometry, and oppressive industrial spaces. Cold lighting and monolithic construction reinforce the feeling that the player is venturing into something hidden from the world above.
 
-Finally, the player reaches the central hub of the game, a convergence point where the cult gathers to worship the AI and perform forced mergers with their captured victims. This area feels distinctly otherworldly, purpose-built for ritualistic and sinister ends.
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/39c35baf-75ab-410d-9f16-09905c675d6c" alt="Tunnel Concept 1" width="260">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/7139964a-9b51-49b6-bd67-78d5f8f54ae6" alt="Tunnel Concept 2" width="260">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/56ef8843-9a43-4217-a41e-e6d2635e5845" alt="Tunnel Concept 3" width="260">
+</td>
+</tr>
+</table>
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/098fb3e9-cabb-4d55-b21a-624882e0b799" />
-<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/76830caa-1da4-44cc-9a4f-6f2d1d770a02" />
+---
+
+## The Ritual Chamber
+
+The final destination is the cult's central sanctuary—a vast ritual chamber where followers worship the awakened AI and carry out forced human-AI mergers on their victims. This environment abandons conventional architecture in favor of an unsettling fusion of technology, impossible geometry, and cosmic horror. It is designed to feel alien, ritualistic, and far removed from the reality the player first entered.
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/098fb3e9-cabb-4d55-b21a-624882e0b799" alt="Ritual Chamber Concept 1" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/76830caa-1da4-44cc-9a4f-6f2d1d770a02" alt="Ritual Chamber Concept 2" width="400">
+</td>
+</tr>
+</table>
 
 
 ---
