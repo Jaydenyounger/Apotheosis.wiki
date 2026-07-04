@@ -273,6 +273,10 @@ The primary attributes of their design are:
 
 ## The Cult Leader
 
+The central figure behind the cult’s operations, the one orchestrating everything from the shadows. Their appearance should reflect authority. Their body is composed, controlled, augmented with precise, intentional cybernetics rather than chaotic excess. Their design suggests someone who has willingly embraced the process and come closer than anyone else to achieving harmony with the AI.
+
+<img width="654" height="998" alt="image" src="https://github.com/user-attachments/assets/8f5e3b2b-8ae3-4131-a16d-d188fbaac249" />
+
 
 ## The Cult Leader's right-hand man
 
@@ -286,13 +290,13 @@ The primary attributes of their design are:
 
 ---
 
-# Victim
+# Jane (The most recent disappearance victim)
 
 
 
 ---
 
-# The AI
+# The AI 
 
 
 
@@ -300,7 +304,11 @@ The primary attributes of their design are:
 
 # The Failed Experiments
 
+## **Failed experiment 2050**
 
+## **Failed experiment 2217**
+
+## **Failed experiment 2319**
 
 ---
 
