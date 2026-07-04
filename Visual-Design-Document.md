@@ -183,7 +183,7 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 The player will encounter two primary enemy archetypes: the **Cultsman** and the **Heavy Cultsman**. While both enemies originate from the same cult, they fulfil different combat roles and share a common visual identity.
 
-Their clothing is intentionally deceptive. Each cultist is draped in long ceremonial cloaks that conceal extensive cybernetic augmentation beneath. As the player engages them in combat, glimpses of exposed machinery, reinforced limbs, synthetic musculature, and implanted technology reveal that these followers have willingly sacrificed much of their humanity in pursuit of serving the awakened AI. Their cybernetic enhancements draw inspiration from the **Maelstrom gang** in *Cyberpunk 2077*, combining brutal industrial modifications with ritualistic clothing to create an unsettling fusion of technology and religious fanaticism.
+Their clothing is intentionally deceptive. Each cultist is draped in ceremonial cloaks and clothing that conceal extensive cybernetic augmentation beneath. As the player engages them in combat, glimpses of exposed machinery, reinforced limbs, synthetic musculature, and implanted technology reveal that these followers have willingly sacrificed much of their humanity in pursuit of serving the awakened AI. Their cybernetic enhancements draw inspiration from the **Maelstrom gang** in *Cyberpunk 2077*, combining brutal industrial modifications with ritualistic clothing to create an unsettling fusion of technology and religious fanaticism.
 
 <table>
 <tr>
@@ -204,8 +204,42 @@ Their clothing is intentionally deceptive. Each cultist is draped in long ceremo
 </tr>
 </table>
 
-## The Heavy cultist
+## The Heavy Cultsman
 
+The **Heavy Cultsman** serves as the game's frontline enemy, acting as a durable melee combatant capable of absorbing large amounts of damage while pressuring the player at close range. Their role is to block the player's advance, force movement, and create openings for other cultists to attack.
+
+Visually, Heavy Cultsmen are significantly larger than standard cultists. Their extensive cybernetic augmentations have transformed them into towering, heavily reinforced figures, sacrificing agility for raw strength and resilience.
+
+The primary attributes of their design are:
+
+- Large, imposing silhouette that is immediately recognisable.
+- Heavy industrial cybernetic enhancements inspired by brutal machinery.
+- Bulky armour plating integrated into exposed cybernetics.
+- Powerful melee weapons and reinforced mechanical arms designed for close-quarters combat.
+- Slow, deliberate movement that conveys immense weight and strength.
+- A visual contrast between ancient ritualistic clothing and advanced futuristic technology.
+
+<img width="236" height="393" alt="image" src="https://github.com/user-attachments/assets/fb5b64f6-85bc-43ed-ba27-633e5d1730c0" />
+<img width="236" height="338" alt="image" src="https://github.com/user-attachments/assets/ac50cff0-971f-4633-a367-84647cf30c4f" />
+<img width="1000" height="1153" alt="image" src="https://github.com/user-attachments/assets/74767dee-7050-4cb5-ade8-0d67edc08b17" />
+<img width="570" height="570" alt="image" src="https://github.com/user-attachments/assets/a7bd6666-7819-4870-91fb-62e5c41ca4f1" />
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/fb5b64f6-85bc-43ed-ba27-633e5d1730c0" alt="Heavy Cultsman Concept 1" width="180">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/ac50cff0-971f-4633-a367-84647cf30c4" alt="Heavy Cultsman Concept 2" width="180">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/74767dee-7050-4cb5-ade8-0d67edc08b17" alt="Heavy Cultsman Concept 3" width="300">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/a7bd6666-7819-4870-91fb-62e5c41ca4f1" alt="Heavy Cultsman Concept 4" width="220">
+</td>
+</tr>
+</table>
 
 ## The cultist
 
