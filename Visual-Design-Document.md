@@ -16,7 +16,7 @@ As development progresses, this document should be treated as a living reference
        width="800">
 </p>
 
-This project board contains the Art teams' unified Idea and vision for the project.
+This project board contains the Art teams' unified Idea and vision for the project. ranging from the style to the world and character design.
 
 ---
 
