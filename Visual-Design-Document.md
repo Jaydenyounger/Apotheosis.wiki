@@ -14,10 +14,12 @@ The world is set in 2087 New York. A fusion of cyberpunk and Lovecraftian horror
 # Our Visual Style
 
 **Stylised realism**
-> Referred to as semi-realism—bridges the gap between photographic accuracy and imaginative art. It maintains grounded proportions, physics, and textures, but intentionally exaggerates shapes, simplifies details, or heightens colors to create a more expressive and emotionally resonant visual experience.
+> Often referred to as semi-realism, stylised realism bridges the gap between photorealism and highly stylised art. It preserves believable proportions, physically based materials, lighting, and textures while intentionally exaggerating silhouettes, simplifying surface detail, and enhancing colour and contrast. The result is a visual style that feels grounded and immersive while remaining distinctive, expressive, and memorable.
 
 Why this style?
-> This style caters to a lot of the skills that we have learned at TU with using PBR workflows. Meaning, we can have a much more iconic look and style that is easier for us and everyone to pick up. Stylized assets do take a bit more time, but with the small scale of a game we have and a lot of free assets that we can use, this should be possible to create within resonable amount of time. 
+> Stylised realism aligns well with the team's current skill set and production pipeline. Throughout our time at TU, we have developed experience using Physically Based Rendering (PBR) workflows, allowing us to create believable materials and lighting without pursuing the significant time investment required for full photorealism and or stylized assets. Choosing a stylised direction also gives the project a stronger visual identity. Exaggerated forms, cleaner shapes, and deliberate artistic choices make environments and characters more recognisable while reducing the need for extremely high-detail assets. Although stylised assets can require additional artistic iteration, the relatively small scope of the game, combined with the availability of high-quality marketplace assets that can be adapted to fit the art direction, makes this approach achievable within the project's development timeline.
+
+Our visual target draws inspiration from games such as Dishonored and Bloodborne. We want to capture their dark, oppressive atmosphere, striking environmental storytelling, memorable character silhouettes, and unsettling Lovecraftian influences. Rather than recreating these aesthetics directly, we will reinterpret them through a cyberpunk lens, blending decaying and modern architecture, advanced technology, neon lighting, and mysterious AI-driven horror into a cohesive and unique visual identity.
 
 ---
 
