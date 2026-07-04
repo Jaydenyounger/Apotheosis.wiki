@@ -64,9 +64,6 @@ As the investigation progresses, the player descends beneath the hotel into an e
 <img src="https://github.com/user-attachments/assets/39c35baf-75ab-410d-9f16-09905c675d6c" alt="Tunnel Concept 1" width="260">
 </td>
 <td align="center">
-<img src="https://github.com/user-attachments/assets/7139964a-9b51-49b6-bd67-78d5f8f54ae6" alt="Tunnel Concept 2" width="260">
-</td>
-<td align="center">
 <img src="https://github.com/user-attachments/assets/56ef8843-9a43-4217-a41e-e6d2635e5845" alt="Tunnel Concept 3" width="260">
 </td>
 </tr>
