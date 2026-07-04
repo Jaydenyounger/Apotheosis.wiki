@@ -181,6 +181,28 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 # Enemies
 ## Overall cultist design
 
+The player will encounter two primary enemy archetypes: the **Cultsman** and the **Heavy Cultsman**. While both enemies originate from the same cult, they fulfil different combat roles and share a common visual identity.
+
+Their clothing is intentionally deceptive. Each cultist is draped in long ceremonial cloaks that conceal extensive cybernetic augmentation beneath. As the player engages them in combat, glimpses of exposed machinery, reinforced limbs, synthetic musculature, and implanted technology reveal that these followers have willingly sacrificed much of their humanity in pursuit of serving the awakened AI. Their cybernetic enhancements draw inspiration from the **Maelstrom gang** in *Cyberpunk 2077*, combining brutal industrial modifications with ritualistic clothing to create an unsettling fusion of technology and religious fanaticism.
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/ea6cbc03-4a8f-4889-857b-d6e4b6bc19a1" alt="Cybernetic Inspiration" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/b8bc745a-966a-49e7-9d37-710d1646106f" alt="Cult Cloak Inspiration" width="180">
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/47071f7e-e8b7-4896-9cd0-c7ced02108c4" alt="Cybernetic Character Concept" width="300">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/e1eb4983-882f-48de-b60c-18d54e7f9454" alt="Maelstrom Inspiration" width="400">
+</td>
+</tr>
+</table>
 
 ## The Heavy cultist
 
