@@ -4,7 +4,17 @@
 
 ## Advantages
 
-We are entering a subset of FPS that is not saturated that can help us stand out 
+* We are entering a subset of FPS that is not saturated, which can help us stand out. 
+* There is a demand for a Captain America game where you can throw a shield.
+* People like to developement process of a game, we can show them.
+* We are a small studio, Indie is in...
+
+---
+
+## Restrictions and disadvantages
+
+* No money for huge advertising campaigns.
+* Time window between development and release
 
 ---
 
