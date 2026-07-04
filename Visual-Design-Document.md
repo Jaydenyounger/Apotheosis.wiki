@@ -144,7 +144,7 @@ Our visual target draws inspiration from games such as **Dishonored** and **Bloo
 
 As the player pushes deeper into the investigation, their descent gradually transforms from a search for answers into a journey through a living nightmare. The game's colour palette reinforces this progression, visually reflecting the player's descent into the cult's hidden world.
 
-The experience begins with **warm amber lighting** inside the hotel, creating an inviting atmosphere that contrasts with the **cold, rain-soaked blues** of the city outside. Although the hotel appears welcoming, subtle visual inconsistencies hint that something is deeply wrong beneath its polished surface.
+The experience begins with **warm amber lighting** inside the hotel, creating an inviting atmosphere that contrasts with the **cold, rain-soaked blues** of the city outside. Although the hotel appears welcoming, subtle visual and audio inconsistencies hint that something is deeply wrong beneath its polished surface.
 
 As the player descends into the underground tunnels, the warmth slowly disappears. Cool blue lighting dominates the environment, creating spaces that feel sterile, oppressive, and devoid of life. The architecture becomes increasingly industrial and monolithic, reinforcing the feeling that the player is moving further away from the familiar world.
 
