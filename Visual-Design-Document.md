@@ -236,8 +236,40 @@ The primary attributes of their design are:
 </tr>
 </table>
 
-## The cultist
+## The Cultsman
 
+The **Cultsman** is the game's primary ranged enemy, providing sustained suppressive fire and forcing the player to stay mobile. Unlike the Heavy Cultsman, they rely on speed, positioning, and coordinated attacks rather than durability. Their role is to pressure the player from a distance while supporting heavier frontline units.
+
+Visually, Cultsmen retain the same ceremonial robes and cybernetic aesthetic as their heavier counterparts but possess a much leaner silhouette. Their bodies have been extensively modified with lightweight mechanical enhancements, allowing them to move quickly while integrating weapon systems directly into their arms. These are built-in automatic firearms.
+
+The primary attributes of their design are:
+
+- Slim, agile silhouette that contrasts with the Heavy Cultsman.
+- Arm-mounted automatic weapons integrated into cybernetic limbs.
+- Lightweight cybernetic enhancements focused on mobility.
+- Long ceremonial robes and hoods that conceal extensive augmentation.
+- Fast, aggressive movement that encourages the player to reposition.
+- Exposed mechanical components that contrast with ritualistic clothing.
+- A visual balance between religious symbolism and advanced technology.
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/e5c495c7-7b82-4fd0-ac8f-b3878fb31e52" alt="Cultsman Concept 1" width="320">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/30eb6017-d2b2-4454-8d61-b3de78154182" alt="Cultsman Concept 2" width="320">
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/753e5f16-78f5-4540-98cc-24308075ff6c" alt="Cultsman Concept 3" width="320">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/fa1ded29-4299-4a23-ad24-3bc434692bcf" alt="Cultsman Concept 4" width="320">
+</td>
+</tr>
+</table>
 
 ## The Cult Leader
 
