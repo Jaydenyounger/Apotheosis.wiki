@@ -184,32 +184,32 @@ At the lowest depths, the palette shifts almost entirely to **deep crimson reds*
 
 # Concepts
 
-**### Main character**
+### **Main character**
 
-**### Shield**
+### **Shield**
 
-**### Stun gun**
+### **Stun gun**
 
-**### Failed Host**
+### **Failed Host**
 
-**### The Cultsman right hand man**
+### **The Cultsman right hand man**
 
-**### The heavy Cultsman**
+### **The heavy Cultsman**
 
-**### The light Cultsman**
+### **The light Cultsman**
 
-**### The Cult leader**
+### **The Cult leader**
 
-**### The Assimilated AI**
+### **The Assimilated AI**
 
-**### Level 1: The hotel**
+### **Level 1: The hotel**
 
-**### Level 2: The caverns**
+### **Level 2: The caverns**
 
-**### Level 3: The Ritual Room**
+### **Level 3: The Ritual Room**
 
-**### The most recent victim**
+### **The most recent victim**
 
-**### The Unassimilated AI**
+### **The Unassimilated AI**
 
 ---
