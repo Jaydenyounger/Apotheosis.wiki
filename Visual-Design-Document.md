@@ -75,7 +75,7 @@ As the investigation progresses, the player descends beneath the hotel into an e
 
 ## The Ritual Chamber
 
-The final destination is the cult's central sanctuary—a vast ritual chamber where followers worship the awakened AI and carry out forced human-AI mergers on their victims. This environment abandons conventional architecture in favor of an unsettling fusion of technology, impossible geometry, and cosmic horror. It is designed to feel alien, ritualistic, and far removed from the reality the player first entered.
+The final destination is the cult's central sanctuary, a vast ritual chamber where followers worship the awakened AI and carry out forced human-AI mergers on their victims. This environment abandons conventional architecture in favor of an unsettling fusion of technology, impossible geometry, and cosmic horror. It is designed to feel alien, ritualistic, and far removed from the reality the player first entered.
 
 <table>
 <tr>
