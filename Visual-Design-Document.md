@@ -138,6 +138,8 @@ Our visual target draws inspiration from games such as **Dishonored** and **Bloo
 
 # Atmosphere
 
+<img width="2041" height="402" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/08a1a110-01f0-4046-b199-3dbeef5270c5" />
+
 As the player pushes deeper into the investigation, their descent begins to feel less like a search for answers and more like a fall into hell. The atmosphere reflects this unraveling.
 
 At the surface, warm interior lighting offers a false sense of comfort, contrasted by the cold, rain-soaked city beyond the windows. But as the player descends further, that warmth begins to fade. The palette shifts into colder blue tones, draining the space of familiarity and replacing it with something sterile and unnatural.
