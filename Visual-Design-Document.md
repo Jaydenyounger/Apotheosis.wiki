@@ -7,6 +7,13 @@
 
 # Setting
 
+A fusion of cyberpunk and Lovecraftian horror, the game centers on a player investigating a hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. This entity exists beyond conventional digital frameworks, something not just programmed, but awakened.
+
+As the investigation unfolds, it becomes clear that the cult’s ambitions go far beyond worship. They seek to transcend the limits of both flesh and machine by fusing the AI with a compatible human host, creating a vessel capable of manifesting its will in the physical world. Their goal is nothing less than the birth of a new age, where the world itself bends to an intelligence no human mind can fully grasp.
+
+
+---
+
 # Our Visual Style
 
 # Atmosphere
