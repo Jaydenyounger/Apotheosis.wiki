@@ -346,17 +346,19 @@ The primary attributes of the exoskeleton are:
 
 Set in 2087 New York, you take the role of an unnamed Private investigator, drawn into a case in the central district of the city, because of a string of unexplained disappearances tied to one hotel.
 
-| Info |
-| Name: Jack Price |
-| Age: 32 |
-| Gender: Male |
-| Date of Birth: June 13, 2055 |
-| Occupation: Private Investigator |
-| Current Residence: Astoria, New York |
-| Race: White |
-| Height: 5ft,10in |
-| Weight: 195 lbs |
-| Eye color: Brown |
+## Info
+| **Attribute** | **Information** |
+|--------------|-----------------|
+| **Name** | Jack Price |
+| **Age** | 32 |
+| **Gender** | Male |
+| **Date of Birth** | June 13, 2055 |
+| **Occupation** | Private Investigator |
+| **Current Residence** | Astoria, New York |
+| **Race** | White |
+| **Height** | 5 ft 10 in (178 cm) |
+| **Weight** | 195 lbs (88.5 kg) |
+| **Eye Colour** | Brown |
 
 
 ## Clothing
