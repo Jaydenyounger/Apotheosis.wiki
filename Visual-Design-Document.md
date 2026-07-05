@@ -278,9 +278,67 @@ The central figure behind the cult’s operations, the one orchestrating everyth
 <img width="654" height="998" alt="image" src="https://github.com/user-attachments/assets/8f5e3b2b-8ae3-4131-a16d-d188fbaac249" />
 
 
-## The Cult Leader's right-hand man
+## The Cult Leader's Right-Hand Man
 
+The **Cult Leader's Right-Hand Man** is one of the cult's highest-ranking members and is responsible for identifying, capturing, and delivering potential test subjects for assimilation with the awakened AI. Acting as both an enforcer and recruiter, he ensures the cult's experiments continue while maintaining order among its followers.
 
+Unlike the other cultists, his appearance is deliberately restrained. As the **hotel manager**, he is the first major character the player encounters and must appear approachable and trustworthy. Rather than hiding beneath ceremonial robes or displaying extensive cybernetic modifications, he presents himself as calm, composed, and professional. This carefully maintained façade allows him to seamlessly interact with guests while concealing his true allegiance to the cult.
+
+Although he appears largely human, subtle visual details reveal his true nature. Carefully integrated cybernetic enhancements, discreet cult insignia, and ceremonial accessories hint at his devotion without immediately exposing him. His fiery orange-red eyes remain hidden behind tinted glasses, giving him an unsettling presence that only becomes apparent when his mask of professionalism begins to slip. His design intentionally contrasts with the grotesque appearance of the lower-ranking cultists, reflecting both his elevated status and calculated personality.
+
+The primary attributes of his design are:
+
+- Well-groomed and professionally dressed appearance.
+- Minimal but high-quality cybernetic enhancements.
+- Subtle cult symbolism integrated into clothing and accessories.
+- Calm, confident posture that conveys authority.
+- Human appearance that allows him to blend into public settings.
+- A balance between sophistication, corporate professionalism, and hidden fanaticism.
+- Fiery orange-red eyes concealed behind tinted glasses.
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/24897f20-0b79-4435-a14a-b558c510dd8a" alt="Right-Hand Man Inspiration 1" width="280">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/9a60391e-3e89-441e-b5e6-c70252ad4ff5" alt="Right-Hand Man Inspiration 2" width="280">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/b75df6a7-bbaa-44cb-a232-3181dc53793d" alt="Right-Hand Man Inspiration 3" width="180">
+</td>
+</tr>
+</table>
+
+### Combat Form
+
+To deal with significant threats, the Right-Hand Man pilots a heavily armed **exo-skeletal combat platform**. This mechanical frame transforms him from a composed administrator into a walking weapons platform, reflecting the cult's willingness to merge flesh with machinery in pursuit of power.
+
+The exoskeleton is designed to feel industrial, intimidating, and overwhelmingly powerful. Its primary armament consists of **dual arm-mounted Gatling guns**, allowing it to saturate large areas with suppressive fire while remaining highly mobile despite its size.
+
+The primary attributes of the exoskeleton are:
+
+- Large industrial exoskeletal frame.
+- Dual arm-mounted Gatling guns are its primary weapons.
+- Heavy armour plating protects the pilot.
+- Powerful mechanical limbs capable of overwhelming physical force.
+- Exposed hydraulics, pistons, and cybernetic machinery.
+- A silhouette that communicates overwhelming firepower and durability.
+- A visual fusion of advanced military technology and cult-inspired design.
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/3cbf4d94-d70c-4ea1-9902-09f5793e787b" alt="Exoskeleton Inspiration 1" width="220">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/b4b48c42-d951-46d9-b2a6-d56739c56dc4" alt="Exoskeleton Inspiration 2" width="220">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/be5c125f-740e-4b0d-afcd-b508c99c37b9" alt="Exoskeleton Inspiration 3" width="320">
+</td>
+</tr>
+</table>
 
 ---
 
