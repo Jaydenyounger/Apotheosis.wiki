@@ -342,7 +342,7 @@ The primary attributes of the exoskeleton are:
 
 ---
 
-# Main character
+# Jack Price (Main character)
 
 Set in 2087 New York, you take the role of an unnamed Private investigator, drawn into a case in the central district of the city, because of a string of unexplained disappearances tied to one hotel.
 
@@ -361,9 +361,40 @@ Set in 2087 New York, you take the role of an unnamed Private investigator, draw
 | **Eye Colour** | Brown |
 
 
-## Clothing
+## Clothing and apparel
+
+Jack's attire reflects his profession as a private investigator, combining practical equipment with formal clothing that allows him to blend naturally into urban environments.
+
+The primary elements of his outfit and apparel are:
+
+- Trench coat with rolled-up sleeves, exposing his forearms. The coat conceals weapons, equipment, and investigative tools while allowing unrestricted movement.
+- Shirt, waistcoat, and tie
+- Loose-fitting slacks 
+- Formal leather belt
+- Heavy-duty leather shoes
+- Compact folding shield and a stun gun
+- Slightly long hair that pulls back
+- Slightly long hair that pulls back
+- Partially grown beard
+- He has Eye implants the displays a HUD.
+- Cyberware implants aid him with his weapons.
+- In a breast pocket, carries a small notepad and a pen.
+- Carries a non-lethal stun gun that is tucked under the coat.
 
 ## Body
+
+Although Jack is relatively young, years of investigative work and combat experience have left him physically conditioned. His build reflects functional strength rather than exaggerated musculature, emphasizing power, endurance, and precision over sheer size.
+
+His physique is designed to support his unique combat style, particularly his ability to throw and recover a compact shield with exceptional force and accuracy. Every movement should communicate confidence, control, and deliberate intent rather than reckless aggression.
+
+The primary attributes of his physique are:
+- Athletic, functional build suited for prolonged physical activity.
+- Well-developed upper body, particularly the shoulders, chest, and arms.
+- Strong forearms that reinforce his ability to throw and control the shield.
+- Confident, composed posture that reflects patience and discipline.
+- Deliberate, efficient movements with minimal wasted motion.
+- Physically capable of throwing the shield with enough force and precision to ricochet it off surfaces.
+- Balanced physique that prioritises agility and endurance alongside strength.
 
 
 
