@@ -312,7 +312,7 @@ The primary attributes of his design are:
 
 ### Combat Form
 
-To deal with significant threats, the Right-Hand Man pilots a heavily armed **exo-skeletal combat platform**. This mechanical frame transforms him from a composed administrator into a walking weapons platform, reflecting the cult's willingness to merge flesh with machinery in pursuit of power.
+To deal with significant threats, the Right-Hand Man pilots a heavily armed **exoskeletal combat platform**. This mechanical frame transforms him from a composed administrator into a walking weapons platform, reflecting the cult's willingness to merge flesh with machinery in pursuit of power.
 
 The exoskeleton is designed to feel industrial, intimidating, and overwhelmingly powerful. Its primary armament consists of **dual arm-mounted Gatling guns**, allowing it to saturate large areas with suppressive fire while remaining highly mobile despite its size.
 
@@ -343,6 +343,24 @@ The primary attributes of the exoskeleton are:
 ---
 
 # Main character
+
+Set in 2087 New York, you take the role of an unnamed Private investigator, drawn into a case in the central district of the city, because of a string of unexplained disappearances tied to one hotel.
+
+## Info
+Name: 
+Age: 
+Gender:
+Date of Birth:
+Occupation:
+Current Residence:
+Height:
+Weight:
+Eye color: 
+
+
+## Clothing
+
+## Body
 
 
 
