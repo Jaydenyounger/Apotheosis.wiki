@@ -35,7 +35,7 @@ This project board contains the Art teams' unified Idea and vision for the proje
 ---
 
 # Setting
-The world is set in **2087 New York**, blending **cyberpunk** aesthetics with **Lovecraftian horror**. The player investigates a once-luxurious hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. Rather than being a conventional artificial intelligence, this entity exists beyond modern digital frameworks—something not merely programmed, but awakened.
+The world is set in **2087 New York**, blending **cyberpunk** aesthetics with **Lovecraftian horror**. The player investigates a once-luxurious hotel secretly controlled by a cult devoted to an incomprehensibly advanced AI. Rather than being a conventional artificial intelligence, this entity exists beyond modern digital frameworks, something not merely programmed, but awakened.
 
 <table>
 <tr>
