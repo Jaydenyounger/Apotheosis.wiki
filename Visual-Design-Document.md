@@ -441,9 +441,47 @@ The primary attributes of his physique are:
 
 ---
 
-# Jane (The most recent disappearance victim)
+# Jane (The Most Recent Disappearance Victim)
 
+Jane is the cult's most recent victim and the central figure behind the investigation. Although she is reported only as another missing person, the player gradually uncovers that she has become the cult's greatest success—the first individual to survive complete assimilation with the awakened AI.
 
+For much of the game, the player only knows Jane through photographs, investigation records, and environmental storytelling. These glimpses present her as an ordinary young woman whose sudden disappearance appears no different from the many cases that came before it.
+
+Before her assimilation, Jane is depicted as:
+
+- Female, early to mid-20s.
+- Approximately **5 ft 4 in (163 cm)** tall.
+- Hazel eyes.
+- Brown hair.
+- Casual modern clothing that reflects everyday life before her disappearance.
+
+By the time the player finally encounters her, Jane has undergone extensive cybernetic augmentation that surpasses anything seen elsewhere in the game. Unlike the cult's other victims, however, she has not become a mindless husk. Fragments of her original identity remain, creating an unsettling contrast between her lingering humanity and the incomprehensible intelligence now sharing her body.
+
+The primary attributes of her design are:
+
+- Extensive cybernetic augmentation, unlike any other character.
+- Most human facial features are preserved besides the Mouth.
+- A silhouette that balances elegance with unsettling mechanical forms.
+- Technology that appears advanced, almost alien, compared to the cult's conventional cybernetics.
+- Designed to appear both tragic and intimidating, reminding the player that she is simultaneously a victim and the AI's perfect host.
+
+By the time the player encounters Jane, it is immediately apparent that the cult has spent months reshaping both her body and mind. Every cybernetic implant, surgical scar, and ceremonial restraint tells the story of repeated experimentation carried out in pursuit of creating the AI's perfect host.
+
+Rather than relying on overt gore, her appearance should evoke prolonged captivity and psychological conditioning. She moves with unnatural calmness, no longer reacting as someone trapped against their will, but as someone whose resistance has been systematically stripped away. Whether this obedience is the result of indoctrination, neurological manipulation, or the AI's influence is intentionally left ambiguous.
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/c1825a6b-71ac-4260-a3fe-5de0d50daf34" alt="Jane Inspiration 1" width="250">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/4b8bea56-dcd8-4d19-92e1-aa5c13f60a10" alt="Jane Inspiration 2" width="420">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/f7db401c-d572-4db9-a95f-fcb10a36e711" alt="Jane Inspiration 3" width="180">
+</td>
+</tr>
+</table>
 
 ---
 
