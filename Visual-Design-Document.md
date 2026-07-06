@@ -746,13 +746,87 @@ Replace placeholder assets with finished flipbook textures and materials. Adjust
 
 # Lighting
 
+Lighting will be implemented using **Unreal Engine's built-in lighting systems**, taking advantage of modern rendering features to create a consistent and immersive atmosphere throughout the game.
 
+Rather than serving only as illumination, lighting acts as a key storytelling tool. As the player progresses through the game, the lighting gradually evolves to reinforce the narrative and emotional tone of each level, visually communicating the descent from the familiar into the unknown.
+
+The progression of the lighting is as follows:
+
+- **Level 1 – The Hotel:** Warm, polished lighting creates a false sense of comfort. Soft amber tones and elegant interior lighting contrast with the cold, rain-soaked city visible through the windows, establishing an atmosphere that feels welcoming yet subtly unsettling.
+
+- **Level 2 – Underground Tunnels:** The warmth fades into colder blue and grey tones. Industrial lighting, harsh shadows, and minimal natural light create an oppressive, sterile environment that reflects the player's growing isolation.
+
+- **Level 3 – The Ritual Chamber:** Deep reds and orange hues dominate the environment, bathing the ancient cavern in an unnatural glow emitted by the AI and the cult's ritualistic machinery. The lighting should feel overwhelming and otherworldly, emphasizing that the player has reached a place that was never meant to be discovered.
+
+Throughout the project, lighting should always support gameplay readability while reinforcing the emotional progression of the narrative, guiding the player from comfort to uncertainty, and finally into cosmic horror.
 
 ---
 
 # UI
 
+The game's user interface is presented through **Jack's cybernetic eye implant**, which projects a heads-up display (HUD) directly into his field of vision. Rather than feeling detached from the world, every interface element is designed to be part of the game's fiction, reinforcing the cyberpunk setting while providing the player with essential gameplay information.
 
+The interface combines **2D screen-space elements** with **3D world-space widgets** to create a clean and immersive experience. Core player information remains fixed to the screen for readability, while contextual information is displayed directly within the environment.
+
+## Design Philosophy
+
+The UI should be minimal, readable, and immersive. Information should only be presented when it benefits the player, reducing unnecessary visual clutter while maintaining quick access to important gameplay feedback.
+
+The visual style is inspired by futuristic holographic displays, using subtle animation, transparency, and emissive effects to communicate information without distracting from the environment.
+
+## Interface Elements
+
+### 2D HUD
+
+The following elements will be displayed directly on the player's HUD:
+
+- Health
+- Shield status
+- Weapon
+- Interaction prompts
+- Objective updates
+- Investigation and scanning interface
+- Pause and player menus
+
+### 3D World-Space UI
+
+World-space interface elements provide contextual information without breaking immersion.
+
+These include:
+
+- Enemy awareness indicators.
+- Enemy health bars (when applicable).
+- Objective markers.
+- Investigation highlights.
+- Interactive object prompts.
+- Environmental scan results.
+
+## Visual Style
+
+The interface should emphasize a clean, holographic aesthetic that complements the game's science-fiction setting.
+
+The primary characteristics are:
+
+- Thin geometric lines and angular UI shapes.
+- Soft glow and emissive materials.
+- Smooth transitions and subtle animations.
+- Minimal visual clutter.
+- Clear hierarchy of information.
+- A seamless blend of 2D HUD elements and 3D world-space widgets.
+
+## The Main Menu
+
+The main menu is the only part of the interface that intentionally breaks the project's diegetic UI philosophy. Rather than being displayed through Jack's cybernetic eye, it exists as its own interactive environment, allowing the player to immediately become immersed in the role of a private investigator before gameplay begins.
+
+The menu is presented as an **investigation room** located within a small, aging office. The space should feel lived-in and authentic, featuring worn furniture, overflowing filing cabinets, evidence boards covered in photographs and notes, stacks of case files, scattered documents, and investigative equipment. Warm desk lamps provide the primary source of illumination, contrasting with the otherwise dark office to create a moody, noir-inspired atmosphere.
+
+Instead of navigating a traditional menu, players interact with objects throughout the room to access the game's features. This approach reinforces the investigative theme while providing a memorable introduction to the world before the narrative officially begins.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b41941dc-c8dc-48f0-bdb9-eb10c851ff34"
+       alt="Main Menu Inspiration"
+       width="340">
+</p>
 
 ---
 
