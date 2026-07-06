@@ -1094,15 +1094,84 @@ Using a consistent rigging workflow ensures that every character can share the s
 
 ---
 
-# UI production
+# UI Production
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f555df33-93bf-41bd-94ec-88c92591fea3"
+       alt="UI Production Workflow"
+       width="900">
+</p>
 
+The UI systems for the project will be developed using Unreal Engine’s **Widget Blueprint system (UMG)**. This approach allows for rapid iteration, easy integration with gameplay systems, and full control over both 2D and 3D user interface elements.
+
+## Implementation Approach
+
+All UI designs will be translated into functional in-engine widgets using Unreal’s UMG framework. This includes both screen-space HUD elements and world-space UI components, ensuring a consistent visual language across all interface systems.
+
+## Key Benefits
+
+- Direct integration with Unreal Engine gameplay systems.
+- Support for both 2D HUD and 3D world-space widgets.
+- Fast iteration and prototyping of UI layouts.
+- Blueprint-driven logic for flexible UI behaviour.
+- Easy binding to gameplay data (health, objectives, enemy states, etc.).
+- Scalable structure for future UI expansion.
+
+The final UI implementation should maintain the established **diegetic holographic aesthetic**, ensuring that all interface elements feel like part of the player’s cybernetic perception rather than an external overlay.
 
 ---
 
 # Level Production
 
+## Level Streaming
 
+Unreal Engine’s built-in **Level Streaming system** will be used to manage world loading and performance. This system allows different sections of the game world to load and unload dynamically at runtime, ensuring smooth transitions between major areas without breaking immersion.
+
+The core responsibility during development is to define a clear structure for how levels stream in and out, and to control how the player transitions between them.
+
+---
+
+## Level Structure
+
+<img width="641" height="181" alt="Untitled Diagram (1)" src="https://github.com/user-attachments/assets/16e82cd6-746c-4fb0-9d15-000cbf6d80ed" />
+
+Each major level is divided into **three main playable sections**, supported by **streaming transition zones** between them.
+
+### Structure Breakdown:
+
+- **Main Level Sections (x3 per level)**
+  - Core gameplay spaces.
+  - Designed as distinct playable areas with unique pacing, encounters, and visuals.
+
+- **Transition / Loading Sections**
+  - Short traversal segments between main areas.
+  - Used to unload the previous section and stream in the next.
+  - Designed to remain diegetic (corridors, tunnels, elevators, maintenance areas, etc.).
+  - Maintain player movement and pacing during streaming operations.
+
+---
+
+## Streaming Flow
+
+The intended flow of traversal is:
+
+1. Player completes a main section.
+2. Player enters a transition/loading space.
+3. The previous section begins unloading.
+4. Next section streams in.
+5. Player exits transition space into the next main section.
+
+---
+
+## Design Goals
+
+- Maintain seamless traversal without visible loading screens.
+- Preserve immersion during level transitions.
+- Control pacing through environmental design rather than UI interruptions.
+- Ensure memory-efficient loading through modular world sections.
+- Allow each level section to feel distinct while still part of a unified environment.
+
+This structure ensures the game remains technically scalable while supporting strong narrative pacing and environmental variety.
 
 ---
 
@@ -1142,14 +1211,57 @@ Just keep assets organized nice engough for anyone to read and placed in the ass
 
 ---
 
-# Optimization
+# Asset Flipping Guidelines and Processes
 
+To support the project's limited development timeline and maintain an efficient production pipeline, the use of external assets is allowed. However, all external assets must follow specific guidelines to ensure consistency, proper documentation, and appropriate credit.
 
+## Guidelines
 
----
+### 1. Asset Documentation
 
-# Asset flipping guidelines and processes
+Any asset that was not created by a member of the development team must be documented.
 
+Documentation should include:
 
+- Asset name
+- Date and time of asset purchase or download
+- Creator link
+- Link to the original asset
+- License information or usage permissions
+- Where and how the asset is used within the project
+
+### 2. Style Adaptation
+
+External assets must be modified or adapted to match the intended visual direction of the game.
+
+This may include:
+
+- Adjusting materials and textures.
+- Modifying colours and values.
+- Editing geometry when necessary.
+- Updating shaders or visual effects.
+- Ensuring the asset fits the game's stylised realism art direction.
+- Optimizing the asset for real-time use.
+
+External assets should not be imported and used unchanged if they conflict with the established visual style.
+
+### 3. Project Cleanup
+
+Any unused external assets, dependencies, or unnecessary files must be removed from the project.
+
+Only assets actively used in the final project should remain to:
+
+- Reduce project size.
+- Improve organization.
+- Prevent unnecessary performance overhead.
+- Maintain a clean production environment.
+
+### 4. Credits and Transparency
+
+A public document containing all externally sourced assets must be maintained within the GitHub repository.
+
+This document must include all assets not created by the development team and will be used to generate the final game credits.
+
+All external assets used in the project will be properly credited to their original creators.
 
 ---
