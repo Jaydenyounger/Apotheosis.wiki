@@ -696,7 +696,51 @@ The player reaches the central hub of the game, a convergence point where the cu
 
 # VFX and Particle Effects
 
+## What system are we using for particles?
 
+All visual effects throughout the project will be developed using **Unreal Engine's Niagara VFX System**. Niagara provides a flexible, modular, and performant framework for creating gameplay-driven visual effects while integrating seamlessly with Unreal Engine.
+
+## Flipbook Particle Effects
+
+To maintain consistent performance, we will avoid relying on expensive real-time fluid or volumetric simulations during gameplay. Instead, the majority of our visual effects will be created using **flipbook textures** generated from offline simulations.
+
+This approach allows us to achieve high-quality visuals while keeping runtime costs low, making the effects suitable for real-time gameplay.
+
+## Fluid Ninja VFX Tools
+
+To author flipbook textures, we will use **Fluid Ninja VFX Tools**, developed by **Andras Ketzer**. The tool enables the creation of high-quality fluid and particle simulations that can be baked into textures and exported as flipbooks for use within Niagara.
+
+Using pre-baked simulations gives us the visual quality of complex effects without the performance overhead of running simulations in real time.
+
+### Benefits
+
+- High-quality simulated particle effects.
+- Runtime-friendly flipbook textures.
+- Fast iteration during development.
+- Seamless integration with Niagara.
+- Suitable for smoke, fire, energy, explosions, magical effects, and atmospheric particles.
+
+**Fluid Ninja VFX Tools**
+
+https://www.fab.com/listings/90266972-0597-4404-a54a-8c0b7e00a005
+
+---
+
+## VFX Development Pipeline
+
+The VFX production pipeline follows three stages:
+
+### 1. Concept
+
+Create concept sketches that establish the overall appearance, motion, and silhouette of the effect. Designs should prioritize readability from the **first-person perspective**, ensuring that effects remain visually clear during gameplay.
+
+### 2. Gameplay Prototype
+
+Build the Niagara systems using placeholder visuals while implementing emitter behaviour, timing, collisions, and gameplay interactions. This stage focuses on functionality, allowing designers and programmers to test the effect before investing time in final visuals. Any extra adjustments will be handled by the Developer working on the system or the artist in collaborative efforts. Artists should proitize on moving on to the final level of polish.
+
+### 3. Final Polish
+
+Replace placeholder assets with finished flipbook textures and materials. Adjust colour, lighting, timing, animation, and secondary effects to achieve the desired visual quality while maintaining performance targets.
 
 ---
 
