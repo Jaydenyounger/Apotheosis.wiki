@@ -814,6 +814,27 @@ The primary characteristics are:
 - Clear hierarchy of information.
 - A seamless blend of 2D HUD elements and 3D world-space widgets.
 
+## UI Design References
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/8b01d348-e159-4cbc-aba6-70e498cdc2ef" alt="UI Reference 1" width="300">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/a674ad2a-6607-4e5a-9baf-76e3452723c3" alt="UI Reference 2" width="300">
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/b6c69a44-3e14-4562-ba4c-2661c525bfe3" alt="UI Reference 3" width="650">
+</td>
+</tr>
+</table>
+
 ## The Main Menu
 
 The main menu is the only part of the interface that intentionally breaks the project's diegetic UI philosophy. Rather than being displayed through Jack's cybernetic eye, it exists as its own interactive environment, allowing the player to immediately become immersed in the role of a private investigator before gameplay begins.
@@ -1053,6 +1074,8 @@ All character assets must use the same **bone hierarchy**, **bone names**, and *
 By adhering to the Unreal skeleton, animations can be retargeted with minimal effort, often requiring little more than selecting the target skeleton. This standardized approach also improves compatibility with Marketplace assets, MetaHumans, motion capture data, and third-party animation packs.
 
 ## Auto-Rig Pro
+
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/9dcf6f82-5521-4f7e-a8c8-8b6f419ef362" />
 
 The project will use **Auto-Rig Pro** as the primary rigging solution for Blender.
 
