@@ -971,6 +971,12 @@ Brandon will be responsible for overseeing the project's asset pipeline, ensurin
 
 All team members should follow the established asset production workflow and coordinate with the Asset Manager when submitting new assets for integration.
 
+**Important:** The Asset Manager is responsible for verifying that assets meet the project's standards and function correctly within Unreal Engine. However, they are not responsible for repairing or re-authoring assets that require changes outside the engine.
+
+If an asset is found to be incomplete, incorrectly configured, or otherwise requires modifications in external software (such as Blender, Substance Painter, or Photoshop), the original artist who created the asset is responsible for making those changes and resubmitting the updated version.
+
+The Asset Manager, Project Lead, and other team members are encouraged to provide assistance, feedback, and technical support when needed, but ownership of correcting an asset remains with its creator. This ensures clear accountability, reduces bottlenecks, and allows the Asset Manager to focus on maintaining a healthy, organized, and functional asset pipeline and not play as Bob the builder with broken assets. 
+
 ---
 
 # Character asset rigging
