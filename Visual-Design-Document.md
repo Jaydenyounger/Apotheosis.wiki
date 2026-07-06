@@ -541,11 +541,62 @@ The primary attributes of the AI's design are:
 
 # The Failed Experiments
 
-## **Failed experiment 2050**
+## General Design
+
+The **Failed Experiments** are the remnants of the cult's unsuccessful attempts to create a suitable host for the awakened AI. Each was once human but has been irreversibly transformed through forced cybernetic augmentation and repeated experimentation. Unable to survive complete assimilation, they exist in a fractured state, neither fully human nor the transcendent beings the cult sought to create.
+
+Unlike the cultists, these victims are not hostile out of devotion. They are broken individuals driven by instinct, confusion, and psychological collapse. Their distorted bodies and erratic behaviour serve as a constant reminder of the horrific cost of the cult's pursuit of perfection.
+
+Visually, Failed Experiments are characterised by:
+
+- Thin, emaciated physiques with unnaturally pale skin.
+- Extensive cybernetic augmentation fused directly into their bodies.
+- Twisted limbs and unnatural body proportions.
+- Visible surgical modifications and incomplete cybernetic integration.
+- Jerky, unpredictable movement that reflects their fractured minds.
+- Human facial features that still convey fear, confusion, or suffering.
+- A silhouette that immediately communicates that they are victims rather than willing followers.
+
+<img src="https://github.com/user-attachments/assets/fa110f09-b5c9-43e8-ae31-761e25c450df"
+     alt="Failed Experiment Inspiration"
+     width="750">
+
+
+## Failed Experiment **2050** 
+
+Failed Experiment **2050** has developed the unstable ability to momentarily manipulate time. Whenever the player closes the distance, the experiment freezes time for an instant before reappearing elsewhere in the environment. Rather than confronting the player directly, it constantly retreats, forcing the player to predict its movements.
+
+The intended solution is to use the **compact shield**, ricocheting it off the environment to strike the experiment before it can escape again.
+
+### Design Characteristics
+
+- Extremely thin, agile physique.
+- Constantly shifting posture and nervous body language.
+- Unstable cybernetic components emitting temporal visual effects.
+- Designed to appear elusive and impossible to pin down.
+
 
 ## **Failed experiment 2217**
+Failed Experiment **2217** possesses unstable gravitational manipulation. It creates localized gravity fields that distort movement, projectiles, and combat, forcing the player to rethink their approach instead of relying on direct attacks.
+
+Rather than overwhelming the player through damage, it turns the surrounding environment into the primary obstacle.
+
+### Design Characteristics
+
+- Cybernetic implants centred around the torso.
+- Gravity distortions radiating from damaged mechanical components.
+- Floating debris and environmental objects are drawn toward the experiment.
+- The body has merges to the floating wall.
+
 
 ## **Failed experiment 2319**
+Failed Experiment **2319** has developed adaptive optical camouflage, rendering itself nearly invisible. The player must track subtle environmental disturbances, audio cues, and brief visual distortions to locate it before attacking.
+
+Its invisibility transforms encounters into tense search sequences, forcing the player to rely on observation rather than reflexes.
+
+### Design Characteristics
+
+- it is invisible... I don't know what to expect.
 
 ---
 
