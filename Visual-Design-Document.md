@@ -396,6 +396,47 @@ The primary attributes of his physique are:
 - Physically capable of throwing the shield with enough force and precision to ricochet it off surfaces.
 - Balanced physique that prioritises agility and endurance alongside strength.
 
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/02b15f3a-b0fb-4b7c-adf9-d6a70f32ed16" alt="Character Inspiration 1" width="220">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/4aeaca34-3ac6-4d76-a55d-819df81b3e64" alt="Character Inspiration 2" width="320">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/55d628a8-a062-48f3-b4a0-c2e4f55f556b" alt="Character Inspiration 3" width="320">
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/9b948964-81e1-4e0a-9a13-95670ee5f0e3" alt="Clothing Inspiration 1" width="180">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/d2ec2cb0-237a-4efe-8885-75b7070c78fa" alt="Shield Inspiration" width="220">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/31f3b5d5-709a-4d40-9daf-863e9aff1f44" alt="Body Inspiration 1" width="180">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/7861a5eb-3287-484f-a7d7-8b9d5df65274" alt="Body Inspiration 2" width="180">
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/066fb7fe-cd13-452e-a241-12efc3a4d610" alt="Combat Inspiration" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/f2158d66-9305-4a72-a8e6-28e9f8529a47" alt="Silhouette Inspiration" width="260">
+</td>
+</tr>
+</table>
 
 
 ---
