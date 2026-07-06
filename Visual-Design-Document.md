@@ -602,12 +602,56 @@ Its invisibility transforms encounters into tense search sequences, forcing the 
 
 # Level 1: The Hotel
 
+A fusion of sci-fi and art deco, clean architectural forms, elegant geometric detailing, and warm lighting that is polished yet gives an uneasy sense of comfort. The space should feel refined and controlled on the surface, while subtly hinting at something unsettling beneath it, like the lack of human life. 
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/cbddc84d-4e77-47aa-b88b-58fec3204566"
+     alt="Hotel Inspiration 1"
+     width="260">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/33aa4a28-baa9-48e1-a662-36264ab94e3a"
+     alt="Hotel Inspiration 2"
+     width="420">
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/08cfd1a0-b249-4e44-99db-5c578303af6a"
+     alt="Hotel Inspiration 3"
+     width="340">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/7a6e3e4a-4834-4e16-bd30-46d0db397627"
+     alt="Hotel Inspiration 4"
+     width="340">
+</td>
+</tr>
+</table>
 
 
 ---
 
 # Level 2: The caves and caverns
 
+The player descends beneath the hotel into a sprawling network of tunnels, defined by brutalist architecture, cold, imposing concrete forms that feel oppressive and monolithic. The deeper the player goes, the more the structure feels less man-made and more like something indifferent, ancient, and suffocating. 
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/d87269ff-787a-4660-ad9c-0098ff66eeef"
+     alt="Reference 1"
+     width="260">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/14980bd0-1a68-4912-ac88-b9eb89da3894"
+     alt="Reference 2"
+     width="500">
+</td>
+</tr>
+</table>
 
 
 ---
@@ -616,7 +660,11 @@ Its invisibility transforms encounters into tense search sequences, forcing the 
 
 The player reaches the central hub of the game, a convergence point where the cult gathers to worship the AI and perform forced merges with their captured victims. This area feels distinctly otherworldly, purpose-built for ritualistic and sinister ends. It is where individuality and freedom are stripped away, leaving only obedience and decay, what the cultists perceive as sacred ground. The space is constructed from stone, metal, and concrete, all suffused with an unnatural, bleeding red light that pulses through the environment like a living presence. 
 
-<img width="782" height="716" alt="Captur4" src="https://github.com/user-attachments/assets/e60937d4-3fc7-4990-8722-e827eda7e836" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e60937d4-3fc7-4990-8722-e827eda7e836"
+       alt="Failed Experiments Overview"
+       width="700">
+</p>
 
 <table>
 <tr>
@@ -627,6 +675,7 @@ The player reaches the central hub of the game, a convergence point where the cu
 <img src="https://github.com/user-attachments/assets/91598593-7606-4c80-b513-f33883596346" alt="Failed Experiment 2050 Ability" width="390">
 </td>
 </tr>
+
 <tr>
 <td align="center">
 <img src="https://github.com/user-attachments/assets/b47d0570-d782-4977-8326-e1d53cad15d1" alt="Failed Experiment 2217" width="390">
@@ -635,6 +684,7 @@ The player reaches the central hub of the game, a convergence point where the cu
 <img src="https://github.com/user-attachments/assets/2b3006c4-005f-4c9d-b6a1-7b9378d29cb1" alt="Failed Experiment 2319" width="390">
 </td>
 </tr>
+
 <tr>
 <td align="center" colspan="2">
 <img src="https://github.com/user-attachments/assets/9ff2705d-22ea-4773-88a8-836dad8f7376" alt="General Failed Experiment Inspiration" width="800">
