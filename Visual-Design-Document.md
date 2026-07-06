@@ -907,13 +907,69 @@ Instead of navigating a traditional menu, players interact with objects througho
 
 # Scaling
 
+<img width="597" height="335" alt="image" src="https://github.com/user-attachments/assets/11b4e8f1-55f0-42d6-a9ff-fd0b1093b82d" />
 
+All world geometry, characters, props, and gameplay spaces will be developed using the **Unreal Engine default mannequin** as the project's primary scale reference. This ensures consistency across all assets and helps maintain realistic proportions throughout development.
+
+Using the Unreal mannequin as the baseline allows environments, animations, collision, and gameplay interactions to remain compatible with Unreal Engine's default systems while reducing scaling inconsistencies between team members.
+
+The following guidelines should be followed:
+
+- Model environments, architecture, and props to a realistic human scale.
+- Maintain consistent doorway, corridor, stairway, and ceiling dimensions to support player movement.
+- Ensure interactable objects are positioned within comfortable reach of the player.
+- Verify the scale of new assets by comparing them against the mannequin before implementation.
+- Avoid arbitrary scaling adjustments after assets have been completed unless required for gameplay or readability.
+
+Following a consistent scale throughout development will improve navigation, animation quality, collision accuracy, and overall visual cohesion.
 
 ---
 
-# Asset production
+# Asset Production
+
+All production assets will be created during the early stages of development and managed through a centralized asset pipeline. A dedicated **Asset Manager** will be responsible for maintaining the project's asset library, ensuring that assets are correctly imported, organized, named, and functioning properly within Unreal Engine.
+
+To minimize merge conflicts and maintain ownership of work, developers are responsible for implementing **their own assets** into gameplay systems whenever possible. Assets should not be integrated by another team member unless coordination is required. This workflow helps reduce unnecessary conflicts while allowing each developer to verify that their assets function correctly in-game.
+
+## Asset Management Workflow
+
+The Asset Manager is responsible for:
+
+- Importing new assets into Unreal Engine.
+- Verifying asset quality and functionality.
+- Organizing assets according to the project's folder structure and naming conventions.
+- Ensuring assets comply with the project's technical requirements.
+- Maintaining the dedicated asset integration branch.
+
+## Developer Workflow
+
+- Developers should pull the latest changes from the **Asset Manager's integration branch** before beginning work.
+- Developers are responsible for implementing and testing the assets they need for systems.
+- If issues are discovered during implementation, they should be resolved before the asset is merged into the main development branch.
+
+## Asset Approval
+
+Once an asset has been:
+
+- Imported into Unreal Engine,
+- Verified to function correctly,
+- Organized in the correct directory,
+- And passes a visual quality check,
+
+The Asset Manager should commit the changes and notify the team in the **Art** communication channel, including a screenshot of the asset in-engine for review and visibility.
+
+## Prototype Assets
+
+All temporary geometry, placeholder models, and prototype meshes must be stored inside the **`PROTO`** folder. These assets are intended for gameplay iteration only and should be replaced with final production assets before release.
 
 
+## Asset Manager Appointment
+
+As Project Lead, I hereby appoint Brandon Parks as the project's dedicated Asset Manager.
+
+Brandon will be responsible for overseeing the project's asset pipeline, ensuring that all production assets are properly imported, organized, named, and validated within Unreal Engine. He will also maintain the asset integration branch, verify that assets meet the project's technical standards, and coordinate the integration of new art assets into the project.
+
+All team members should follow the established asset production workflow and coordinate with the Asset Manager when submitting new assets for integration.
 
 ---
 
@@ -936,8 +992,6 @@ Instead of navigating a traditional menu, players interact with objects througho
 ---
 
 # Asset formatting and organization (In engine)
-### Asset manager
-
 
 ### Asset naming convention
 | Prefix | Description |
