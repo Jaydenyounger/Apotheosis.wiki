@@ -1038,9 +1038,36 @@ Before the final release of the game, the **`PROTO`** folder and all of its cont
 
 ---
 
-# Character asset rigging
+# Character Asset Rigging
 
+## Bone Rigging and Naming Structure
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/347df4f3-f666-4976-8146-adecc14a0b83"
+       alt="Unreal Engine Bone Hierarchy"
+       width="800">
+</p>
+
+All character assets must use the same **bone hierarchy**, **bone names**, and **rig structure** as the **Unreal Engine Mannequin**. Following Unreal's standard skeleton ensures that characters remain fully compatible with the engine's animation systems and greatly simplifies the animation workflow.
+
+By adhering to the Unreal skeleton, animations can be retargeted with minimal effort, often requiring little more than selecting the target skeleton. This standardized approach also improves compatibility with Marketplace assets, MetaHumans, motion capture data, and third-party animation packs.
+
+## Auto-Rig Pro
+
+The project will use **Auto-Rig Pro** as the primary rigging solution for Blender.
+
+Auto-Rig Pro is a Blender add-on that streamlines character rigging, animation retargeting, and FBX export while providing dedicated export settings for Unreal Engine.
+
+### Benefits
+
+- Generates production-ready character rigs.
+- Supports animation retargeting.
+- Exports clean FBX files for Unreal Engine.
+- Reduces manual rigging setup.
+- Maintains compatibility with the Unreal Engine mannequin.
+- Speeds up character production and iteration.
+
+Using a consistent rigging workflow ensures that every character can share the same animation library, reducing production time and eliminating unnecessary compatibility issues that I and we had in TU senior production.
 
 ---
 
@@ -1082,20 +1109,13 @@ Before the final release of the game, the **`PROTO`** folder and all of its cont
 | `NiaE_AssetName` | Niagara Emitter |
 | `NiaP_AssetName` | Niagara Particle System |
 
-File organization
-
-
 ---
 
 # Asset formatting and organization (In Blender)
 
+<img width="431" height="319" alt="Capture" src="https://github.com/user-attachments/assets/ee743ba1-4d95-48fa-9115-b6f8645751fb" />
 
-
----
-
-# VFX process
-
-
+Just keep assets organized nice engough for anyone to read and placed in the assets folder; that's it.
 
 ---
 
