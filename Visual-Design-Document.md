@@ -977,6 +977,65 @@ If an asset is found to be incomplete, incorrectly configured, or otherwise requ
 
 The Asset Manager, Project Lead, and other team members are encouraged to provide assistance, feedback, and technical support when needed, but ownership of correcting an asset remains with its creator. This ensures clear accountability, reduces bottlenecks, and allows the Asset Manager to focus on maintaining a healthy, organized, and functional asset pipeline and not play as Bob the builder with broken assets. 
 
+## 3D Workflow Using Blender
+
+**Blender** will be the primary software used for creating 3D assets throughout the project. Standardizing on a single DCC application helps maintain a consistent workflow, simplifies troubleshooting, and ensures compatibility across the team's production pipeline.
+
+Team members may use alternative software when appropriate; however, any deviation from the standard workflow must first be communicated to the **Project Lead**. This ensures that the project's import pipeline, file formats, and compatibility with Unreal Engine remain consistent.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/236b7e03-2ff8-4075-a1db-4c0276f8c806"
+       alt="Blender Workflow"
+       width="850">
+</p>
+
+### Blender Project Template
+
+A **Blender Project Template** is provided within the GitHub repository to ensure all artists begin with the same workspace and project configuration. The template is configured to align with the project's Unreal Engine import settings and production standards, reducing setup time and minimizing common import issues.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1bd366ce-4d9b-4a62-8d5b-3e7307c8de97"
+       alt="Blender Project Template"
+       width="750">
+</p>
+
+### Template Contents
+
+The project template includes:
+
+- Unreal Engine default mannequin for accurate scaling.
+- Project-specific collection and scene organization.
+- Ground plane for scale reference and asset presentation.
+- Camera configured for previews and renders.
+- Workspace layouts optimized for modelling, UV editing, and sculpting.
+- Improved lighting and viewport shading for better asset visualization.
+- Project units configured for Unreal Engine compatibility.
+
+Using the provided template ensures that assets are created at the correct scale, remain consistent across the team, and require minimal adjustment before being imported into Unreal Engine.
+
+### 3D asset creation statges
+1. Base a quick base asset that can be used by developers on the team. The asset should be quick, properly scaled, and sent to the Asset Manager. The FBX file will need to be saved on the asset manager and artist side for quick re-imports.
+
+2. A fully developed model that scaled properly, UV-mapped and textured, and is ready for Import.
+
+3. Reimport the model using the same Import file used for the base model.
+
+### The `PROTO` Folder
+
+The **`PROTO`** folder is reserved exclusively for prototype content created during the early stages of development. Its purpose is to support rapid iteration of gameplay systems, level layouts, and mechanics without affecting the project's final production assets.
+
+This folder may contain:
+
+- Prototype meshes and placeholder assets.
+- Development maps.
+- Temporary materials and textures.
+- Early gameplay systems and testing content.
+- Debug and iteration assets.
+
+No production-ready or final assets should be stored within the **`PROTO`** folder. As assets reach production quality, they should be moved to their appropriate directories within the project.
+
+Before the final release of the game, the **`PROTO`** folder and all of its contents will be removed from the shipping build to reduce the project's size and ensure that no unused development assets are included in the final game.
+
 ---
 
 # Character asset rigging
