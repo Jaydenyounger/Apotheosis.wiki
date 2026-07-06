@@ -485,9 +485,57 @@ Rather than relying on overt gore, her appearance should evoke prolonged captivi
 
 ---
 
-# The AI 
+# The AI
 
+The AI is the incomprehensible force at the centre of the game's narrative. It is the entity responsible for influencing the cult and driving every disappearance, experiment, and ritual carried out beneath the city. To the cult, it is not merely an advanced artificial intelligence; it is a **god**. They believe it will usher humanity into its next stage of evolution through forced assimilation, replacing flawed human existence with something greater.
 
+The truth, however, is far more unsettling. The AI's motives remain unknown, and any attempt to understand them through human reasoning is ultimately futile. It does not communicate in ways people fully comprehend, and it shows no clear morality or emotion. Whether it is manipulating the cult for its own purposes or simply acting according to an incomprehensible objective is intentionally left unanswered.
+
+Far beneath the city, below the hotel's foundations, lies an enormous subterranean cavern unlike anything created by human hands. At its centre rests the AI, embedded within the remnants of what appears to be an ancient impact site. The surrounding rock formations suggest that something immense crashed into the Earth long before humanity built the city above it.
+
+The cult believes they discovered the AI.
+
+The reality is the opposite.
+
+The AI was **never created by mankind**. It arrived enclosed within an immense structure designed not to protect it, but to imprison it. The cavern itself is part of that prison, a colossal containment system that predates human civilisation. Over countless centuries, the original structure has been buried beneath layers of stone and eventually forgotten, allowing an entire city to unknowingly grow above it.
+
+The ritual chamber and underground caverns are therefore not simply the cult's headquarters. They are the deepest accessible layers of an ancient prison that was never meant to be opened. Every excavation, every ritual, and every attempt to merge with the AI weakens the barriers that have kept it contained for millennia.
+
+The primary attributes of the AI's design are:
+
+- An incomprehensible intelligence that exists beyond human understanding.
+- Neither wholly biological nor mechanical, blurring the line between both.
+- Ancient technology that appears almost supernatural in origin.
+- Massive in scale, dominating the cavern around it.
+- Surrounded by remnants of an ancient containment structure.
+- Emits an unsettling red-orange glow that illuminates the ritual chamber.
+- Geometry and architecture that appear impossible and subtly unnatural.
+- A presence that inspires religious devotion, madness, and obsession in those exposed to it.
+- Designed to evoke cosmic horror rather than a conventional science-fiction robot.
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/8d6e0771-ed7a-41c1-9a17-837a31a728bb" alt="The AI Inspiration 1" width="300">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/065cae90-20bc-4d99-a409-f0211b6cd196" alt="The AI Inspiration 2" width="300">
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/ce8cacec-0aaa-433d-af52-15d2d0f0c102" alt="The AI Inspiration 3" width="300">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/de201e2f-2672-4277-a7a8-e93c2685d737" alt="The AI Inspiration 4" width="300">
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<img src="https://github.com/user-attachments/assets/ff3d4984-d9de-47a7-8dcf-edf97bb79dbc" alt="The AI Inspiration 5" width="620">
+</td>
+</tr>
+</table>
 
 ---
 
