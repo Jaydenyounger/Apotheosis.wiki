@@ -586,11 +586,11 @@ Rather than overwhelming the player through damage, it turns the surrounding env
 - Cybernetic implants centred around the torso.
 - Gravity distortions radiating from damaged mechanical components.
 - Floating debris and environmental objects are drawn toward the experiment.
-- The body has merges to the floating wall.
+- The body has merged with the floating wall.
 
 
 ## **Failed experiment 2319**
-Failed Experiment **2319** has developed adaptive optical camouflage, rendering itself nearly invisible. The player must track subtle environmental disturbances, audio cues, and brief visual distortions to locate it before attacking.
+Failed Experiment **2319** has developed adaptive optical camouflage, rendering itself nearly invisible. The player must track subtle environmental disturbances, audio cues, and brief visual distortions to locate it before launching an attack.
 
 Its invisibility transforms encounters into tense search sequences, forcing the player to rely on observation rather than reflexes.
 
@@ -614,7 +614,33 @@ Its invisibility transforms encounters into tense search sequences, forcing the 
 
 # Level 3: The ritual room
 
+The player reaches the central hub of the game, a convergence point where the cult gathers to worship the AI and perform forced merges with their captured victims. This area feels distinctly otherworldly, purpose-built for ritualistic and sinister ends. It is where individuality and freedom are stripped away, leaving only obedience and decay, what the cultists perceive as sacred ground. The space is constructed from stone, metal, and concrete, all suffused with an unnatural, bleeding red light that pulses through the environment like a living presence. 
 
+<img width="782" height="716" alt="Captur4" src="https://github.com/user-attachments/assets/e60937d4-3fc7-4990-8722-e827eda7e836" />
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/06713584-7b4e-4540-b57a-b3e1349cd500" alt="Failed Experiment 2050" width="390">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/91598593-7606-4c80-b513-f33883596346" alt="Failed Experiment 2050 Ability" width="390">
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/b47d0570-d782-4977-8326-e1d53cad15d1" alt="Failed Experiment 2217" width="390">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/2b3006c4-005f-4c9d-b6a1-7b9378d29cb1" alt="Failed Experiment 2319" width="390">
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<img src="https://github.com/user-attachments/assets/9ff2705d-22ea-4773-88a8-836dad8f7376" alt="General Failed Experiment Inspiration" width="800">
+</td>
+</tr>
+</table>
 
 ---
 
