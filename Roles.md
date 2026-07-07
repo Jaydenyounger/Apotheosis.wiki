@@ -5,7 +5,7 @@ Responsible for team flow and the project production process.
 
 > - Ensure everything meets the desired vision.
 
-- Ensure that everyone is completing tasks, handling responsibilities, and meeting expectations.
+> - Ensure that everyone is completing tasks, handling responsibilities, and meeting expectations.
 
 > - 
 
