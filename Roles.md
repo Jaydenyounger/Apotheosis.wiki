@@ -5,9 +5,11 @@ Responsible for team flow and the project production process.
 
 > - Ensure everything meets the desired vision.
 
-> - Make sure everyone is completing and handling tasks and meeting expectations.
+- Ensure that everyone is completing tasks, handling responsibilities, and meeting expectations.
 
 > - 
+
+Conceptualize and design the core game system and 
 
 ---
 
