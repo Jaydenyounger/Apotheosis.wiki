@@ -9,7 +9,7 @@
 
 > - _aaaaa_
 
-**Conceptualize and design the core game system and **
+**Conceptualize and design the core game system and**
 
 > - _aaaaa_
 
