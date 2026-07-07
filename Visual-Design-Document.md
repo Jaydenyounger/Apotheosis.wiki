@@ -1252,7 +1252,7 @@ External assets should not be imported and used unchanged if they conflict with 
 
 Any unused external assets, dependencies, or unnecessary files must be removed from the project.
 
-Only assets actively used in the final project should remain to:
+Only assets actively used in the final project should remain:
 
 - Reduce project size.
 - Improve organization.
