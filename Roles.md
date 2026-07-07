@@ -7,11 +7,11 @@ Responsible for team flow and the project production process.
 
 > - Ensure that everyone is completing tasks, handling responsibilities, and meeting expectations.
 
-> - 
+> - aaaaa
 
 Conceptualize and design the core game system and 
 
-> - 
+> - aaaaa
 
 ---
 
