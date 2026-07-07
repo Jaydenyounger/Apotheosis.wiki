@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d3ffd652-16db-4960-b624-c3ae816a0223"
        alt="Asset Flipping Workflow"
-       width="900">
+       width="500">
 </p>
 
 **Responsible for team flow and the project production process.**
