@@ -1035,6 +1035,9 @@ The project template includes:
 Using the provided template ensures that assets are created at the correct scale, remain consistent across the team, and require minimal adjustment before being imported into Unreal Engine.
 
 ### 3D asset creation statges
+
+<img width="821" height="881" alt="Untitled Diagram (2)" src="https://github.com/user-attachments/assets/b271037b-ce96-43f7-83cc-aa462b6ab08b" />
+
 1. Base a quick base asset that can be used by developers on the team. The asset should be quick, properly scaled, and sent to the Asset Manager. The FBX file will need to be saved on the asset manager and artist side for quick re-imports.
 
 2. A fully developed model that scaled properly, UV-mapped and textured, and is ready for Import.
