@@ -1,6 +1,10 @@
 # Jayden Younger - Project Lead and Game Designer
 
-<img width="1241" height="768" alt="image" src="https://github.com/user-attachments/assets/d3ffd652-16db-4960-b624-c3ae816a0223" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d3ffd652-16db-4960-b624-c3ae816a0223"
+       alt="Asset Flipping Workflow"
+       width="900">
+</p>
 
 **Responsible for team flow and the project production process.**
 > - _Aiding in creating the main documentation._
