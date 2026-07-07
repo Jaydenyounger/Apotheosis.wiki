@@ -1,7 +1,7 @@
 # Jayden Younger - Project Lead and Game Designer
 
 Responsible for team flow and the project production process.
-> - Aiding in creating the main documentation.
+> - _Aiding in creating the main documentation._
 
 > - Ensure everything meets the desired vision.
 
