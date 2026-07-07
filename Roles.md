@@ -11,6 +11,8 @@ Responsible for team flow and the project production process.
 
 Conceptualize and design the core game system and 
 
+> - 
+
 ---
 
 # Bryson Pitzer - Music Composer and Narrative designer
