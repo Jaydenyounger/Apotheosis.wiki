@@ -82,6 +82,8 @@ Overall, the core gameplay loop consists of:
 
 > * Piecing together the truth behind the hotel and its experiments
 
+> * Progressing to stop the cult from assimilating the AI with a compatible host.
+
 ---
 
 # Health and Death
