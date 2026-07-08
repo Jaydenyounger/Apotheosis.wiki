@@ -86,7 +86,116 @@ Overall, the core gameplay loop consists of:
 
 ---
 
-# Health and Death
+# Featured Mechanics
+
+## Shield
+
+The shield is the player's primary defensive and utility tool, designed around precision, timing, and environmental interaction.
+
+### Core Mechanics
+
+- Shield Throw
+- Shield Block
+- Shield Deflect
+- Shield Push
+- Shield Ricochet
+- Shield Recall
+
+## Stun Gun
+
+The stun gun provides ranged support, allowing the player to disable enemies and complement the shield-based combat system.
+
+### Core Mechanics
+
+- Fire
+- Reload
+- Stun
+- Charge Shot
+- Bullet Ricochet
+- Cooldown
+
+
+## Player Movement
+
+The movement system focuses on fluid traversal while supporting both exploration and combat.
+
+### Core Mechanics
+
+- Walking
+- Sprinting
+- Jumping
+- Crouching
+
+
+## Player States
+
+The player's condition is communicated through gameplay and visual feedback.
+
+### States
+
+- Healthy
+- Low Health
+
+
+## Vigor System
+
+The Vigor System manages the player's survivability and core resources.
+
+### Attributes
+
+- Health
+- Armour
+- Stamina
+- Death
+
+
+## Investigation System
+
+As a private investigator, the player gathers evidence and pieces together the mystery through exploration.
+
+### Core Mechanics
+
+- Collect and View Logs
+- Collect and View Audio Recordings
+- Interact with Objects
+- Mark Clues and Points of Interest
+- Create and Review Personal Notes
+
+
+## Fragments / Upgrades
+
+Throughout the game, the player acquires **Fragments** from the Failed Experiments. These cybernetic upgrades grant new abilities while increasing the player's **Cyberware Threshold**. Excessive augmentation may result in **Cyberpsychosis**, encouraging players to balance power against risk carefully.
+
+### Cyberware Threshold
+
+- Cyberware / Upgrade Threshold Meter
+- Cyber Psychosis
+
+### Focus Enhancement (Failed Experiment 2050)
+
+Manipulates the player's perception of time.
+
+- Time Slowdown
+- Speed Enhancement
+
+### Gravite (Failed Experiment 2217)
+
+Provides gravity-based combat and mobility abilities.
+
+- Launch to Shield
+- Bash
+- Mark
+
+### Visibility Mask (Failed Experiment 2319)
+
+Grants stealth-oriented enhancements.
+
+- Temporary Invisibility
+- Enhanced Stealth
+
+---
+
+# Vigor System
 
 <img width="321" height="361" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/d9dc2743-51c8-4c50-bd65-a33e6414cdce" />
 
