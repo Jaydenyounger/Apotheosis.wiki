@@ -248,6 +248,29 @@ Careful observation rewards the player with additional story content and optiona
 
 # Vigor System
 
+### Health
+<img width="321" height="361" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/d9dc2743-51c8-4c50-bd65-a33e6414cdce" />
+
+Certain actors, enemies, and the player possess a limited resource known as HP (Health Points), which determines their current physical state and survivability within the game world. The Health System acts as a core gameplay mechanic responsible for handling damage, healing, death states, combat feedback, and survivability interactions across all applicable entities.
+
+Whenever an entity takes damage, its HP is reduced based on incoming attacks, environmental hazards, or scripted gameplay events. Damage feedback is intended to feel impactful through animation reactions, visual effects, sound design, and gameplay responses that reinforce the intensity of combat encounters.
+
+When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths may trigger unique animations, ragdoll behavior, AI shutdowns, scripted events, or Fragment releases depending on the enemy type. Player death may result in checkpoint resets.
+
+<img width="452" height="682" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/6ced8417-b37b-4ee2-9c4a-1fa0ff26d798" />
+
+### Armour
+
+
+
+### Stamina
+
+
+
+### Death
+
+
+
 <img width="321" height="361" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/d9dc2743-51c8-4c50-bd65-a33e6414cdce" />
 
 Certain actors, enemies, and the player possess a limited resource known as HP (Health Points), which determines their current physical state and survivability within the game world. The Health System acts as a core gameplay mechanic responsible for handling damage, healing, death states, combat feedback, and survivability interactions across all applicable entities.
