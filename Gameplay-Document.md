@@ -16,6 +16,15 @@ Survival depends on adaptability, observation, and resourcefulness. Players must
 
 <img width="781" height="461" alt="Pillars of design" src="https://github.com/user-attachments/assets/95f6fd5f-8b0e-44bc-a7e1-0d427503abee" />
 
+### The shield at the center of gameplay
+The shield at the center of gameplay: The shield is the core of the player’s experience, serving as both weapon and defense. Every system is built around mastering its mechanics, from precise throws and rebounds to timing, positioning, and momentum.
+
+### Playing as an investigator (Exploration and discovery)
+Playing as an investigator: The player is not just a fighter, but an investigator. Progression is driven by exploration, observation, and uncovering hidden truths within the environment, rather than direct exposition.
+
+### Lovecraftian horror undertones in the Cyberpunk-like future
+Lovecraftian horror undertones in the Cyberpunk-like future: A cyberpunk-inspired world layered with Lovecraftian horror. Advanced technology and incomprehensible forces intertwine, creating a setting where the line between machine, mind, and something far beyond begins to collapse.
+
 ---
 
 # Game genre
@@ -91,9 +100,13 @@ When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths
 
 # The Shield
 
+## How it works
 <img width="762" height="362" alt="Shield Overview" src="https://github.com/user-attachments/assets/a92ce5d2-1ca2-442e-9812-e74b8cf03268" />
+<img width="522" height="282" alt="Untitled Diagram (3)" src="https://github.com/user-attachments/assets/b9e0d277-301a-477c-81d0-2bff2455a6f0" />
 
 Players can throw the shield to ricochet between enemies and surfaces, creating dynamic combat chains that reward positioning, timing, and environmental awareness. The shield can also be recalled at any moment, allowing players to redirect its path, interrupt enemies, or create layered offensive opportunities during encounters.
+
+
 
 ---
 
