@@ -128,6 +128,7 @@ The movement system focuses on fluid traversal while supporting both exploration
 - Sprinting
 - Jumping
 - Crouching
+- Fall Damage
 
 
 
@@ -215,6 +216,33 @@ Although combat is a core part of the experience, players are not required to en
 - Distract enemies using the environment.
 - Silent takedowns (where applicable).
 - Reposition during combat to regain the element of surprise.
+
+
+
+## Enviroment Interactions
+
+The player can interact with various objects to progress through the environment, elevate combat, and add an extra bit of life in the game. 
+
+### Core Mechanics
+- Open and close doors.
+- Operate switches, buttons, and control panels.
+- Collect key items and objectives.
+- Move or manipulate environmental objects where appropriate.
+- Trigger interactive objects during combat.
+- Break items and structures
+- Break Items like maybe a fire extinguish exhaust system, to create a mask to hide in.
+- Manipulate the environment to create tactical advantages.
+
+
+
+## Exploration
+
+Careful observation rewards the player with additional story content and optional discoveries.
+
+- Locate hidden paths and shortcuts.
+- Find secret rooms and failed experiments.
+- Discover environmental storytelling.
+- Mark important locations using the investigation system.
 
 ---
 
