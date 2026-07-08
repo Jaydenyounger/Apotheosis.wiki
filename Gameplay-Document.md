@@ -101,6 +101,8 @@ The shield is the player's primary defensive and utility tool, designed around p
 - Shield Ricochet
 - Shield Recall
 
+
+
 ## Stun Gun
 
 The stun gun provides ranged support, allowing the player to disable enemies and complement the shield-based combat system.
@@ -115,6 +117,7 @@ The stun gun provides ranged support, allowing the player to disable enemies and
 - Cooldown
 
 
+
 ## Player Movement
 
 The movement system focuses on fluid traversal while supporting both exploration and combat.
@@ -127,6 +130,7 @@ The movement system focuses on fluid traversal while supporting both exploration
 - Crouching
 
 
+
 ## Player States
 
 The player's condition is communicated through gameplay and visual feedback.
@@ -135,6 +139,7 @@ The player's condition is communicated through gameplay and visual feedback.
 
 - Healthy
 - Low Health
+
 
 
 ## Vigor System
@@ -149,6 +154,7 @@ The Vigor System manages the player's survivability and core resources.
 - Death
 
 
+
 ## Investigation System
 
 As a private investigator, the player gathers evidence and pieces together the mystery through exploration.
@@ -160,6 +166,7 @@ As a private investigator, the player gathers evidence and pieces together the m
 - Interact with Objects
 - Mark Clues and Points of Interest
 - Create and Review Personal Notes
+
 
 
 ## Fragments / Upgrades
@@ -192,6 +199,22 @@ Grants stealth-oriented enhancements.
 
 - Temporary Invisibility
 - Enhanced Stealth
+
+
+
+## Stealth
+
+Although combat is a core part of the experience, players are not required to engage every enemy they encounter. The stealth system provides an alternative approach, rewarding patience, observation, and careful planning. Rather than making the player invisible or overpowered, stealth emphasizes positioning, timing, and environmental awareness.
+
+### Core Mechanics
+
+- Enemy line-of-sight detection.
+- Crouch movement to reduce visibility and noise.
+- Break the line of sight to escape enemy pursuit.
+- Hide behind environmental cover.
+- Distract enemies using the environment.
+- Silent takedowns (where applicable).
+- Reposition during combat to regain the element of surprise.
 
 ---
 
