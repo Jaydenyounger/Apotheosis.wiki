@@ -262,6 +262,15 @@ When an entity’s HP reaches zero, the actor enters a death state. Enemy deaths
 
 ### Armour
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ffbbba13-0a7b-465e-bada-70de06862906"
+       alt="Armour System"
+       width="280">
+</p>
+
+Armour acts as the player's first layer of defense, absorbing incoming damage before Health is affected. This additional protective layer increases the player's survivability and delays the transition into low-health states, allowing players to remain effective in combat for longer periods.
+
+Unlike Health, Armour is intended to be a temporary resource that players must actively manage throughout encounters. Taking unnecessary damage will quickly deplete Armour, forcing players to rely on positioning, shield usage, and exploration to preserve or replenish their defenses.
 
 
 ### Stamina
