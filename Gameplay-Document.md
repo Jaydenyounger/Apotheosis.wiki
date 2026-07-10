@@ -275,10 +275,22 @@ Unlike Health, Armour is intended to be a temporary resource that players must a
 
 ### Stamina
 
+Stamina is a meter that dictates the amount of actions that the player can do and how long they can do it for. All of the following abilites are tied to the Stamina meter.
+- Shield charge - caps the max amount of charges that the player can bounce off he shield.
+- Sprinting - Stamina constantly subtracts over a period of time while the player sprints. 
+- Jumping - Requires any amount of stamina to use but if the amount is 0, the player can not jump.
+- Landing from a high jump - Depending on the height, when the player jumps from a high height where they can take damage, the player will take a small bump in stamina.
+
+Stamina does recover after some time after Stamina is lost.
 
 
 ### Death
 
+When the player Health hits 0 the player or whoever owns their own health system. When death does occur the following sequence will happen.
+1.) quick a subtle Sound queue
+2.) Health bar UI breaking and being removed
+3.) Death animation
+4.) once the animation is done play, the player or thing will be offically marked as dead and after some time the body will be removed.
 
 ---
 
