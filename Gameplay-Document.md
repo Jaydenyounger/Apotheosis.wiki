@@ -344,11 +344,48 @@ This sequence ensures that deaths feel responsive and impactful while maintainin
 
 # The Shield
 
-## How it works
-<img width="762" height="362" alt="Shield Overview" src="https://github.com/user-attachments/assets/a92ce5d2-1ca2-442e-9812-e74b8cf03268" />
-<img width="522" height="282" alt="Untitled Diagram (3)" src="https://github.com/user-attachments/assets/b9e0d277-301a-477c-81d0-2bff2455a6f0" />
+## Overview
 
-Players can throw the shield to ricochet between enemies and surfaces, creating dynamic combat chains that reward positioning, timing, and environmental awareness. The shield can also be recalled at any moment, allowing players to redirect its path, interrupt enemies, or create layered offensive opportunities during encounters.
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/a92ce5d2-1ca2-442e-9812-e74b8cf03268"
+     alt="Shield Overview"
+     width="450">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/b9e0d277-301a-477c-81d0-2bff2455a6f0"
+     alt="Shield Gameplay Diagram"
+     width="310">
+</td>
+</tr>
+</table>
+
+The **Shield** is the player's signature weapon and the foundation of the game's combat system. Designed around precision, momentum, and environmental interaction, it functions as both an offensive and defensive tool that rewards mastery rather than raw damage output.
+
+Players can throw the shield to ricochet off environmental surfaces, creating dynamic combat chains that reward positioning, timing, and creative use of the environment. The shield can be recalled at any time, allowing players to alter its trajectory, interrupt enemy attacks, or strike targets on its return path.
+
+Unlike a conventional projectile, the shield remains an active part of the combat encounter while in flight. Players are encouraged to think several moves ahead, using ricochets, recalls, and environmental geometry to maximize control of the battlefield.
+
+### Core Gameplay Principles
+
+- Precision over raw damage.
+- Ricochet-based combat that rewards creativity.
+- Defensive and offensive functionality.
+- Instant shield recall for dynamic combos.
+- Strong environmental interaction.
+- High skill ceiling through timing and positioning.
+- Seamless integration with movement and the stun gun.
+
+The shield serves as the centerpiece of combat, encouraging players to master its mechanics to overcome increasingly challenging encounters throughout the game.
+
+## Charging shield
+
+
+## Hitting objects with the shield
+
+
+## 
 
 
 
