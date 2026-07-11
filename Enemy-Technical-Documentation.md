@@ -41,6 +41,33 @@ Name Range Cultsman
 Function:
 - Standard Ranged Enemy
 - Engages player from medium to long range
+- Patrols pre-assigned patrol areas
+
+## Components
+| Component |      Purpose      |
+| --------- | ----------------- |
+| Character | UE Character Class|
+| AI Perception | Detects player, sounds, dead enemies|
+| AI Controller | Controls decision making |
+| Blackboard | Stores AI Memory |
+| Behavior Tree | Choose Behaviors |
+| EQS | Finds cover, Queries where player is |
+| Health Component | Handles Damage Taken |
+| Range Component | Handles ranged attack logic |
+
+## Blackboard Variables
+| Key | Type | Purpose |
+|-----|-----|----------|
+| SelfActor | Object | Represents self as an object |
+| Target | Object | Current Enemy Target |
+| AggressionMeter | Float (0-100) | Current Aggression Value |
+| AggressionState | Enum | Denotes current aggression state (Passive, Investigate, Combat)|
+| Observed Actor State | Enum | Denotes an observed ally's aggression state |
+| CanSeeTarget | Bool | Denotes if target is seen or not |
+| CanSeeCorpse | Bool | Denotes if a dead ally is seen or not |
+| Point Of Interest | Vector | Position for actor to navigate towards |
+| Attack Radius | Float | Actor's Attack Radius |
+| Distance To Target | Float | Actor's distance to the target |
 
 ## Siege Mode
 Siege Mode is a Range Enemy exclusive behavior which activates upon a certain set of conditions being met.
