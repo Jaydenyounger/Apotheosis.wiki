@@ -66,5 +66,18 @@ The general flow of the AI System logic can be visualized with the image below:
 
 <img width="252" height="852" alt="Project Sanity_AI System Flowchart" src="https://github.com/user-attachments/assets/ede6b80b-9707-4625-b59f-bdae744133bb" />
 
+***
 
----
+## Aggression Meter
+The Aggression Meter is a system which facilitates certain decision-making for an Enemy. 
+<br>Specifically, whether if the enemy will change states depending on certain external stimuli. 
+<br>Said stimuli is broken down into two categories: Visual and Audio. Both categories affect an Enemy's Aggression Meter differently.
+
+The specifics for how Visual and Audio detection work can be seen below:
+
+<img width="834" height="1396" alt="Project Sanity_ Tiered Noise Detection" src="https://github.com/user-attachments/assets/f1172d93-4eb1-4990-a1be-c51395a3d0b8" />
+
+<img width="1882" height="305" alt="Noise Detection_Example Scenario" src="https://github.com/user-attachments/assets/9e421794-96b9-47f9-b2ee-186c7e1749f8" />
+
+<img width="2132" height="1411" alt="Visual Detection_ Example Scenario_Aggression Meter" src="https://github.com/user-attachments/assets/d9f773fd-97b4-400f-8af8-48b02f8e53c2" />
+
