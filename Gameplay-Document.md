@@ -442,16 +442,19 @@ When the shield strikes an enemy, the impact consumes one ricochet. Rather than 
 This behaviour allows the shield to chain attacks across multiple enemies while still relying on surrounding geometry to redirect its path. By always ricocheting from environmental surfaces rather than directly between enemies, the system produces more predictable trajectories, simplifies ricochet calculations, and makes the shield's behaviour easier for both the player to understand and the game to simulate, particularly when using charged throws with higher ricochet counts.
 
 
-## Recalling the shield
+## Recalling the Shield
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6c80ea3f-75c2-4fc3-a439-000eab430be0"
+       alt="Shield Recall Diagram"
+       width="700">
+</p>
 
+While the shield is in flight or otherwise not in the player's possession, all shield-related abilities are disabled. During this time, the player must rely on movement, positioning, and the stun gun until the shield has been recovered.
 
-## Hitting objects with the shield
+The player can recall the shield at any time after it has been thrown. Upon recall, the shield travels directly back to the player along a straight path, damaging any enemies it passes through before returning to the player's hand. Once caught, all shield-related mechanics become available again.
 
-
-
-## Visual sequence of a shield throw
-
+The recall mechanic allows players to quickly recover their primary weapon while creating additional offensive opportunities, rewarding careful timing and positioning during combat.
 
 
 ---
