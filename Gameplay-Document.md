@@ -387,20 +387,71 @@ The shield serves as the centerpiece of combat, encouraging players to master it
 
 ## Charging shield
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dd40b22c-0237-432b-9e94-591d667d014f"
+       alt="Charging Shield Diagram"
+       width="850">
+</p>
+
+The shield can be charged before being thrown to increase its effectiveness. Charging rewards players who create openings during combat, allowing them to unleash more powerful attacks at the cost of committing additional time before the throw.
+
+The longer the player charges the shield, the more energy it stores, increasing its offensive capabilities. A fully charged shield deals greater damage and can ricochet off a larger number of enemies and surfaces before returning. Players must decide whether to throw the shield immediately for speed or invest time in charging it to maximize its damage potential and ricochet count.
+
+### Core Features
+
+- Hold the throw input to begin charging.
+- Charge time increases the shield's effectiveness.
+- Fully charged throws deal significantly more damage.
+- Charging may increase ricochet force and impact.
+- Charging consumes Stamina, encouraging thoughtful resource management.
+- The player remains vulnerable while charging, rewarding good positioning and timing.
+- The charge can be cancelled at any time by releasing the input.
+
+The Charging Shield mechanic adds another layer of risk versus reward to combat, encouraging players to plan their attacks rather than relying solely on quick reactions.
+
 
 ## Throwing the shield
 
+Throwing the shield is the primary offensive mechanic of the combat system. Once thrown, the shield becomes an active projectile that remains independent of the player until it is recalled. During this time, the player is temporarily without their shield, requiring them to rely on movement, positioning, and the stun gun for defense.
+
+While the shield is in flight, its behaviour is influenced by both enemies and the environment. It can ricochet off surfaces, strike multiple enemies, trigger environmental interactions, and respond to various gameplay mechanics. The shield remains fully active until it either returns to the player through recall.
+
+When the shield completes its trajectory, it embeds itself into the last surface or enemy it strikes. It will remain lodged there until the player recalls it, creating opportunities to plan the next move, reposition, or use the shield as part of subsequent combat interactions.
+
 
 ## Shield Bouncing
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9f0f4c28-e29f-4a58-9ba7-503958d1dae3"
+       alt="Shield Ricochet Diagram"
+       width="650">
+</p>
+
+When the shield strikes a valid surface, it ricochets and continues along a new trajectory. This process repeats until the shield reaches its maximum ricochet count, at which point it completes its path and embeds itself into the final object or surface it strikes, awaiting recall by the player.
+
+### Shield Hitting Enemies
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5c190c97-d829-4ba4-9639-42bcd2733832"
+       alt="Shield Hitting Enemy Diagram"
+       width="650">
+</p>
+
+When the shield strikes an enemy, the impact consumes one ricochet. Rather than bouncing directly off the enemy, the shield pierces through its target and continues toward the next valid environmental surface, where it ricochets and resumes its trajectory.
+
+This behaviour allows the shield to chain attacks across multiple enemies while still relying on surrounding geometry to redirect its path. By always ricocheting from environmental surfaces rather than directly between enemies, the system produces more predictable trajectories, simplifies ricochet calculations, and makes the shield's behaviour easier for both the player to understand and the game to simulate, particularly when using charged throws with higher ricochet counts.
 
 
 ## Recalling the shield
 
 
+
 ## Hitting objects with the shield
 
 
+
 ## Visual sequence of a shield throw
+
 
 
 ---
