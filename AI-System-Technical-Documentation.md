@@ -68,7 +68,7 @@ The general flow of the AI System logic can be visualized with the image below:
 
 ***
 
-## Aggression Meter
+# Aggression Meter
 The Aggression Meter is a system which facilitates certain decision-making for an Enemy. 
 <br>Specifically, whether if the enemy will change states depending on certain external stimuli. 
 <br>Said stimuli is broken down into two categories: Visual and Audio. Both categories affect an Enemy's Aggression Meter differently.
