@@ -461,7 +461,11 @@ The recall mechanic allows players to quickly recover their primary weapon while
 
 # The Pistol
 
-The player will be armed with a pistol-like weapon that does not deal much damage but has a powerful effect that spreads and can temporarily stagger enemies, giving time for the player to line up shots. 
+The player is equipped with a custom-built **non-lethal stun pistol** designed to incapacitate rather than kill its targets. Serving as the player's secondary weapon, it complements the shield by providing reliable ranged utility when the shield is unavailable or when precision is required.
+
+Unlike conventional firearms, the stun pistol uses an internal motor and capacitor system to gradually generate and store electrical energy. Each shot releases a concentrated electrical discharge capable of stunning enemies and interrupting their actions. Because the weapon relies on recharging its stored energy rather than traditional ammunition, players must carefully manage its cooldown and firing rate during combat.
+
+The stun pistol is designed to support the shield-focused combat loop rather than replace it, giving players a dependable ranged option while encouraging strategic use of both weapons.
 
 ---
 
