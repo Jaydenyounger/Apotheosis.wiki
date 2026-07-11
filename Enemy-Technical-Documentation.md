@@ -7,10 +7,31 @@ Function:
 - Engages player from close range
 - Patrols pre-assigned patrol paths
 
-
 ## Components
+| Component |      Purpose      |
+| --------- | ----------------- |
+| Character | UE Character Class|
+| AI Perception | Detects player, sounds, dead enemies|
+| AI Controller | Controls decision making |
+| Blackboard | Stores AI Memory |
+| Behavior Tree | Choose Behaviors |
+| EQS | Finds cover, Queries where player is |
+| Health Component | Handles Damage Taken |
+| Melee Component | Handles melee attack logic |
 
-## Variables
+## Blackboard Variables
+| Key | Type | Purpose |
+|-----|-----|----------|
+| SelfActor | Object | Represents self as an object |
+| Target | Object | Current Enemy Target |
+| AggressionMeter | Float (0-100) | Current Aggression Value |
+| AggressionState | Enum | Denotes current aggression state (Passive, Investigate, Combat)|
+| Observed Actor State | Enum | Denotes an observed ally's aggression state |
+| CanSeeTarget | Bool | Denotes if target is seen or not |
+| CanSeeCorpse | Bool | Denotes if a dead ally is seen or not |
+| Point Of Interest | Vector | Position for actor to navigate towards |
+| Attack Radius | Float | Actor's Attack Radius |
+| Distance To Target | Float | Actor's distance to the target |
 
 
 ***
@@ -20,6 +41,12 @@ Name Range Cultsman
 Function:
 - Standard Ranged Enemy
 - Engages player from medium to long range
+
+## Siege Mode
+Siege Mode is a Range Enemy exclusive behavior which activates upon a certain set of conditions being met.
+
+<img width="570" height="498" alt="Project Sanity_ Siege Mode" src="https://github.com/user-attachments/assets/8d037606-08b6-436c-9536-ba0cb869f194" />
+
 ***
 # General Behavior Visual
 
