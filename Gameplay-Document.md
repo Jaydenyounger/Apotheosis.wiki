@@ -289,6 +289,12 @@ Unlike Health, Armour is intended to be a temporary resource that players must a
 
 ### Stamina
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b9708b6c-37e6-43bb-ba16-1ddea7533a33"
+       alt="Shield System Diagram"
+       width="300">
+</p>
+
 Stamina is a regenerating resource that governs the player's ability to perform physically demanding actions. Managing stamina effectively is essential for both combat and traversal, as exhausting the meter limits the player's mobility and access to certain abilities.
 
 Unlike Health and Armour, Stamina is designed to fluctuate frequently during gameplay, encouraging players to balance aggressive actions with periods of recovery.
@@ -382,11 +388,19 @@ The shield serves as the centerpiece of combat, encouraging players to master it
 ## Charging shield
 
 
+## Throwing the shield
+
+
+## Shield Bouncing
+
+
+## Recalling the shield
+
+
 ## Hitting objects with the shield
 
 
-## 
-
+## Visual sequence of a shield throw
 
 
 ---
