@@ -275,22 +275,56 @@ Unlike Health, Armour is intended to be a temporary resource that players must a
 
 ### Stamina
 
-Stamina is a meter that dictates the amount of actions that the player can do and how long they can do it for. All of the following abilites are tied to the Stamina meter.
-- Shield charge - caps the max amount of charges that the player can bounce off he shield.
-- Sprinting - Stamina constantly subtracts over a period of time while the player sprints. 
-- Jumping - Requires any amount of stamina to use but if the amount is 0, the player can not jump.
-- Landing from a high jump - Depending on the height, when the player jumps from a high height where they can take damage, the player will take a small bump in stamina.
+Stamina is a regenerating resource that governs the player's ability to perform physically demanding actions. Managing stamina effectively is essential for both combat and traversal, as exhausting the meter limits the player's mobility and access to certain abilities.
 
-Stamina does recover after some time after Stamina is lost.
+Unlike Health and Armour, Stamina is designed to fluctuate frequently during gameplay, encouraging players to balance aggressive actions with periods of recovery.
+
+
+#### Stamina Usage
+
+The following mechanics consume or require Stamina:
+
+- **Shield Charge**
+  - Stamina determines the maximum number of shield ricochets that can be chained together.
+  - More advanced shield maneuvers require greater stamina investment.
+
+- **Sprinting**
+  - Stamina continuously drains while sprinting.
+  - Sprinting automatically ends when stamina is depleted.
+
+- **Jumping**
+  - Jumping requires at least some available stamina.
+  - If stamina reaches zero, the player cannot jump until stamina has recovered.
+
+- **Heavy Landings**
+  - Falling from heights capable of causing damage applies a stamina penalty upon landing.
+  - Higher falls result in greater stamina loss.
+
+#### Stamina Recovery
+
+- Stamina automatically regenerates after a short delay.
+- Taking actions that consume stamina interrupts recovery.
+- Players are encouraged to manage stamina carefully during exploration and combat encounters.
 
 
 ### Death
 
-When the player Health hits 0 the player or whoever owns their own health system. When death does occur the following sequence will happen.
-1.) quick a subtle Sound queue
-2.) Health bar UI breaking and being removed
-3.) Death animation
-4.) once the animation is done play, the player or thing will be offically marked as dead and after some time the body will be removed.
+When a character's Health reaches **0**, they enter the death state and are no longer able to participate in gameplay. This applies to the player, enemies, and any actor utilizing the project's Health System.
+
+The death sequence is designed to provide clear visual and audio feedback while allowing gameplay systems to properly process the death event.
+
+#### Death Sequence
+
+1. A brief and subtle death sound cue is played.
+2. The Health UI breaks, fades out, or is removed from the screen.
+3. The character's death animation is played.
+4. Once the animation has completed:
+   - The character is officially marked as dead.
+   - Gameplay systems receive the death event.
+   - AI, interactions, and combat functionality are disabled.
+5. After a designated period of time, the body is removed or cleaned up according to the project's optimization requirements.
+
+This sequence ensures that deaths feel responsive and impactful while maintaining performance and gameplay clarity.
 
 ---
 
