@@ -59,3 +59,12 @@ EQS_Target    (~)
 EQS_FindCover (~)
 
 ```
+
+***
+## General AI System Flow
+The general flow of the AI System logic can be visualized with the image below:
+
+<img width="252" height="852" alt="Project Sanity_AI System Flowchart" src="https://github.com/user-attachments/assets/ede6b80b-9707-4625-b59f-bdae744133bb" />
+
+
+---
