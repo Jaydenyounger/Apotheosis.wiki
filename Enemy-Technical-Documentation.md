@@ -78,3 +78,12 @@ Siege Mode is a Range Enemy exclusive behavior which activates upon a certain se
 # General Behavior Visual
 
 <img width="745" height="854" alt="EnemyAI_Flowchart" src="https://github.com/user-attachments/assets/41b98e2b-7631-4a3c-acbe-a02ebac102df" />
+
+***
+# Bosses
+
+## The Cult Leader
+
+## The Perfect Host
+
+## The Cult General
