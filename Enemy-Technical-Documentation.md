@@ -33,6 +33,9 @@ Function:
 | Attack Radius | Float | Actor's Attack Radius |
 | Distance To Target | Float | Actor's distance to the target |
 
+## Melee Attack
+
+<img width="383" height="429" alt="Project Sanity_ Melee Attack Logic" src="https://github.com/user-attachments/assets/d583bb01-4bc4-4377-90d4-ac312923ae78" />
 
 ***
 # Ranged Enemy
@@ -68,6 +71,11 @@ Function:
 | Point Of Interest | Vector | Position for actor to navigate towards |
 | Attack Radius | Float | Actor's Attack Radius |
 | Distance To Target | Float | Actor's distance to the target |
+
+## Range Attack
+
+<img width="401" height="359" alt="Project Sanity_ Range Attack Logic" src="https://github.com/user-attachments/assets/8be6df64-fa28-4187-8fba-bc941eaba691" />
+
 
 ## Siege Mode
 Siege Mode is a Range Enemy exclusive behavior which activates upon a certain set of conditions being met.
