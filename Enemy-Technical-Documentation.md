@@ -111,6 +111,35 @@ Function:
 | Range Component | Handles ranged attack logic |
 | Teleport Component | Handles teleportation logic |
 
+### Blackboard Variables
+| Key | Type | Purpose |
+|-----|-----|----------|
+| SelfActor | Object | Represents self as an object |
+| Target | Object | Current Enemy Target |
+| CanSeeTarget | Bool | Denotes if target is seen or not |
+| Tele-Point Of Interest | Vector | Position for actor to teleport at |
+| Attack Radius | Float | Actor's Attack Radius |
+| Distance To Target | Float | Actor's distance to the target |
+| VantagePointsList | Object | List of vantage points to teleport to |
+
+### Boss Specific Tasks & Blueprints
+```
+Tasks:
+BTTask_TeleportToVantagePoint
+BTTask_ResetPillarsPlatforms
+BTTask_RaisePillarsPlatforms
+
+BPs:
+BP_VectorListWrapper
+```
+### Cult Leader Phases I, II, III Visual
+The Cult Leader has 3 behavioral phases, starting at Phase I. 
+<br>Upon receiving a certain amount of damage, the boss will transition to the next phase.
+
+<img width="1699" height="562" alt="Project Sanity_The Cult Leader AI Logic" src="https://github.com/user-attachments/assets/ee013277-bbc1-4e50-b04d-85bff193e2bb" />
+
+
+***
 ## The Perfect Host
 
 ## The Cult General
