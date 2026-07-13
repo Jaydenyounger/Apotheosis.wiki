@@ -665,9 +665,17 @@ Approaching an unaware enemy from behind allows the player to expend the pistol'
 
 ## Moving and Throwing Objects
 
-Players can interact with designated **grabbable objects** found throughout the environment, like in the game Dishonored. These objects can be picked up, carried, repositioned, and thrown to create tactical advantages during exploration, stealth, and combat.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f90a3931-4e98-41b9-806e-25dd7a0652e9"
+       alt="Moving and Throwing Objects Inspiration"
+       width="700">
+</p>
 
-Thrown objects can be used to distract enemies, trigger environmental interactions, or manipulate the battlefield before engaging in combat. This mechanic encourages players to think creatively and make use of their surroundings rather than relying solely on their weapons.
+Players can interact with designated **grabbable objects** throughout the environment, similar to the interaction system found in *Dishonored* or **Half-Life**. These objects can be picked up, carried, repositioned, and thrown to create tactical advantages during exploration, stealth, and combat.
+
+Thrown objects can be used to distract enemies, trigger environmental interactions, block paths, or manipulate the battlefield before engaging in combat. This mechanic encourages players to think creatively and make use of their surroundings rather than relying solely on their weapons.
+
+The player can also move unconscious or deceased bodies to conceal evidence, create distractions, or clear pathways. While bodies cannot be thrown like smaller objects, they can be dragged or carried over short distances, adding another layer to the stealth system.
 
 ### Core Features
 
