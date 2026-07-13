@@ -539,10 +539,16 @@ This increased power comes at a cost: **charged Arc Fields become hazardous to t
 
 ## Ammo
 
+Unlike a conventional firearm, the stun pistol does not use physical ammunition. Instead, it relies on an internal generator and capacitor system to produce and store electrical energy. This energy acts as the weapon's ammunition and is consumed each time the pistol is fired.
 
-## Reloading
+The weapon automatically regenerates electrical charge over time, allowing the player to recover ammunition without relying on pickups. However, the recharge rate is intentionally slow, encouraging players to balance the use of the stun pistol with the shield and other combat mechanics.
 
+To accelerate the recharge process, players can interact with exposed electrical sources found throughout the environment, such as generators, power conduits, or damaged electrical equipment. These sources rapidly replenish the pistol's energy reserves, rewarding players who take advantage of the environment during combat and exploration.
 
+## Melee attack
+The stun pistol features a built-in **electrified melee attack**, allowing the player to deliver a quick close-range strike when enemies get too close. Rather than dealing significant damage, the attack releases a concentrated burst of electrical energy that disrupts the target's defenses, creating space for the player to reposition at a cost of a huge amount of Electrical energy.
+
+The melee attack serves as an emergency defensive option and a tool for extending combat combinations, seamlessly integrating with the stun pistol's crowd-control role.
 
 ---
 
