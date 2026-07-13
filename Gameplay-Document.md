@@ -577,6 +577,9 @@ Smaller falls cause no damage, while larger falls first reduce the player's **St
 
 ## Investigations
 
+Investigations will 
+
+
 ---
 
 # Fragments / Upgrades
