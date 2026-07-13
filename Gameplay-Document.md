@@ -577,6 +577,8 @@ Smaller falls cause no damage, while larger falls first reduce the player's **St
 
 ## Investigations
 
+<img width="1053" height="688" alt="Capture" src="https://github.com/user-attachments/assets/80d57cda-8063-4022-8b85-739daff29e07" />
+
 Investigations will 
 
 
