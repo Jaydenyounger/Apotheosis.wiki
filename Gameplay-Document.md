@@ -131,18 +131,6 @@ The movement system focuses on fluid traversal while supporting both exploration
 - Fall Damage
 
 
-
-## Player States
-
-The player's condition is communicated through gameplay and visual feedback.
-
-### States
-
-- Healthy
-- Low Health
-
-
-
 ## Vigor System
 
 The Vigor System manages the player's survivability and core resources.
