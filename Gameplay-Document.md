@@ -459,16 +459,110 @@ The recall mechanic allows players to quickly recover their primary weapon while
 
 ---
 
-# The Pistol
+# The Stun Gun
+
+<img width="731" height="331" alt="Untitled Diagram (12)" src="https://github.com/user-attachments/assets/004b5e52-8ea3-4f22-9275-36971eb70bf6" />
 
 The player is equipped with a custom-built **non-lethal stun pistol** designed to incapacitate rather than kill its targets. Serving as the player's secondary weapon, it complements the shield by providing reliable ranged utility when the shield is unavailable or when precision is required.
 
-Unlike conventional firearms, the stun pistol uses an internal motor and capacitor system to gradually generate and store electrical energy. Each shot releases a concentrated electrical discharge capable of stunning enemies and interrupting their actions. Because the weapon relies on recharging its stored energy rather than traditional ammunition, players must carefully manage its cooldown and firing rate during combat.
+## Stun effect
 
-The stun pistol is designed to support the shield-focused combat loop rather than replace it, giving players a dependable ranged option while encouraging strategic use of both weapons.
+The stun pistol is designed as a crowd-control and support weapon rather than a source of high damage. Successfully striking an enemy applies an electrical status effect that temporarily disrupts their systems, weakening their defenses and creating an opening for follow-up attacks with the shield.
+
+The weapon's primary purpose is to set up shield combinations rather than eliminate enemies on its own. Players are encouraged to use the stun effect to interrupt dangerous attacks, control groups of enemies, and create opportunities for precise ricochet throws.
+
+### Design Principles
+
+- Apply an electrical stun effect on impact.
+- Temporarily reduce an enemy's defensive and offensive capabilities.
+- Create openings for shield attacks and ricochet combinations.
+- Prioritize crowd control over raw damage output.
+- Encourage players to combine the stun pistol with the shield for maximum effectiveness.
+
+The stun pistol and shield are designed to complement one another, rewarding players who alternate between the two weapons to control the battlefield and execute efficient combat chains.
+
+### Defense and Stunning
+Enemies possess a **Defense** meter that represents their ability to withstand incoming attacks without being staggered. As the player deals damage, particularly with the stun pistol's electrical effect, the Defense meter is gradually depleted.
+
+Once the Defense meter reaches **0**, the enemy becomes **staggered**, temporarily interrupting their current action and leaving them vulnerable to follow-up attacks. This creates an opportunity for the player to capitalize on shield throws or other abilities before the enemy recovers.
+
+#### Core Features
+- Every enemy has a Defense meter.
+- Defense decreases as the enemy takes damage.
+- Electrical attacks are especially effective at reducing Defense.
+- Reaching **0 Defense** staggers the enemy.
+- Staggering interrupts enemy attacks and abilities.
+- Defense recovers over time if the enemy is left unharmed, encouraging the player to maintain pressure.
+
+## Firing
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/004b5e52-8ea3-4f22-9275-36971eb70bf6"
+       alt="Stun Pistol Firing Diagram"
+       width="700">
+</p>
+
+The stun pistol supports both **Quick Fire** and **Charged Fire**, allowing players to adapt the weapon to different combat situations.
+
+### Quick Fire
+
+Pressing the fire button launches a single electrical projectile. Upon impact, the projectile deals minor direct damage to the target and generates an **Arc Field** at the point of impact.
+
+Enemies caught within the Arc Field receive electrical shocks that continuously reduce their **Defense** but do not take direct Health damage from the field itself. Multiple Arc Fields can exist simultaneously, allowing players to create zones of crowd control while setting up shield attacks.
+
+#### Arc Field Features
+
+- Deals minor direct damage on impact.
+- Creates an Arc Field at the impact location.
+- Arc Fields continuously reduce enemy Defense.
+- Arc Fields do not deal Health damage.
+- Up to **4 Arc Fields** can exist simultaneously.
+
+### Charged Fire
+
+Holding the fire button charges the stun pistol before releasing a significantly more powerful electrical projectile.
+
+Charged shots generate larger and more powerful Arc Fields, increasing the maximum number of active fields, improving direct damage, and causing Arc Fields to inflict Health damage in addition to reducing Defense.
+
+This increased power comes at a cost: **charged Arc Fields become hazardous to the player**, requiring careful positioning to avoid self-inflicted damage.
+
+#### Charged Fire Features
+
+- Increased direct impact damage.
+- Larger Arc Fields with increased area of effect.
+- Increases the maximum number of active Arc Fields.
+- Arc Fields reduce Defense and deal Health damage.
+- Arc Fields damage both enemies **and the player**.
+- High-risk, high-reward gameplay that emphasizes area denial and shield combinations.
+
+```
+
+## Ammo
+
+
+## Reloading
+
+
 
 ---
 
+# Player Movement
 
+## Walking
+
+
+## Sprinting
+
+
+## Jumping
+
+
+## Crouching
+
+
+## Fall Damage
+
+
+---
 
 
