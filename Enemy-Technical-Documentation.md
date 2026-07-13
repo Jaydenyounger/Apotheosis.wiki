@@ -92,6 +92,12 @@ Siege Mode is a Range Enemy exclusive behavior which activates upon a certain se
 
 ## The Cult Leader
 
+Function: 
+- Avoids close melee combat, teleports away when Player gets too close
+- Raises and lowers arena platforms/pillars, creating points for the Player to ricochet shield from
+- Utilizes long range attacks against the player
+- 3 Phase attack patterns based on how much health it has
+
 ## Components
 | Component |      Purpose      |
 | --------- | ----------------- |
