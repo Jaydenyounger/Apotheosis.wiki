@@ -577,18 +577,72 @@ Smaller falls cause no damage, while larger falls first reduce the player's **St
 
 ## Investigations
 
-<img width="1053" height="688" alt="Capture" src="https://github.com/user-attachments/assets/80d57cda-8063-4022-8b85-739daff29e07" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/80d57cda-8063-4022-8b85-739daff29e07"
+       alt="Investigation System Diagram"
+       width="850">
+</p>
 
-Investigations will 
+Investigations form the core progression system throughout the game and serve as the primary method by which players uncover the mystery and acquire new upgrades.
 
+As the investigation unfolds, each discovery leaves a trail of breadcrumbs that gradually reveals the locations of the Failed Experiments. Discovering these experiments rewards the player with powerful cybernetic upgrades, directly tying exploration and observation to gameplay progression.
+
+However, every discovery also brings the player closer to the awakened AI. Absorbing knowledge and integrating technology recovered from the Failed Experiments contributes to the player's Cyberware Threshold, representing their growing connection to the entity. As this threshold increases, it can influence gameplay, alter narrative events, and ultimately affect the game's ending.
+
+The investigation system is designed to make exploration meaningful by ensuring that every clue discovered contributes to both the narrative and the player's mechanical progression.
+
+Except for the introductory investigation, which teaches the player how the system works, every investigation is entirely optional. Players are free to ignore side investigations and continue progressing through the main story without interruption. This approach keeps the narrative focused while rewarding players who choose to explore with additional lore, upgrades, and alternative outcomes.
+
+<table align="center">
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/33733584-8669-4b0a-9670-b2797582494c"
+     alt="Investigation Inspiration 1"
+     width="360">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/a87b03d9-10b6-4bfe-a9b6-e9dcf6279703"
+     alt="Investigation Inspiration 2"
+     width="360">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/fa7d7d97-243b-43c8-9089-6c1ba8d53aa2"
+     alt="Investigation Inspiration 3"
+     width="360">
+</td>
+</tr>
+</table>
+
+## How does it work?
+The player enters an investigation area where environmental details suggest that something unusual has occurred. Using their cybernetic investigation tools, they search the environment for clues, examine points of interest, and mark evidence that helps reconstruct the events that took place.
+
+Each clue contributes new information, gradually revealing what happened in the area, the fate of the missing victim, and ultimately the location of a **Failed Experiment**.
+
+## What is the objective?
+The objective is to **find, examine, and log clues** scattered throughout the investigation area. Every piece of evidence adds to the player's understanding of the mystery and progresses the investigation toward uncovering the Failed Experiment.
+
+Examples of clues include:
+- Personal belongings.
+- Blood trails and signs of struggle.
+- Security recordings.
+- Written logs and documents.
+- Environmental anomalies.
+- Witness statements and recordings.
+- More...
+
+## How does it end?
+An investigation concludes once the player has gathered enough evidence to determine the location of the Failed Experiment and understand how to reach it.
+
+Players are free to enter and leave investigation areas at any time, allowing them to continue exploring or return later to search for additional clues. Although only a minimum amount of evidence is required to complete an investigation, finding additional clues provides greater context and can offer valuable hints for dealing with the Failed Experiment.
+
+
+## What is rewarded to the player?
+Completing an investigation rewards the player with a **Fragment** recovered from the Failed Experiment.
+
+Fragments unlock new cybernetic abilities and upgrades, expanding the player's movement or combat capabilities. Recovering Fragments also increases the player's **Cyberware Threshold**, strengthening their connection to the awakened AI and influencing gameplay, narrative events, and the game's ending.
 
 ---
 
-# Fragments / Upgrades
-
-
-
----
 
 # Stealth
 
