@@ -553,19 +553,33 @@ The melee attack serves as an emergency defensive option and a tool for extendin
 # Player Movement
 
 ## Walking
+Walking is the player's default movement state, providing a balanced movement speed for exploration and combat. It is slower than sprinting but allows the player to maintain full control over movement, aiming, and combat actions without consuming Stamina.
+
+Walking serves as the foundation for all player movement, enabling precise positioning during combat, careful navigation through environments, and deliberate exploration while investigating.
 
 
 ## Sprinting
+Sprinting allows the player to move at a significantly faster speed, enabling rapid traversal, repositioning during combat, and quick escapes from dangerous situations. While sprinting, the player consumes **Stamina**, limiting how long the action can be sustained.
+
+Because Stamina is also used by several combat mechanics, players must carefully decide when to sprint and when to conserve their energy for abilities such as charged shield throws.
 
 
 ## Jumping
+Jumping allows the player to overcome obstacles, traverse the environment, and evade enemy attacks. It provides additional mobility during exploration and combat while remaining tied to the **Stamina** system.
+
+Each jump requires a small amount of Stamina to perform. If the player's Stamina is completely depleted, they are unable to jump until enough Stamina has regenerated.
 
 
 ## Crouching
+Crouching allows the player to lower their profile, enabling stealth-oriented gameplay and access to areas that cannot be reached while standing. It also provides greater control over movement, making it easier to approach enemies unnoticed and take advantage of environmental cover.
+
+While crouched, the player's movement speed is reduced, but their visibility and noise generation are significantly decreased, making it more difficult for enemies to detect them.
 
 
 ## Fall Damage
+Fall damage is applied when the player lands after falling from a sufficient height. The amount of damage received is based on the distance fallen, rewarding players who carefully navigate the environment.
 
+Smaller falls cause no damage, while larger falls first reduce the player's **Stamina** before inflicting **Health** damage if the fall is severe enough. This system encourages players to manage vertical movement while still allowing calculated risks during exploration and combat.
 
 ---
 
