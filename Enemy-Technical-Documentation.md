@@ -109,6 +109,7 @@ Function:
 | EQS | Finds next teleport location, Queries where player is |
 | Health Component | Handles Damage Taken |
 | Range Component | Handles ranged attack logic |
+| Teleport Component | Handles teleportation logic |
 
 ## The Perfect Host
 
