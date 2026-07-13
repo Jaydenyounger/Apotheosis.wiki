@@ -98,7 +98,7 @@ Function:
 - Utilizes long range attacks against the player
 - 3 Phase attack patterns based on how much health it has
 
-## Components
+### Components
 | Component |      Purpose      |
 | --------- | ----------------- |
 | Character | UE Character Class|
