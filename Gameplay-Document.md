@@ -535,8 +535,6 @@ This increased power comes at a cost: **charged Arc Fields become hazardous to t
 - Arc Fields damage both enemies **and the player**.
 - High-risk, high-reward gameplay that emphasizes area denial and shield combinations.
 
-```
-
 ## Ammo
 
 Unlike a conventional firearm, the stun pistol does not use physical ammunition. Instead, it relies on an internal generator and capacitor system to produce and store electrical energy. This energy acts as the weapon's ammunition and is consumed each time the pistol is fired.
