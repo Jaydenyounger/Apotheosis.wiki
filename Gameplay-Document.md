@@ -571,4 +571,22 @@ Smaller falls cause no damage, while larger falls first reduce the player's **St
 
 ---
 
+# Investigations and PI logs
 
+## PI logs
+
+## Investigations
+
+---
+
+# Fragments / Upgrades
+
+
+
+---
+
+# Stealth
+
+
+
+---
