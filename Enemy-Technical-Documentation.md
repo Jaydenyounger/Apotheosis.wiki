@@ -92,6 +92,18 @@ Siege Mode is a Range Enemy exclusive behavior which activates upon a certain se
 
 ## The Cult Leader
 
+## Components
+| Component |      Purpose      |
+| --------- | ----------------- |
+| Character | UE Character Class|
+| AI Perception | Detects player, sounds, dead enemies|
+| AI Controller | Controls decision making |
+| Blackboard | Stores AI Memory |
+| Behavior Tree | Choose Behaviors |
+| EQS | Finds next teleport location, Queries where player is |
+| Health Component | Handles Damage Taken |
+| Range Component | Handles ranged attack logic |
+
 ## The Perfect Host
 
 ## The Cult General
