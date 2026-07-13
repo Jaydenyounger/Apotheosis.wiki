@@ -646,6 +646,37 @@ Fragments unlock new cybernetic abilities and upgrades, expanding the player's m
 
 # Stealth
 
+Stealth is a secondary gameplay system that gives players additional freedom in how they approach encounters. Rather than being the primary focus of the game, stealth exists to help players gain advantageous positioning, scout enemy patrols, avoid unnecessary confrontations, and prepare powerful opening attacks.
 
+Players can move quietly, stay out of enemy sightlines, and use the environment for cover to infiltrate hostile areas. While many encounters can be approached stealthily, combat remains the primary gameplay focus, and players are never required to remain undetected.
+
+## Core Principles
+
+- Stealth is **optional**, not mandatory.
+- Designed to support combat rather than replace it.
+- Rewards careful positioning and planning.
+- Allows players to scout encounters before engaging.
+- Encourages creative use of the environment and cover.
+
+## Stealth takedown
+The stun pistol can be **overcharged** to perform a non-lethal stealth takedown.
+
+Approaching an unaware enemy from behind allows the player to expend the pistol's entire electrical charge to instantly incapacitate the target. This attack silently removes the enemy from the encounter without alerting nearby cultists, provided no one witnesses the takedown at a cost of using all ammo.
+
+## Moving and Throwing Objects
+
+Players can interact with designated **grabbable objects** found throughout the environment, like in the game Dishonored. These objects can be picked up, carried, repositioned, and thrown to create tactical advantages during exploration, stealth, and combat.
+
+Thrown objects can be used to distract enemies, trigger environmental interactions, or manipulate the battlefield before engaging in combat. This mechanic encourages players to think creatively and make use of their surroundings rather than relying solely on their weapons.
+
+### Core Features
+
+- Pick up and carry designated grabbable objects.
+- Throw objects to distract enemies.
+- Reposition objects to solve environmental challenges.
+- Trigger environmental interactions.
+- Create opportunities for stealth and combat.
+- Encourages creative use of the environment.
+- Moving a 180 to 200-pound body?
 
 ---
