@@ -136,7 +136,11 @@ BP_VectorListWrapper
 The Cult Leader has 3 behavioral phases, starting at Phase I. 
 <br>Upon receiving a certain amount of damage, the boss will transition to the next phase.
 
-<img width="1699" height="562" alt="Project Sanity_The Cult Leader AI Logic" src="https://github.com/user-attachments/assets/ee013277-bbc1-4e50-b04d-85bff193e2bb" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ee013277-bbc1-4e50-b04d-85bff193e2bb"
+       alt="Project Sanity - Cult Leader AI Logic"
+       width="1000">
+</p>
 
 
 ***
