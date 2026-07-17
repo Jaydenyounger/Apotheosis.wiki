@@ -129,4 +129,18 @@ I want to lean into horror elements that blend with the cyberpunk aesthetic, all
 > Level 2: The music becomes increasingly oppressive, with heavier textures and a stronger presence that reinforces the growing tension and hostility of the environment.
 
 > Level 3: The music moves to the forefront, becoming otherworldly and overwhelming, less like a traditional score and more like an extension of the space itself, reflecting the player’s descent into something beyond human comprehension.
- 
+
+# Interactions
+## Investigations
+## Combat
+## Exploration
+## Boss encounters
+
+---
+
+# Enemies
+
+
+---
+
+
