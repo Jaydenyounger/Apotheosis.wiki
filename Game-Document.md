@@ -82,40 +82,7 @@ At the end of the descent, the player confronts the Perfect Host, the culminatio
 
 # Gameplay
 
-The game unfolds in a first-person perspective, placing the player at the center of an investigation that quickly begins to unravel. What starts as a straightforward investigation soon turns on its head, as a far greater and more unsettling influence reveals itself. With no clear way out, the player is backed into a corner. Escape is no longer an option; the only path forward is deeper into the hotel.
 
-Most of our inspiration comes from games like Dishonored, drawing from its emphasis on player freedom, systemic gameplay, and the ability to approach encounters in multiple ways.
-
-Players are free to define their own playstyle, charging in head-on and confronting enemies with force, taking a more methodical approach by moving through shadows and avoiding detection, and lining up shield shots, or blending both styles to adapt to the situation.
-
-The player is equipped with a compact, foldable **shield** that absorbs and redirects kinetic energy, allowing it to ricochet off surfaces and strike enemies or objects. 
-
-Kinetic energy is stored in the shield and can be dispersed at will to do many things, like:
-> * Dispel raw Kinetic energy and blast enemies away
-> * Use kinetic energy to rebound the shield off objects
-> * Use and shield Related ability gained from fragments
-
-Kinetic energy is generated through interactions with the shield. The player gains Kinetic when the shield makes impactful contact with the environment or through deliberate actions. Kinetic is not generated when it is actively being spent to trigger abilities. Instead, it is built through moments such as:
-> * Throwing the shield without chaining a rebound
-> * Successfully blocking incoming attacks
-> * Intentionally striking or recalling the shield for direct impact
-
-Kinetic energy has a limited capacity, preventing the player from storing excessive amounts and encouraging active use.
-
-Secondary to that, the player will be armed with a **pistol-like weapon** that does not deal much damage but has a powerful effect that spreads and can temporarily stagger enemies, giving time for the player to line up shots. 
-
-Progression is driven through **exploration and investigation**, as players uncover the horrors concealed beneath the city’s surface. Across three levels, the truth reveals itself piece by piece, leading to a final descent.
-
-Throughout the journey, players can discover **Fragments** from failed hosts, granting powerful upgrades at a cost, and becoming closer to the perfect host.
-| Fragments           | What do they do?                                                                 |
-|--------------------|----------------------------------------------------------------------------------|
-| Deflect            | Use kinetic energy to deflect incoming projectiles while blocking.              |
-| Focus Enhancement  | Temporarily slow down time, allowing for precise throws, rebounds, and positioning. |
-| Gravitate          | Instead of recalling the shield, launch yourself toward it.                     |
-| Mark Targets       | Tag enemies or surfaces to guide the shield’s trajectory for controlled ricochets. |
-| Visibility Mask    | Become invisible for a short duration, allowing stealth approaches or repositioning. |
-| Shield Bash        | Propel yourself forward into groups of enemies.                                 |
-| Charge Gun Shot    | Charge your pistol to deal increased damage and ricochet shots off surfaces.    |
 
 ---
 
