@@ -208,4 +208,37 @@ The Perfect Host has 3 behavioral phases, starting at phase I.
 ## The Cult General
 
 Function:
+- Big Brute w/ 2 gatling guns, relatively slow
+- Boss AI is less about complexity and more about emphasizing the environment itself (i.e. destruction, arena format)
+- Weak point on its back, takes reduced damage when hit from front
+- 1 Health Bar, No Phases
+- Heavy Melee when Player is too close, drains stamina and knocks back Player
 
+
+### Components
+| Component |      Purpose      |
+| --------- | ----------------- |
+| Character | UE Character Class|
+| AI Perception | Detects player, sounds, dead enemies|
+| AI Controller | Controls decision making |
+| Blackboard | Stores AI Memory |
+| Behavior Tree | Choose Behaviors |
+| EQS | Queries where player is |
+| Health Component | Handles Damage Taken |
+| Range Component | Handles ranged attack logic |
+
+### Blackboard Variables
+| Key | Type | Purpose |
+|-----|-----|----------|
+| SelfActor | Object | Represents self as an object |
+| Target | Object | Current Enemy Target |
+| CanSeeTarget | Bool | Denotes if target is seen or not |
+| Attack Radius | Float | Actor's Attack Radius |
+| Distance To Target | Float | Actor's distance to the target |
+
+### The Cult General AI Logic Visual
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f534dad2-0304-44f9-a891-1d6386163d21"
+       alt="Project Sanity - The Perfect Host AI Logic"
+       width="501">
+</p>
