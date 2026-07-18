@@ -204,4 +204,8 @@ The Perfect Host has 3 behavioral phases, starting at phase I.
        width="1000">
 </p>
 
+***
 ## The Cult General
+
+Function:
+
