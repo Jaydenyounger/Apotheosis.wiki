@@ -146,6 +146,54 @@ The Cult Leader has 3 behavioral phases, starting at Phase I.
 ***
 ## The Perfect Host
 
+Function:
+- Final boss, culmination of all the player has learned.
+- Raises and lowers arena platforms/pillars, creating points for the Player to ricochet shield from
+- Utilizes both long and close range attacks against the player
+- 3 Phase attack patterns based on how much health it has
+- In between each phase, summons enemies
+
+### Components
+| Component |      Purpose      |
+| --------- | ----------------- |
+| Character | UE Character Class|
+| AI Perception | Detects player, sounds, dead enemies|
+| AI Controller | Controls decision making |
+| Blackboard | Stores AI Memory |
+| Behavior Tree | Choose Behaviors |
+| EQS | Finds next teleport location, Queries where player is |
+| Health Component | Handles Damage Taken |
+| Range Component | Handles ranged attack logic |
+| Melee Component | Handles melee attack logic |
+| Shield Charge Component | Handles shield charge logic | 
+| Teleport Component | Handles teleportation logic |
+
+### Blackboard Variables
+| Key | Type | Purpose |
+|-----|-----|----------|
+| SelfActor | Object | Represents self as an object |
+| Target | Object | Current Enemy Target |
+| CanSeeTarget | Bool | Denotes if target is seen or not |
+| Tele-Point Of Interest | Vector | Position for actor to teleport at |
+| Attack Radius | Float | Actor's Attack Radius |
+| Distance To Target | Float | Actor's distance to the target |
+| VantagePointsList | Object | List of vantage points to teleport to |
+| Shield Charge Cooldown | Float | Cooldown time of shield charge move |
+
+### Boss Specific Tasks & Blueprints
+```
+Tasks:
+BTTask_TeleportToVantagePoint
+BTTask_ResetPillarsPlatforms
+BTTask_RaisePillarsPlatforms
+BTTask_TeleportAway
+BTTask_SummonEnemies
+BTTask_ShieldChargeAttack
+
+BPs:
+BP_VectorListWrapper
+
+
 ### The Perfect Host Phases I, II, III Visual
 The Perfect Host has 3 behavioral phases, starting at phase I.
 <br>Upon receiving a certain amount of damage, the boss will transition to the next phase.
