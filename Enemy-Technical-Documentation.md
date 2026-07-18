@@ -184,9 +184,9 @@ Function:
 ```
 Tasks:
 BTTask_TeleportToVantagePoint
+BTTask_TeleportAway
 BTTask_ResetPillarsPlatforms
 BTTask_RaisePillarsPlatforms
-BTTask_TeleportAway
 BTTask_SummonEnemies
 BTTask_ShieldChargeAttack
 
