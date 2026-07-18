@@ -146,4 +146,14 @@ The Cult Leader has 3 behavioral phases, starting at Phase I.
 ***
 ## The Perfect Host
 
+### The Perfect Host Phases I, II, III Visual
+The Perfect Host has 3 behavioral phases, starting at phase I.
+<br>Upon receiving a certain amount of damage, the boss will transition to the next phase.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d436c47b-4db1-4cf8-b05c-943156774cf7"
+       alt="Project Sanity - The Perfect Host AI Logic"
+       width="1000">
+</p>
+
 ## The Cult General
