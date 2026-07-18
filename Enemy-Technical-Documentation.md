@@ -192,7 +192,7 @@ BTTask_ShieldChargeAttack
 
 BPs:
 BP_VectorListWrapper
-
+```
 
 ### The Perfect Host Phases I, II, III Visual
 The Perfect Host has 3 behavioral phases, starting at phase I.
@@ -201,7 +201,7 @@ The Perfect Host has 3 behavioral phases, starting at phase I.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d436c47b-4db1-4cf8-b05c-943156774cf7"
        alt="Project Sanity - The Perfect Host AI Logic"
-       width="1000">
+       width="2000">
 </p>
 
 ***
