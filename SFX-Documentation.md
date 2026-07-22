@@ -207,3 +207,21 @@
 | Breaking Dirt |
 | Breaking Electronics breaking |
 | Breaking Ceramic |
+
+---
+
+# Workflow/Codeflow Chart
+
+<img width="496" height="337" alt="Screenshot 2026-07-22 160700" src="https://github.com/user-attachments/assets/2955cf47-1a94-4a7b-aada-0f77a4918bd9" />
+
+---
+
+# General Behavior
+
+MetaSounds are built similarly to blueprints. They accept a trigger from another object in the game, have editable parameters applied to some sound or music, and send that sound to the speakers based on the trigger's behavior. According to the flowchart above, work will be needed on programming (adding the trigger to object blueprints and ensuring it matches the MetaSound graph), sound engineering (sourcing, editing, and tweaking parameters for sounds in their graphs and validating proper output), and composition of music tracks for the game. This will be accomplished by the sound engineer in partnership with the programming team.
+
+---
+
+# Unreal MetaSounds Tutorial Link
+
+[MetaSounds Quick Start](https://dev.epicgames.com/documentation/unreal-engine/metasounds-quick-start)
