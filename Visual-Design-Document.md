@@ -1199,10 +1199,10 @@ This structure ensures the game remains technically scalable while supporting st
 | `GO_AssetName` | Actors that are placed into the scene and not spawned |
 | `WID_AssetName` | Widget class that is not a UI-incorporated class |
 | `UI_AssetName` | Widget class that is displayed on screen |
-| `AnimNot` | Animation Notifier |
-| `AnimNotState` | Animation Notifier State |
-| `NiaE_AssetName` | Niagara Emitter |
-| `NiaP_AssetName` | Niagara Particle System |
+| `AN_AssetName` | Animation Notifier |
+| `ANS_AssetName` | Animation Notifier State |
+| `NE_AssetName` | Niagara Emitter |
+| `NP_AssetName` | Niagara Particle System |
 
 ---
 
