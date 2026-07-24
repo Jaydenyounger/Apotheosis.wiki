@@ -25,5 +25,10 @@ Asset library
 Blender Template
 
 Asset development and production 
-1st month proto assets and fleshing out concepts
+note: 1st month proto assets and fleshing out concepts and putting concepts and ideas to the test.
 
+Animation's
+
+Animation notifier's
+
+Visual implementation
