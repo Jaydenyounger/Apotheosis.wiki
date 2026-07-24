@@ -20,7 +20,7 @@ PCG pipelines
 
 .USD Workflow
 
-Asset library
+Blender Asset library
 
 Blender Template
 
@@ -32,3 +32,4 @@ Animation's
 Animation notifier's
 
 Visual implementation
+
