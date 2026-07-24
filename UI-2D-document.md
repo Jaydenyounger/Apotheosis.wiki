@@ -1,6 +1,6 @@
 # General Design
 
-## Main menu
+# Main menu
 ### Overview
 
 ### Elements
@@ -9,7 +9,7 @@
 
 ---
 
-## Player menu
+# Player menu
 ### Overview
 
 ### Elements
@@ -18,7 +18,7 @@
 
 ---
 
-## Pause/Player Menu
+# Pause/Player Menu
 ### Overview
 
 ### Elements
@@ -27,7 +27,7 @@
 
 ---
 
-## Interactable objects
+# Interactable objects
 ### Overview
 
 ### Elements
@@ -36,7 +36,7 @@
 
 ---
 
-## Enemy UI
+# Enemy UI
 ### Overview
 
 ### Elements
@@ -45,7 +45,7 @@
 
 ---
 
-## Boss UI
+# Boss UI
 ### Overview
 
 ### Elements
@@ -54,7 +54,7 @@
 
 ---
 
-## Investigation
+# Investigation
 ### Overview
 
 ### Elements
@@ -63,7 +63,7 @@
 
 ---
 
-## Death screen
+# Death screen
 ### Overview
 
 ### Elements
@@ -72,7 +72,7 @@
 
 ---
 
-## Logo
+# Logo
 ### Overview
 
 ### Elements
@@ -81,7 +81,7 @@
 
 ---
 
-## Game Icon
+# Game Icon
 ### Overview
 
 ### Elements
@@ -90,7 +90,7 @@
 
 ---
 
-## ArtSation Display Template
+# ArtSation Display Template
 ### Overview
 
 ### Elements
