@@ -8,7 +8,11 @@ Its purpose is to provide developers with a single, organized source of info thr
 
 # Development Timeline
 
-<img width="1602" height="122" alt="Untitled Diagram (15)" src="https://github.com/user-attachments/assets/cfe76ee9-c7cd-4d13-b45e-9f70c63f7921" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cfe76ee9-c7cd-4d13-b45e-9f70c63f7921"
+       alt="AI System Diagram"
+       width="900">
+</p>
 
 ---
 
