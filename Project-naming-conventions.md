@@ -7,7 +7,7 @@
 | `AnimBP_AssetName` | Animation Blueprint |
 | `Anim_AssetName` | Animation |
 | `MON_AssetName` | Animation montage |
-| `M_AssetName` | Material |
+| `M_AssetName` | Materials |
 | `Act-<ActorType>_AssetName` | Actor that is spawned and not placed into the world |
 | `I_AssetName` | Interface |
 | `S_AssetName` | Structure |
