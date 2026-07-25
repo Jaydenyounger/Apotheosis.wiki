@@ -80,12 +80,6 @@ At the end of the descent, the player confronts the Perfect Host, the culminatio
 
 ---
 
-# Gameplay
-
-
-
----
-
 # The vision
 
 An FPS, offense-driven, shield-centric experience where players are rewarded for precise timing, positioning, and mastery of momentum. Set within tightly interwoven environments inspired by cyberpunk and Dishonored, the game challenges players to constantly make tactical decisions, whether to dominate encounters head-on or slow down, observe, and move unseen.
@@ -129,22 +123,5 @@ I want to lean into horror elements that blend with the cyberpunk aesthetic, all
 > Level 2: The music becomes increasingly oppressive, with heavier textures and a stronger presence that reinforces the growing tension and hostility of the environment.
 
 > Level 3: The music moves to the forefront, becoming otherworldly and overwhelming, less like a traditional score and more like an extension of the space itself, reflecting the player’s descent into something beyond human comprehension.
-
-# Interactions
-## Investigations
-## Combat
-## Exploration
-## Boss encounters
-
----
-
-# Enemies
-
-
----
-
-
-# Level Design
-
 
 ---
