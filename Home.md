@@ -9,14 +9,39 @@ Its purpose is to provide developers with a single, organized source of info thr
 # Development Timeline
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/cfe76ee9-c7cd-4d13-b45e-9f70c63f7921"
-       alt="AI System Diagram"
-       width="900">
+  <img
+    src="https://github.com/user-attachments/assets/cfe76ee9-c7cd-4d13-b45e-9f70c63f7921"
+    alt="Apotheosis Development Timeline"
+    width="900">
 </p>
 
----
+The development of **Apotheosis** is divided into three major phases, each with a defined purpose and set of milestones.
 
-# About the release
+
+## Pre-Production
+
+**May 1, 2026 – August 15, 2026**
+
+During pre-production, the team establishes the project's foundation. This phase focuses on planning, prototyping, documenting core systems, designing the technical architecture, and defining the game's overall vision and scope.
+
+
+## Development
+
+**August 17, 2026 – December 20, 2026**
+
+Development is where the majority of the game's work takes place. Core gameplay systems are implemented, content is created, assets are integrated, and features are iteratively tested and refined.
+
+
+
+## Build-Up to Release
+
+**December 28, 2026 – January 14, 2027**
+
+The final phase is dedicated to preparing **Apotheosis** for launch. Development shifts from creating new features to polishing the existing experience through bug fixes, optimization, balancing, final quality assurance, and release preparation. During this stage, **all hands are on deck**.
+
+
+
+## About the release
 
 Apotheosis is scheduled for release on January 14, 2027, and will launch on Steam.
 
