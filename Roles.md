@@ -6,36 +6,35 @@
        width="500">
 </p>
 
-**Responsible for team flow and the project production process.**
-> - _Aiding in creating the main documentation._
+## Project Leadership
 
-> - _Ensure everything meets the desired vision._
+**Responsible for the team's workflow and the overall production of the project.**
 
-> - _Ensure that everyone is completing tasks, handling responsibilities, and meeting expectations._
+- Aid in creating and maintaining the project's documentation.
+- Ensure that all work aligns with the project's vision and quality standards.
+- Ensure team members are completing assigned tasks, fulfilling responsibilities, and meeting expectations.
+- Establish and maintain development workflows, standards, and project expectations.
+- Coordinate development efforts and resolve production issues as they arise.
 
-> - _Layout the ground work and expectations I have set._
+## Game Design & Programming
 
-**Conceptualize and design the core game system**
+**Responsible for designing and implementing the core gameplay systems.**
 
-> - _Design and Inplement player combat systems and visual systems_
+- Design and implement player combat mechanics and visual systems.
+- Design and implement core gameplay systems and interactions.
+- Create the shared character architecture used by both player-controlled characters and AI.
+- Develop the backend AI framework and supporting systems for the gameplay AI developer.
+- Design all gameplay interactions and mechanics.
+- Implement all player-facing gameplay features and interactions.
 
-> - _Design and Inplement Game systems and interactions_
+## 3D Art
 
-> - _Create the core character architecture that houses the ability for AI and Player's to share common functionality_
+**Responsible for establishing the game's visual identity and asset pipeline.**
 
-> - _Implement the back-line AI systems for our front-line AI developer_
-
-> - _Design All Gameplay interactions_
-
-> - _Inplement all player side interactions_
-
-**3D Artist*
-
-> - _Design all player visuals_
-
-> - _Aid in creating and establishing a 3D design and workflow._
-
-> - _aaaa_
+- Design and create player character visuals.
+- Help establish the team's 3D art workflow and production pipeline.
+- Create and iterate on character models.
+- Create static 3D environment assets and props.
 
 ---
 
