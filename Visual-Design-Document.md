@@ -858,7 +858,13 @@ Instead of navigating a traditional menu, players interact with objects througho
 
 ### **Shield**
 
+<img width="4096" height="4096" alt="626855417-8b563f5d-1d0d-4a03-a542-3bcff993d8a7" src="https://github.com/user-attachments/assets/f25bea28-a38b-448e-9f1e-5f397ecda123" />
+
+
 ### **Stun gun**
+<img width="4096" height="4096" alt="626838778-323e1556-8d70-4cff-a003-3a6ccb43e969" src="https://github.com/user-attachments/assets/78839b85-b951-43d6-9960-d6ab58b720a8" />
+
+
 
 ### **Failed experiment 2050**
 
