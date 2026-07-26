@@ -858,27 +858,32 @@ Instead of navigating a traditional menu, players interact with objects througho
 
 ### **Shield**
 
-<img src="https://github.com/user-attachments/assets/229ccf5a-9671-4756-9f2f-7e7934ec8da6"
-     alt="Shield"
-     width="900">
-
-<img src="https://github.com/user-attachments/assets/c9d03e36-d487-4f34-a522-c6c8ba3c5565"
-     alt="Shield"
-     width="900">
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/229ccf5a-9671-4756-9f2f-7e7934ec8da6" alt="Shield" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/c9d03e36-d487-4f34-a522-c6c8ba3c5565" alt="Shield" width="400">
+</td>
+</tr>
+</table>
 
 ### **Stun gun**
 
-<img src="https://github.com/user-attachments/assets/e2d3f2ba-f4f0-49ae-ac07-8926df7f1659"
-     alt="Stun Gun"
-     width="900">
-
-<img src="https://github.com/user-attachments/assets/4db17dfd-1e93-4562-8fab-6247b13cede4"
-     alt="Stun Gun"
-     width="900">
-
-<img src="https://github.com/user-attachments/assets/e9ca2728-d455-4237-b97d-a671c127a8c2"
-     alt="Stun Gun"
-     width="900">
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/e2d3f2ba-f4f0-49ae-ac07-8926df7f1659" alt="Stun Gun" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/4db17dfd-1e93-4562-8fab-6247b13cede4" alt="Stun Gun" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/e9ca2728-d455-4237-b97d-a671c127a8c2" alt="Stun Gun" width="400">
+</td>
+</tr>
+</table>
 
 ### **Failed experiment 2050**
 
