@@ -16,12 +16,6 @@
 # Player menu
 ### Overview
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/0fc538fa-2607-4d67-afab-fc56c6830cde"
-       alt="Player UI"
-       width="900">
-</p>
-
 ### Elements
 
 | UI | Description |
@@ -29,6 +23,12 @@
 | `UI` | UI des... |
 
 ### Layout
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0fc538fa-2607-4d67-afab-fc56c6830cde"
+       alt="Player UI"
+       width="900">
+</p>
 
 ---
 
