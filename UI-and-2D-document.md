@@ -11,6 +11,12 @@
 
 ### Layout
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/75fb01aa-47a2-491a-9315-65fc069029d5"
+       alt="Main Menu"
+       width="900">
+</p>
+
 ---
 
 # Player menu
