@@ -17,6 +17,12 @@
        width="900">
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0a6b62ff-d729-42c5-8e34-8384919af352"
+       alt="Starting Game"
+       width="900">
+</p>
+
 ---
 
 # Player menu
