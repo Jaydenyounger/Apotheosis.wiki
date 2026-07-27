@@ -95,6 +95,11 @@
 
 ### Layout
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c5243d98-dcbf-46f5-9f46-1629c7bf2f0f"
+       alt="Investigation Icon"
+       width="900">
+</p>
 ---
 
 # Death screen
