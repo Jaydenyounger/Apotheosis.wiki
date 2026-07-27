@@ -23,6 +23,12 @@
        width="900">
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4af9783e-5627-4a0d-824d-46f65961f0cb"
+       alt="Exit Game"
+       width="900">
+</p>
+
 ---
 
 # Player menu
