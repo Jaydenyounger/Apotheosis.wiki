@@ -12,8 +12,8 @@
 ### Layout
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/75fb01aa-47a2-491a-9315-65fc069029d5"
-       alt="Main Menu"
+  <img src="https://github.com/user-attachments/assets/e64dc2bf-55dc-43b6-89c6-f42c532a736f"
+       alt="PS Main Menu"
        width="900">
 </p>
 
