@@ -100,6 +100,7 @@
        alt="Investigation Icon"
        width="900">
 </p>
+
 ---
 
 # Death screen
