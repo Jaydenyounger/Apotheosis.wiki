@@ -104,22 +104,15 @@
 
 ### Layout
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/407d8cd3-2748-4628-8d16-7242e31940b2"
+       alt="Item"
+       width="900">
+</p>
+
 ---
 
 # Enemy UI
-### Overview
-
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
-
-### Layout
-
----
-
-# Boss UI
 ### Overview
 
 ### Elements
