@@ -123,6 +123,12 @@
 
 ### Layout
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4628a5b7-ec87-4fc6-be19-d469b1839104"
+       alt="Enemy UI"
+       width="900">
+</p>
+
 ---
 
 # Investigation
