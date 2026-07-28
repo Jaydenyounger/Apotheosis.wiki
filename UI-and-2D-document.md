@@ -7,12 +7,6 @@ We will be using the main menu system developed for Burnfront, allowing us to di
 
 The main menu will be presented as an interactive investigation room located within a small, aging office. The environment should feel dark and lived-in, featuring worn furniture, filing cabinets, evidence boards, scattered documents, and subtle ambient lighting. This setting serves as an introduction to the game's mystery-driven atmosphere while providing players with access to standard menu functions.
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `Main Menu` | UI des... |
-
 ### Layout
 
 <p align="center">
@@ -44,11 +38,7 @@ The main menu will be presented as an interactive investigation room located wit
 # Player menu
 ### Overview
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
+The Player Menu serves as the primary interface for viewing player-specific information.
 
 ### Layout
 
@@ -63,11 +53,7 @@ The main menu will be presented as an interactive investigation room located wit
 # Pause/Player Menu
 ### Overview
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
+The Pause/Player Menu temporarily pauses gameplay and provides the player with access to essential game functions. From this menu, players can resume their current session, view collected logs, return to the main menu, or exit the game.
 
 ### Layout
 
@@ -100,11 +86,7 @@ The main menu will be presented as an interactive investigation room located wit
 # Interactable objects
 ### Overview
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
+This 3D widget will appear above items or objects that the player can interact with. It provides clear visual feedback to indicate available interactions and helps guide the player's attention toward important gameplay elements within the environment.
 
 ### Layout
 
@@ -119,11 +101,9 @@ The main menu will be presented as an interactive investigation room located wit
 # Enemy UI
 ### Overview
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
+Enemy information will be displayed above enemies during gameplay. This system consists of two primary UI elements:
+* Aggression Meter: A progress bar that displays the enemy's current aggression state. The meter fills vertically from the bottom to the top, providing the player with visual feedback on the enemy's awareness or hostility level.
+* Enemy Information Display: A UI element that displays important enemy details, such as current health, shield status, and other relevant combat information.
 
 ### Layout
 
@@ -144,11 +124,7 @@ The main menu will be presented as an interactive investigation room located wit
 # Investigation
 ### Overview
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
+This is a toggleable interface that the player can switch between during gameplay. When the player enters and activates an Investigation, the Player Menu will be hidden, and this UI will appear in its place. The Investigation UI will display relevant information related to the investigation, providing the player with details, objectives, and other important data needed to progress.
 
 ### Layout
 
@@ -163,11 +139,7 @@ The main menu will be presented as an interactive investigation room located wit
 # Death screen
 ### Overview
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
+When the player dies, this will show up.
 
 ### Layout
 
@@ -179,42 +151,29 @@ The main menu will be presented as an interactive investigation room located wit
 
 ---
 
-# Logo
-### Overview
+# Game Logo
 
-### Elements
-
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
-
-### Layout
+### Design
 
 ---
 
 # Game Icon
 ### Overview
 
-### Elements
+These Icons will be used for the shortcut for the execution file of the game.
 
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
-
-### Layout
+### Design
 
 ---
 
 # ArtSation Display Template
 ### Overview
 
-### Elements
+This template is used by the artists on the team to showcase and upload their work. It provides a consistent format for displaying completed assets, concepts, and other artistic contributions created throughout the development of **Apotheosis**.
 
-| UI | Description |
-|--------|-------------|
-| `UI` | UI des... |
+Artists are encouraged to use this template when presenting their work to maintain organization and ensure all necessary information is included.
 
-### Layout
+### Design
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0eb62092-bbc0-49ae-aee8-36cd1ed94ecd"
