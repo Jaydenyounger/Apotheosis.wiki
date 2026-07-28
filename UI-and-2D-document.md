@@ -3,11 +3,15 @@
 # Main menu
 ### Overview
 
+We will be using the main menu system developed for Burnfront, allowing us to display an interactive 3D scene while seamlessly transitioning between different sections of the menu. This approach provides a more immersive user experience and enables additional menu options to be presented within the same 3D environment rather than through traditional UI screens.
+
+The main menu will be presented as an interactive investigation room located within a small, aging office. The environment should feel dark and lived-in, featuring worn furniture, filing cabinets, evidence boards, scattered documents, and subtle ambient lighting. This setting serves as an introduction to the game's mystery-driven atmosphere while providing players with access to standard menu functions.
+
 ### Elements
 
 | UI | Description |
 |--------|-------------|
-| `UI` | UI des... |
+| `Main Menu` | UI des... |
 
 ### Layout
 
