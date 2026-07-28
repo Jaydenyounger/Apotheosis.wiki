@@ -129,6 +129,12 @@
        width="900">
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/61905143-aacb-4def-ab57-f3c767fa3a15"
+       alt="Detection Eye Indicator"
+       width="500">
+</p>
+
 ---
 
 # Investigation
