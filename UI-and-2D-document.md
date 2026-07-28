@@ -79,7 +79,17 @@
        width="700">
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b28d7358-b4ac-4842-bc96-bb6f9e38b2b4"
+       alt="Return to Main Menu"
+       width="900">
+</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/32a032d6-2523-4061-8f3c-aff7f4ed6fe7"
+       alt="Exit"
+       width="900">
+</p>
 
 ---
 
