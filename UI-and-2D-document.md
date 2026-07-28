@@ -67,6 +67,20 @@
 
 ### Layout
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/acd85cbc-d1c2-4043-af1b-202fe9b5ba87"
+       alt="Paused Main"
+       width="900">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/502c8e7e-6a18-4bea-a8a9-3471f380e68f"
+       alt="Logs"
+       width="700">
+</p>
+
+
+
 ---
 
 # Interactable objects
