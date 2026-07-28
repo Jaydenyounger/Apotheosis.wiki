@@ -162,6 +162,12 @@
 
 ### Layout
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0a72f34-50f4-470c-a1cd-16d3d8a5c0a3"
+       alt="Game Over"
+       width="900">
+</p>
+
 ---
 
 # Logo
@@ -200,3 +206,21 @@
 | `UI` | UI des... |
 
 ### Layout
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59d1fda5-4643-4ba8-9316-8f3d177ed697"
+       alt="Player State Layout (No Glow)"
+       width="900">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/31bebf54-ea07-4ff4-b741-12a364d1aa29"
+       alt="Player State Layout (With Glow)"
+       width="900">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0eb62092-bbc0-49ae-aee8-36cd1ed94ecd"
+       alt="Player State Layout Diagram"
+       width="900">
+</p>
