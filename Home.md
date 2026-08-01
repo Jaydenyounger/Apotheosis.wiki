@@ -9,10 +9,9 @@ Its purpose is to provide developers with a single, organized source of info thr
 # Development Timeline
 
 <p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/cfe76ee9-c7cd-4d13-b45e-9f70c63f7921"
-    alt="Apotheosis Development Timeline"
-    width="900">
+  <img src="https://github.com/user-attachments/assets/4b82b20e-8632-4466-9526-9c2281cd5d39"
+       alt="Development Timeline"
+       width="900">
 </p>
 
 The development of **Apotheosis** is divided into three major phases, each with a defined purpose and set of milestones.
