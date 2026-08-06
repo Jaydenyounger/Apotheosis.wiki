@@ -907,6 +907,8 @@ Instead of navigating a traditional menu, players interact with objects througho
 
 ### **Level 3: The Ritual Room**
 
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/f0353571-89b7-4b6e-a702-a55bf6b58ef4" />
+
 ### **The most recent victim**
 
 ### **The Unassimilated AI**
