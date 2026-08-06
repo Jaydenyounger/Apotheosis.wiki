@@ -903,7 +903,79 @@ Instead of navigating a traditional menu, players interact with objects througho
 
 ### **Level 1: The hotel**
 
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/ccc556dc-fe98-4c9a-82e9-30acee15a3d3" alt="Image 1" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/cc6830ff-55b5-4f55-b8b1-e9a85ee7c1e5" alt="Image 2" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/11a05145-cc33-4ae7-8f58-e85a7d7fd5ec" alt="Image 3" width="400">
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/0349f7fc-c4b0-4f1d-bba5-4033b1ff4f25" alt="Image 4" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/edabb015-0d28-4f13-8c59-89704a768dd0" alt="Image 5" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/6c4c6a97-255c-4f43-87bf-9db92c90d847" alt="Image 6" width="400">
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/41b6aa32-8136-493c-bd48-d8d93ec00d28" alt="Image 7" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/fc728bb2-59f6-4696-b5bc-fc633d5cc22f" alt="Image 8" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/051aa4a6-d92a-4c35-b78f-b1e355b8a749" alt="Image 9" width="400">
+</td>
+</tr>
+</table>
+
 ### **Level 2: The caverns**
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/213ac642-211c-470b-8b27-1c215e02b243" alt="Image 1" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/7f64d5ce-d55d-4c24-9677-74220019a0a7" alt="Image 2" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/1bd1949c-0308-4113-86bf-4bd6ee08fab8" alt="Image 3" width="400">
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/6b914821-0de8-4e6a-8214-42279ffd21e3" alt="Image 4" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/bebe06ec-5f54-411a-8db2-d60cccc19c52" alt="Image 5" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/b885aadc-6f34-4d19-8b81-3958f1409616" alt="Image 6" width="400">
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/9d43d6c5-30d1-459b-ab93-4767d50c5a30" alt="Image 7" width="400">
+</td>
+<td align="center">&nbsp;</td>
+<td align="center">&nbsp;</td>
+</tr>
+</table>
 
 ### **Level 3: The Ritual Room**
 
