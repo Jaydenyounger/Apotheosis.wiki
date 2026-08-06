@@ -919,6 +919,7 @@ Instead of navigating a traditional menu, players interact with objects througho
 <img src="https://github.com/user-attachments/assets/afc7d557-00bf-431a-b11a-a37fd1c59cfd" alt="Image 3" width="400">
 </td>
 </tr>
+
 <tr>
 <td align="center">
 <img src="https://github.com/user-attachments/assets/87ea9708-6f6b-4b5e-afb2-66c55d24d1d7" alt="Image 4" width="400">
@@ -927,7 +928,10 @@ Instead of navigating a traditional menu, players interact with objects througho
 <img src="https://github.com/user-attachments/assets/414ce6c4-70b9-41d0-b339-5975a3d4f09c" alt="Image 5" width="400">
 </td>
 <td align="center">
+&nbsp;
 </td>
+</tr>
+</table>
 
 ### **The most recent victim**
 
