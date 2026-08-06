@@ -907,7 +907,31 @@ Instead of navigating a traditional menu, players interact with objects througho
 
 ### **Level 3: The Ritual Room**
 
-<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/f0353571-89b7-4b6e-a702-a55bf6b58ef4" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f0353571-89b7-4b6e-a702-a55bf6b58ef4"
+       alt="Image 1"
+       width="900">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a7e70342-b921-431c-b60e-091f865f1f8c"
+       alt="Image 2"
+       width="900">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/afc7d557-00bf-431a-b11a-a37fd1c59cfd"
+       alt="Image 3"
+       width="900">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/87ea9708-6f6b-4b5e-afb2-66c55d24d1d7"
+       alt="Image 4"
+       width="900">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/414ce6c4-70b9-41d0-b339-5975a3d4f09c"
+       alt="Image 5"
+       width="900">
+</p>
 
 ### **The most recent victim**
 
