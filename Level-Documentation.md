@@ -39,6 +39,11 @@
 
 # Section 3
 ## Layout
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4ccdb932-49a7-4417-8253-04d0ead21f48"
+       alt="Level Section 3 Layout"
+       width="900">
+</p>
 
 
 ## Sequence
