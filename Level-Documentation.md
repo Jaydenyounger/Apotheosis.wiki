@@ -4,15 +4,6 @@
 
 ---
 
-# Level layout and sectioning
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/641da737-0b3e-4cd8-83ce-73844587a9b3"
-       alt="Level Sequences"
-       width="900">
-</p>
-
----
-
 # Section 1
 ## Layout
 <p align="center">
