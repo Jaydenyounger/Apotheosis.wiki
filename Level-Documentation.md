@@ -1,3 +1,9 @@
+# Level structuring and level streaming
+<img width="641" height="181" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/8b34da10-8d0e-4f07-aede-d5597ccb352d" />
+
+
+---
+
 # Level layout and sectioning
 <p align="center">
   <img src="https://github.com/user-attachments/assets/641da737-0b3e-4cd8-83ce-73844587a9b3"
