@@ -13,6 +13,8 @@
        width="900">
 </p>
 
+## Floor plan
+
 # Section 1
 ## Layout
 <p align="center">
@@ -20,6 +22,10 @@
        alt="Section 1 Layout"
        width="900">
 </p>
+
+## Floor plan
+
+
 
 # Section 2
 ## Layout
@@ -29,6 +35,10 @@
        width="900">
 </p>
 
+## Floor plan
+
+
+
 # Section 3
 ## Layout
 <p align="center">
@@ -36,6 +46,10 @@
        alt="Level Section 3 Layout"
        width="900">
 </p>
+
+## Floor plan
+
+
 
 ---
 
