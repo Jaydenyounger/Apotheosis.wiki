@@ -43,6 +43,8 @@ The final phase is dedicated to preparing **Apotheosis** for launch. Development
 
 Apotheosis is scheduled for release on January 14, 2027, and will launch on Steam.
 
+We will keep open early builds of the game free that does not contain final game content up on the Itch.io page. 
+
 ---
 
 # Take it up with the boss
