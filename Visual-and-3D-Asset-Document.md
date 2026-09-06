@@ -19,8 +19,8 @@ Use the following template for each Visual and 3D asset included in the project.
 
 ## License
 
-**License Type:** *License Name*  
-**License URL:** <https://link-to-license.com>
+**License Type:** <Link here>
+**License URL:** <Link here>
 
 > **Important:** Save a copy of the current license agreement and add it to the project's repository for future reference.
 
@@ -54,26 +54,23 @@ Describe:
 
 <https://www.fab.com/listings/cb3c4494-4060-4a80-b079-e46936cb8dd0>
 
+
 ## License
 
 **License Type:** *[UE Marketplace](https://www.unrealengine.com/eula/content)*  
-**License URL:** <https://link-to-license.com>
+**License URL:** <https://www.unrealengine.com/eula/content>
 
 > **Important:** Save a copy of the current license agreement and add it to the project's repository for future reference.
 
 ## Purchase / Download Information
 
-**Date:** YYYY-MM-DD  
-**Time:** HH:MM (Time Zone)
-
-> If available, include proof of purchase or download (receipt, confirmation email, or screenshot).
+**Date:** 2026-9-6  
+**Time:** 3:34 PM Central Daylight Time
 
 ## Description
 
 Describe:
-- How the asset will be used in the project.
-- Where the asset will be used (e.g., UI, gameplay, ambient audio, cinematics).
-- Any planned modifications (editing, trimming, layering, effects, looping, etc.).
-- Any attribution or licensing requirements that apply.
+- Assets from this pack will be used for the level 2/Section3 lab interior environments.
+- Materials will go through some changes to fit the intended style of the game.
 
 ---
