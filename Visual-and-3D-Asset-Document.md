@@ -144,3 +144,46 @@ Describe:
 - Not using the robot, Landscape, and vfx assets. 
 
 ---
+
+
+
+
+
+
+
+# Asset: *Dragon Cave*
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9d12cb4f-368e-4d32-bea1-77762e8c7b95" />
+
+## Creator
+
+**Name:** *[Denys Rutkovskyi](https://www.fab.com/sellers/Denys%20Rutkovskyi)*  
+**Profile/Store:** <https://www.fab.com/sellers/Denys%20Rutkovskyi>
+
+## Asset Link
+
+<https://www.fab.com/listings/a7000a7c-c5fe-45f3-b8df-3e85c576b6c1>
+
+## License
+
+**License Type:** <Standard License>
+**License URL:** <[Link here](https://www.fab.com/eula)>
+
+> **Important:** Save a copy of the current license agreement and add it to the project's repository for future reference.
+
+## Purchase / Download Information
+
+**Date:** 2026-9-7 
+**Time:** 2:26 PM Central Daylight Time
+
+> If available, include proof of purchase or download (receipt, confirmation email, or screenshot).
+
+## Description
+
+Describe:
+- Assets from this pack will be used for the Section 3 interior environments.
+- Materials will go through some changes to fit the intended style of the game.
+- Only using the environmental assets
+- Not using the Dragon, trees, VFX, and fantasy assets.
+
+---
