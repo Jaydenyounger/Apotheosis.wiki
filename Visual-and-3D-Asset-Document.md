@@ -74,3 +74,35 @@ Describe:
 - Materials will go through some changes to fit the intended style of the game.
 
 ---
+
+# Asset: *Polar Facility | Modular Sci-Fi Environment Kit*
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/87cb6bc3-1886-4f32-aeb8-272145b4ab3c" />
+
+## Creator
+
+**Name:** *[3DBrushwork](https://www.fab.com/sellers/3DBrushwork)*  
+**Profile/Store:** <https://www.fab.com/sellers/3DBrushwork>
+
+## Asset Link
+
+<https://www.fab.com/listings/58f90d16-1b28-420c-a4bd-2833fee73554>
+
+## License
+
+**License Type:** [Standard License](https://www.fab.com/eula)
+**License URL:** [<Link here>](https://www.fab.com/eula)
+
+> **Important:** Save a copy of the current license agreement and add it to the project's repository for future reference.
+
+## Purchase / Download Information
+
+**Date:** 2026-9-6 
+**Time:** 9:08 PM Central Daylight Time
+
+## Description
+
+Describe:
+- Assets from this pack will be used for the level 3/Section 3 interior environments.
+- Materials will go through some changes to fit the intended style of the game.
+---
