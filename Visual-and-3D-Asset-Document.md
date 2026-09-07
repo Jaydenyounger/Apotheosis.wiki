@@ -105,4 +105,40 @@ Describe:
 Describe:
 - Assets from this pack will be used for the level 3/Section 3 interior environments.
 - Materials will go through some changes to fit the intended style of the game.
+
+---
+
+# Asset: *Modular Scifi Mechanic Base*
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/34d99842-31a5-4997-8aaa-41d097040e8d" />
+
+## Creator
+
+**Name:** *[Jay Zheng](https://www.fab.com/sellers/Jay%20Zheng)*  
+**Profile/Store:** <https://www.fab.com/sellers/Jay%20Zheng>
+
+## Asset Link
+
+<https://www.fab.com/listings/5782c63b-9238-4012-aa4d-53703529dd49>
+
+## License
+
+**License Type:** <[Standard License](https://www.fab.com/eula)>
+**License URL:** <[Link here](https://www.fab.com/eula)>
+
+> **Important:** Save a copy of the current license agreement and add it to the project's repository for future reference.
+
+## Purchase / Download Information
+
+**Date:** 2026-9-7  
+**Time:** 11:31 AM Central Daylight Time
+
+> If available, include proof of purchase or download (receipt, confirmation email, or screenshot).
+
+## Description
+
+Describe:
+- Assets from this pack will be used for the Section 2 and Section 3 interior environments.
+- Materials will go through some changes to fit the intended style of the game.
+
 ---
