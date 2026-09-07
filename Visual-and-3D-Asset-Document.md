@@ -140,5 +140,7 @@ Describe:
 Describe:
 - Assets from this pack will be used for the Section 2 and Section 3 interior environments.
 - Materials will go through some changes to fit the intended style of the game.
+- Only using the environmental assets
+- Not using the robot, Landscape, and vfx assets. 
 
 ---
