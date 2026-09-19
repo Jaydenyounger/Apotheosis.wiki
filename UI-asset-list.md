@@ -1,11 +1,7 @@
 # Main menu
 
 ## Demo
-<p align="center">
-  <a href="https://youtu.be/JsbGQvR6vgg">
-    <img src="https://img.youtube.com/vi/JsbGQvR6vgg/maxresdefault.jpg" alt="Watch the video" width="1000">
-  </a>
-</p>
+[Main Menu UI Demo](https://youtu.be/JsbGQvR6vgg)
 
 ## Start Up page
 <p align="center">
@@ -38,7 +34,7 @@
 # Interactable objects
 
 ## Demo
-[![Watch the video](https://img.youtube.com/vi/bm4ujWvQXkY/maxresdefault.jpg)](https://youtu.be/bm4ujWvQXkY)
+[Interactable objects UI Demo](https://youtu.be/bm4ujWvQXkY)
 
 ## Interactable object UI
 <p align="center">
@@ -50,7 +46,7 @@
 # Basic Enemy UI
 
 ## Demo
-[![Watch the video](https://img.youtube.com/vi/Gvs0VciuUVw/maxresdefault.jpg)](https://youtu.be/Gvs0VciuUVw)
+[Basic Enemy UI Demo](https://youtu.be/Gvs0VciuUVw)
 
 ## Enemy UI
 <p align="center">
@@ -62,7 +58,7 @@
 # Boss Enemy UI
 
 ## Demo
-https://youtu.be/oStsqZzDOvM
+[Boss Enemy UI Demo](https://youtu.be/oStsqZzDOvM)
 
 ## Boss UI
 <p align="center">
