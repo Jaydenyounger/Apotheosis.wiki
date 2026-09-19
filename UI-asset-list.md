@@ -110,3 +110,19 @@ https://youtu.be/oStsqZzDOvM
 
 ---
 
+# Buttons
+Buttons are shared under 1 class and are used in every menu. For scope reasons, all UI systems that use a button to interact will used this exact button template.
+
+<p align="center">
+  <img width="1200" alt="Button" src="https://github.com/user-attachments/assets/994e8a94-bc3e-4572-8c48-4d83ce77a7b9" />
+</p>
+
+## Elements
+**Background - Size: 400 x 40**
+<img width="1021" height="120" alt="B_BG" src="https://github.com/user-attachments/assets/b9034836-e22a-40b2-b454-405733e03335" />
+
+**Background progress Image - Size: 394 x 34 - Need a fill and no fill image**
+<img width="1072" height="168" alt="B_BG-PS" src="https://github.com/user-attachments/assets/6d920f2e-89cd-443b-be20-d7a44c34577a" />
+
+**Lower progress Image - Size: 392 x 6.4 - Need a fill and no fill image**
+<img width="1032" height="133" alt="B_l-PS" src="https://github.com/user-attachments/assets/36a29871-b1e3-4a8d-b7f9-fa03690177e7" />
