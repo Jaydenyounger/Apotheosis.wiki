@@ -8,4 +8,105 @@
 </p>
 
 ## Start Up page
-![Start Up Menu](https://github.com/user-attachments/assets/4981483d-55de-42de-b96d-1f2a2ba3a875)
+<p align="center">
+  <img width="1000" alt="Start Up Menu" src="https://github.com/user-attachments/assets/abc22b7e-9119-4846-a7d1-d8815e341a40" />
+</p>
+
+## Main menu screen
+<p align="center">
+  <img width="1000" alt="Main Menu" src="https://github.com/user-attachments/assets/21cd02cc-f8c3-4610-8992-1f8db7d2cd86" />
+</p>
+
+## Loading a saved game menu
+<p align="center">
+  <img width="1000" alt="Loading up a save game menu" src="https://github.com/user-attachments/assets/fd280c7d-b1aa-41fc-a5da-47711a0e3d57" />
+</p>
+
+## Exit game
+<p align="center">
+  <img width="1000" alt="Exit game" src="https://github.com/user-attachments/assets/19103d6f-1507-43ca-9d77-05ea782d5c92" />
+</p>
+
+## Credits
+<p align="center">
+  <img width="1000" alt="Credits" src="https://github.com/user-attachments/assets/aa3252a7-c089-4f01-a779-3e7579fa559c" />
+</p>
+
+
+---
+
+# Interactable objects
+
+## Demo
+[![Watch the video](https://img.youtube.com/vi/bm4ujWvQXkY/maxresdefault.jpg)](https://youtu.be/bm4ujWvQXkY)
+
+## Interactable object UI
+<p align="center">
+  <img width="690" alt="Interaction UI" src="https://github.com/user-attachments/assets/571cdbbd-fea2-4240-9400-39a773ce43e3" />
+</p>
+
+---
+
+# Basic Enemy UI
+
+## Demo
+[![Watch the video](https://img.youtube.com/vi/Gvs0VciuUVw/maxresdefault.jpg)](https://youtu.be/Gvs0VciuUVw)
+
+## Enemy UI
+<p align="center">
+  <img width="690" alt="Basic Enemy UI" src="https://github.com/user-attachments/assets/ed0b1266-855e-404b-bd85-8c00a3b5d0dc" />
+</p>
+
+---
+
+# Boss Enemy UI
+
+## Demo
+https://youtu.be/oStsqZzDOvM
+
+## Boss UI
+<p align="center">
+  <img width="1000" alt="Boss UI" src="https://github.com/user-attachments/assets/f798f9b1-b71b-45cf-8cb3-92c5bcc59ec8" />
+</p>
+
+---
+
+# Player Menu
+
+## Demo
+
+
+## Player Menu
+<p align="center">
+  <img width="1000" alt="Pause Menu" src="https://github.com/user-attachments/assets/ff38c64d-f1f8-4184-a840-77316a9c14b6" />
+</p>
+
+## Log UI
+<p align="center">
+  <img width="1000" alt="Codex UI" src="https://github.com/user-attachments/assets/114f9231-8a55-406c-b7d7-3cf924ee87d4" />
+</p>
+
+## Return To Main Menu 
+<p align="center">
+  <img width="1000" alt="Player UI - Main Menu" src="https://github.com/user-attachments/assets/afe74621-9a25-450b-af53-2c56703d2bf5" />
+</p>
+
+## Exit Game
+<p align="center">
+  <img width="1000" alt="Player UI - Exit Menu" src="https://github.com/user-attachments/assets/740c4165-6abe-4031-99bb-9455143a9a1c" />
+</p>
+
+---
+
+# Investigation UI
+
+## Demo
+[Investigation UI Demo](https://youtu.be/UvyTqMQf3gY)
+
+## Investigation UI
+<p align="center">
+  <img width="1200" alt="Investigation UI" src="https://github.com/user-attachments/assets/d85b4cf5-ec0f-49fd-9185-e856bce73693" />
+</p>
+
+---
+
