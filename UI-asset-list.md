@@ -74,7 +74,7 @@ https://youtu.be/oStsqZzDOvM
 # Player Menu
 
 ## Demo
-
+[Investigation UI Demo](https://youtu.be/ByJ3q67y7_w)
 
 ## Player Menu
 <p align="center">
