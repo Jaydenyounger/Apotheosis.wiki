@@ -56,8 +56,8 @@
 
 # Failed Host 2217
 
-| **Sound** | **Description** |
-|------------|-----------------|
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
 | Idle | Mumbling and incoherent ramblings that don’t make sense. | https://pixabay.com/sound-effects/people-incoherent-talking-27320/ |
 | Damaged | Yells of agony and suffering. | https://pixabay.com/sound-effects/film-special-effects-maledeepgrunt3-45732/ |
 | Death | A scream that has no pain and loud audio, like their suffering is over. | https://pixabay.com/sound-effects/horror-short-monster-scream-105026/ |
@@ -67,8 +67,8 @@
 
 # Failed Host 2319
 
-| **Sound** | **Description** |
-|------------|-----------------|
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
 | Idle | Mumbling and incoherent ramblings that don’t make sense. | https://pixabay.com/sound-effects/people-human-male-crazy-mumbles-1-30950/ |
 | Damaged | Yells of agony and suffering. | https://pixabay.com/sound-effects/people-male-groan-of-pain-357971/ |
 | Death | A scream that has no pain and loud audio, like their suffering is over. | https://pixabay.com/sound-effects/people-male-horror-scream-08-352438/ |
