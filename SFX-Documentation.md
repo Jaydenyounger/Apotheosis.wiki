@@ -161,11 +161,11 @@
 
 # UI
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Option Hovered | When the player hovers over an option. |
-| On option selected | When the player selects an option. |
-| On option Unhovered | When the player stops hovering over an option. |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Option Hovered | When the player hovers over an option. | https://pixabay.com/sound-effects/film-special-effects-ui-sounds-pack-4-7-359742/ |
+| On option selected | When the player selects an option. | https://pixabay.com/sound-effects/film-special-effects-click-2-384920/ |
+| On option Unhovered | When the player stops hovering over an option. | https://pixabay.com/sound-effects/film-special-effects-ui-sounds-pack-4-2-359741/ |
 
 ---
 
