@@ -43,14 +43,14 @@
 
 # Failed Host 2050
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Footstep | slow out-of-phase steps |
-| Idle | Mumbling and incoherent ramblings that don’t make sense. |
-| Damaged | Yells of agony and suffering. |
-| Death | A scream that has no pain and loud audio, like their suffering is over. |
-| Timestop start | Bassy sound that slows down to a halt. |
-| Timestop end | similar to time start, but in reverse. |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Footstep | slow out-of-phase steps | https://pixabay.com/sound-effects/film-special-effects-walkingandstumbling-69326/ |
+| Idle | Mumbling and incoherent ramblings that don’t make sense. | https://pixabay.com/sound-effects/people-indistinct-deep-male-mumble-14786/ |
+| Damaged | Yells of agony and suffering. | https://pixabay.com/sound-effects/people-sfx-voice-grunts-male-close-midlength-1-82305/ |
+| Death | A scream that has no pain and loud audio, like their suffering is over. | https://pixabay.com/sound-effects/horror-falling-man-scream-450793/ |
+| Timestop start | Bassy sound that slows down to a halt. | https://pixabay.com/sound-effects/film-special-effects-stop-time-542403/ |
+| Timestop end | similar to time start, but in reverse. | https://pixabay.com/sound-effects/film-special-effects-cinematic-whoosh-reverse-2-235603/ |
 
 ---
 
@@ -58,10 +58,10 @@
 
 | **Sound** | **Description** |
 |------------|-----------------|
-| Idle | Mumbling and incoherent ramblings that don’t make sense. |
-| Damaged | Yells of agony and suffering. |
-| Death | A scream that has no pain and loud audio, like their suffering is over. |
-| Summon gravity | Go wild with the design. |
+| Idle | Mumbling and incoherent ramblings that don’t make sense. | https://pixabay.com/sound-effects/people-incoherent-talking-27320/ |
+| Damaged | Yells of agony and suffering. | https://pixabay.com/sound-effects/film-special-effects-maledeepgrunt3-45732/ |
+| Death | A scream that has no pain and loud audio, like their suffering is over. | https://pixabay.com/sound-effects/horror-short-monster-scream-105026/ |
+| Summon gravity | Go wild with the design. | https://pixabay.com/sound-effects/film-special-effects-sci-fi-weapon-recharge-reload-pulse-02-233846/ |
 
 ---
 
@@ -69,10 +69,10 @@
 
 | **Sound** | **Description** |
 |------------|-----------------|
-| Idle | Mumbling and incoherent ramblings that don’t make sense. |
-| Damaged | Yells of agony and suffering. |
-| Death | A scream that has no pain and loud audio, like their suffering is over. |
-| Footstep | slow out-of-phase steps |
+| Idle | Mumbling and incoherent ramblings that don’t make sense. | https://pixabay.com/sound-effects/people-human-male-crazy-mumbles-1-30950/ |
+| Damaged | Yells of agony and suffering. | https://pixabay.com/sound-effects/people-male-groan-of-pain-357971/ |
+| Death | A scream that has no pain and loud audio, like their suffering is over. | https://pixabay.com/sound-effects/people-male-horror-scream-08-352438/ |
+| Footstep | slow out-of-phase steps | https://pixabay.com/sound-effects/household-foot-steps-14426/ |
 
 ---
 
