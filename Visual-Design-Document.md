@@ -899,10 +899,23 @@ Instead of navigating a traditional menu, players interact with objects througho
 
 ### **The Cult leader**
 
-<img width="4000" height="3000" alt="642512423-2c8d7c73-e123-43f9-92f3-a9ac0c88b671" src="https://github.com/user-attachments/assets/1699c006-0c7c-4c2c-92f5-402e9d8f93e1" />
-<img width="4000" height="3000" alt="645195870-3ccbce6b-9151-42b2-bf1b-0871d00f0ed6" src="https://github.com/user-attachments/assets/8431a82a-bee3-475f-9a7e-f
-<img width="1557" height="973" alt="image" src="https://github.com/user-attachments/assets/f9dd6160-7c1c-48ee-9525-cb5a6dd96599" />
+<img width="4000" height="3000" alt="642512423-2c8d7c73-e123-43f9-92f3-a9ac0c88b671" src="" />
+<img width="4000" height="3000" alt="645195870-3ccbce6b-9151-42b2-bf1b-0871d00f0ed6" src="
+<img width="1557" height="973" alt="image" src="" />
 5f07e504073" />
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/1699c006-0c7c-4c2c-92f5-402e9d8f93e1" alt="Image 1" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/8431a82a-bee3-475f-9a7e-f" alt="Image 2" width="400">
+</td>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/11a05145-cc33-4ae7-8f58-e85a7d7fd5ec" alt="Image 3" width="400">
+</td>
+</tr>
 
 
 ### **The Assimilated AI**
