@@ -149,8 +149,8 @@
 
 # The stun gun emphasizes the gun part
 
-| **Sound** | **Description** |
-|------------|-----------------|
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
 | Charging | Electric static that builds up over time. | https://pixabay.com/sound-effects/technology-camera-shutter-and-flash-combined-6827/ |
 | Shoot | Boom | https://pixabay.com/sound-effects/film-special-effects-shoot-4-102361/ |
 | Projectile impact | The projectiles hitting a object or thing. | https://pixabay.com/sound-effects/technology-taser-38490/ |
