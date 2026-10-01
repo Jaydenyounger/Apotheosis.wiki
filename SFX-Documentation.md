@@ -2,42 +2,42 @@
 
 # Range Cultsman Sound
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Footsteps | Light steps |
-| Jump | Quick and brief |
-| Land from a jump or while falling | Light for shorter heights and heavy for higher heights |
-| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. |
-| Taking damage | A few variations of getting hit. |
-| Staggered | Heavy version of taking damage. Add some variations. |
-| Death | grunts and dying sounds. |
-| Curious (investigating) | Call out that something is wrong or they see something. |
-| Combat yelp (Initializing combat state) | Calling out that they see the player. |
-| Ready (Siege mode) | reign hell, firing at the player. |
-| Shoot | Weapons that are attached to firing at the player |
-| Disappointment (miss) | Short and subtle grunts of disappointment |
-| Celebration (hit) | Got em… |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Footsteps | Light steps | https://pixabay.com/sound-effects/film-special-effects-concrete-footsteps-6752/ |
+| Jump | Quick and brief | https://pixabay.com/sound-effects/film-special-effects-jump-landing-30946/ |
+| Land from a jump or while falling | Light for shorter heights and heavy for higher heights | https://pixabay.com/sound-effects/film-special-effects-jump-landing-30946/ |
+| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. | https://pixabay.com/sound-effects/people-heavy-breathing-14431/ |
+| Taking damage | A few variations of getting hit. | https://pixabay.com/sound-effects/film-special-effects-real-punches-and-slaps-32436/ |
+| Staggered | Heavy version of taking damage. Add some variations. | https://pixabay.com/sound-effects/people-male-groan-of-pain-357971/ |
+| Death | grunts and dying sounds. | https://pixabay.com/sound-effects/people-man-death-scream-186763/ |
+| Curious (investigating) | Call out that something is wrong or they see something. | https://pixabay.com/sound-effects/people-hmm-oh-6957/ |
+| Combat yelp (Initializing combat state) | Calling out that they see the player. | https://pixabay.com/sound-effects/people-epic-war-combat-scream-352707/ |
+| Ready (Siege mode) | reign hell, firing at the player. | https://pixabay.com/sound-effects/horror-monster-jump-scare-487829/ |
+| Shoot | Weapons that are attached to firing at the player | https://pixabay.com/sound-effects/film-special-effects-gun-shots-230534/ |
+| Disappointment (miss) | Short and subtle grunts of disappointment | https://pixabay.com/sound-effects/people-damn-it-323637/ |
+| Celebration (hit) | Got em… | https://pixabay.com/sound-effects/people-shouting-yeah-7043/ |
 
 ---
 
 # Heavy Cultsman Sound
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Footsteps | Heavy steps |
-| Jump | Slow and Heavy |
-| Land from a jump or while falling | Light for shorter heights and heavy for higher heights |
-| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. |
-| Taking damage | A few variations of getting hit. |
-| Staggered | Heavy version of taking damage. Add some variations. |
-| Death | grunts and dying sounds. |
-| Curious (investigating) | Call out that something is wrong or they see something. |
-| Combat yelp (Initializing combat state) | Calling out that they see the player. |
-| Disappointment (miss) | Short and subtle grunts of disappointment |
-| Celebration (hit) | Got em… |
-| Weapon Ready (Readying for a hit) | Breathing in and some vocal lines. |
-| Swing | Grunt and yell |
-| Slam | Impact from a hit. |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Footsteps | Heavy steps | https://pixabay.com/sound-effects/film-special-effects-robot-heavy-mechanical-footsteps-194039/ |
+| Jump | Slow and Heavy | https://pixabay.com/sound-effects/household-thump-105302/ |
+| Land from a jump or while falling | Light for shorter heights and heavy for higher heights | https://pixabay.com/sound-effects/film-special-effects-heavy-body-fall-352446/ |
+| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. | https://pixabay.com/sound-effects/people-disturbing-groans-and-grunts-26422/ |
+| Taking damage | A few variations of getting hit. | https://pixabay.com/sound-effects/people-man-in-some-light-pain-66030/ |
+| Staggered | Heavy version of taking damage. Add some variations. | https://pixabay.com/sound-effects/people-man-grunt-struggling-2-68927/ |
+| Death | grunts and dying sounds. | https://pixabay.com/sound-effects/horror-short-monster-scream-105026/ |
+| Curious (investigating) | Call out that something is wrong or they see something. | https://pixabay.com/sound-effects/horror-deep-monster-growl-86780/ |
+| Combat yelp (Initializing combat state) | Calling out that they see the player. | https://pixabay.com/sound-effects/nature-fenrir-roar-attack-possible-snarl-and-growl-through-03-432988/ |
+| Disappointment (miss) | Short and subtle grunts of disappointment | https://pixabay.com/sound-effects/horror-deer-grunt-472371/ |
+| Celebration (hit) | Got em… | https://pixabay.com/sound-effects/musical-evil-laugh-81648/ |
+| Weapon Ready (Readying for a hit) | Breathing in and some vocal lines. | https://pixabay.com/sound-effects/film-special-effects-creature-beam-attack-with-roar-4-482510/ |
+| Swing | Grunt and yell | https://pixabay.com/sound-effects/film-special-effects-powerful-bear-attack-with-roar-1-482524/ |
+| Slam | Impact from a hit. | https://pixabay.com/sound-effects/film-special-effects-big-hit-sound-effect-241416/ |
 
 ---
 
@@ -78,67 +78,67 @@
 
 # Cult Leader
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Teleport | go wild with the sound design. |
-| Death | One final line before disappearing into the ritual room, and one final sound before his death, one final line to cement him in our main character’s head. |
-| Taunt | When the player misses an attack, the cultist leader will look down on him. |
-| Activate platform | Raises his arm, and the environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. |
-| Attack | Manifesting projectiles that explode on impact. |
-| Footsteps | Normal steps |
-| Taking damage | A few variations of getting hit. |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Teleport | go wild with the sound design. | https://pixabay.com/sound-effects/film-special-effects-teleport-sound-46215/ |
+| Death | One final line before disappearing into the ritual room, and one final sound before his death, one final line to cement him in our main character’s head. | https://pixabay.com/sound-effects/film-special-effects-alien-cackle-99968/ |
+| Taunt | When the player misses an attack, the cultist leader will look down on him. | https://pixabay.com/sound-effects/horror-spooky-wizard-laugh-02-253265/ |
+| Activate platform | Raises his arm, and the environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. | https://pixabay.com/sound-effects/film-special-effects-stone-sliding-54021/ |
+| Attack | Manifesting projectiles that explode on impact. | https://pixabay.com/sound-effects/film-special-effects-magic-strike-5856/ |
+| Footsteps | Normal steps | https://pixabay.com/sound-effects/film-special-effects-stone-steps-6748/ |
+| Taking damage | A few variations of getting hit. | https://pixabay.com/sound-effects/horror-cry-of-pain-357978/ |
 
 ---
 
 # Perfect host
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Floating SFX | Distortions in the air. To be clear, the animations will show them floating in the air. |
-| Idle | Ancient and otherworld talking and mumbling. |
-| Shield damaged | Cracking, fracturing, and all things sci-fi. |
-| Death | The quiet desperation as the host clings to life. |
-| Taking damage | A few variations of getting hit. |
-| Teleport | go wild with the sound design. |
-| Activate platform | The environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. |
-| Summons help | Call for enemies |
-| Range attack | Barrage the player with explosive projectiles. |
-| Melee attack | Infuse energy into each attack and disperse it on hit. |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Floating SFX | Distortions in the air. To be clear, the animations will show them floating in the air. | https://pixabay.com/sound-effects/film-special-effects-distortion-29695/ |
+| Idle | Ancient and otherworld talking and mumbling. | https://pixabay.com/sound-effects/horror-drone-throat-singing-amp-booms-256198/ |
+| Shield damaged | Cracking, fracturing, and all things sci-fi. | https://pixabay.com/sound-effects/horror-glitch-sound-effect-450447/ |
+| Death | The quiet desperation as the host clings to life. | https://pixabay.com/sound-effects/film-special-effects-system-shutdown-63911/ |
+| Taking damage | A few variations of getting hit. | https://pixabay.com/sound-effects/film-special-effects-robot-taking-damage-98742/ |
+| Teleport | go wild with the sound design. | https://pixabay.com/sound-effects/film-special-effects-warp-sfx-6897/ |
+| Activate platform | The environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. | https://pixabay.com/sound-effects/film-special-effects-stone-tablets-scraping-and-grinding-sound-540353/ |
+| Summons help | Call for enemies | https://pixabay.com/sound-effects/horror-horror-robot-call-32053/ |
+| Range attack | Barrage the player with explosive projectiles. | https://pixabay.com/sound-effects/film-special-effects-cyber-laser-84916/ |
+| Melee attack | Infuse energy into each attack and disperse it on hit. | https://pixabay.com/sound-effects/film-special-effects-energy-charge-4-482504/ |
 
 ---
 
 # Cult General
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Footsteps | Heavy steps |
-| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. |
-| Taking damage | A few variations of getting hit. |
-| Weak Points hit and damaged | Metal breaking and followed by an electric burst. |
-| Death | grunts and dying sounds and maybe some vocal lines. |
-| Melee attack | Heavy, slow melee attacks that have a lot of weight. |
-| Gatlin gun attack | Whatever a Gatlin gun sounds like, but give it some build-up and a slow release. |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Footsteps | Heavy steps | https://pixabay.com/sound-effects/film-special-effects-footsteps-104420/ |
+| Idle | Light breathing, broken up some mumbling, maybe some vocal lines, and random human sounds. | https://pixabay.com/sound-effects/musical-low-chant-83889/ |
+| Taking damage | A few variations of getting hit. | https://pixabay.com/sound-effects/people-man-in-some-light-pain-66030/ |
+| Weak Points hit and damaged | Metal breaking and followed by an electric burst. | https://pixabay.com/sound-effects/film-special-effects-ignition-of-welding-torch-realistic-spark-and-flame-sound-effect-359573/ |
+| Death | grunts and dying sounds and maybe some vocal lines. | https://pixabay.com/sound-effects/film-special-effects-dramatic-death-collapse-352720/ |
+| Melee attack | Heavy, slow melee attacks that have a lot of weight. | https://pixabay.com/sound-effects/film-special-effects-jumping-on-wooden-plate-in-hall-34996/ |
+| Gatlin gun attack | Whatever a Gatlin gun sounds like, but give it some build-up and a slow release. | https://pixabay.com/sound-effects/film-special-effects-minigun-sound-effect-244784/ |
 
 ---
 
 # Player
 
-| **Sound** | **Description** |
-|------------|-----------------|
-| Running | Fast and heavier footsteps |
-| Taking damage | Short burst grunts and maybe some lines to follow up with. |
-| Walking | Slow and calm steps |
-| Crouch | Quiet and soft steps |
-| Death | Whatever a man sounds like when they are about to die. Might need some volunteers. |
-| Jump | Reaction from the main character. |
-| Land | feet slamming into the ground followed by a grunt. We need variations in low and high heights. |
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
+| Running | Fast and heavier footsteps | https://pixabay.com/sound-effects/film-special-effects-running-14658/ |
+| Taking damage | Short burst grunts and maybe some lines to follow up with. | https://pixabay.com/sound-effects/people-various-male-grunts-27448/ |
+| Walking | Slow and calm steps | https://pixabay.com/sound-effects/film-special-effects-walking-96582/ |
+| Crouch | Quiet and soft steps | https://pixabay.com/sound-effects/household-crawling-on-a-wooden-floor-70986/ |
+| Death | Whatever a man sounds like when they are about to die. Might need some volunteers. | https://pixabay.com/sound-effects/film-special-effects-death-sound-1-165630/ |
+| Jump | Reaction from the main character. | https://pixabay.com/sound-effects/people-grunt-106134/ |
+| Land | feet slamming into the ground followed by a grunt. We need variations in low and high heights. | https://pixabay.com/sound-effects/film-special-effects-land2-43790/ |
 
 ---
 
 # Shield
 
-| **Sound** | **Description** |
-|------------|-----------------|
+| **Sound** | **Description** | **Pixabay URL** |
+|------------|-----------------|-----------------|
 | Throw | A lot of force behind the throw, Wind getting pushed, and the player sounding like he went all out with the throw. |
 | Rebound | Sound from the shield hitting an object, and the shield's carrying force from impact and bouncing off. |
 | In the air | An idle sound of shield gliding in the air. |
