@@ -139,11 +139,11 @@
 
 | **Sound** | **Description** | **Pixabay URL** |
 |------------|-----------------|-----------------|
-| Throw | A lot of force behind the throw, Wind getting pushed, and the player sounding like he went all out with the throw. |
-| Rebound | Sound from the shield hitting an object, and the shield's carrying force from impact and bouncing off. |
-| In the air | An idle sound of shield gliding in the air. |
-| Hit | Hitting an enemy or target. |
-| Catch | The catch of a heavy and fast metal object. Go all out. |
+| Throw | A lot of force behind the throw, Wind getting pushed, and the player sounding like he went all out with the throw. | https://pixabay.com/sound-effects/film-special-effects-throw-metal-bucket-376704/ |
+| Rebound | Sound from the shield hitting an object, and the shield's carrying force from impact and bouncing off. | https://pixabay.com/sound-effects/film-special-effects-metal-hit-95-200424/ |
+| In the air | An idle sound of shield gliding in the air. | https://pixabay.com/sound-effects/film-special-effects-flying-blade-103343/ |
+| Hit | Hitting an enemy or target. | https://pixabay.com/sound-effects/film-special-effects-impact-on-metal-411695/ |
+| Catch | The catch of a heavy and fast metal object. Go all out. | https://pixabay.com/sound-effects/film-special-effects-metal-clang-284809/ |
 
 ---
 
@@ -151,11 +151,11 @@
 
 | **Sound** | **Description** |
 |------------|-----------------|
-| Charging | Electric static that builds up over time. |
-| Shoot | Boom |
-| Projectile impact | The projectiles hitting a object or thing. |
-| Electric effect | Electricity is bad for electronics. |
-| Can’t shoot | Some indication that you can not shoot. |
+| Charging | Electric static that builds up over time. | https://pixabay.com/sound-effects/technology-camera-shutter-and-flash-combined-6827/ |
+| Shoot | Boom | https://pixabay.com/sound-effects/film-special-effects-shoot-4-102361/ |
+| Projectile impact | The projectiles hitting a object or thing. | https://pixabay.com/sound-effects/technology-taser-38490/ |
+| Electric effect | Electricity is bad for electronics. | https://pixabay.com/sound-effects/film-special-effects-electricity-491772/ |
+| Can’t shoot | Some indication that you can not shoot. | https://pixabay.com/sound-effects/film-special-effects-error-sound-39539/ |
 
 ---
 
