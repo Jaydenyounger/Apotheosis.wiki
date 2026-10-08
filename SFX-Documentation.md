@@ -49,8 +49,8 @@
 | Idle | Mumbling and incoherent ramblings that don’t make sense. | https://pixabay.com/sound-effects/people-indistinct-deep-male-mumble-14786/ |
 | Damaged | Yells of agony and suffering. | https://pixabay.com/sound-effects/people-sfx-voice-grunts-male-close-midlength-1-82305/ |
 | Death | A scream that has no pain and loud audio, like their suffering is over. | https://pixabay.com/sound-effects/horror-falling-man-scream-450793/ |
-| Timestop start | Bassy sound that slows down to a halt. | https://pixabay.com/sound-effects/film-special-effects-stop-time-542403/ |
-| Timestop end | similar to time start, but in reverse. | https://pixabay.com/sound-effects/film-special-effects-cinematic-whoosh-reverse-2-235603/ |
+| Timestop start | Bassy sound that slows down to a halt. | https://pixabay.com/sound-effects/film-special-effects-stop-time-542403/ or CyberwavePack/Ambient/Waves/S_Dplr_Schift |
+| Timestop end | similar to time start, but in reverse. | https://pixabay.com/sound-effects/film-special-effects-cinematic-whoosh-reverse-2-235603/ or CyberwavePack/Ambient/Waves/S_Sub_Ptchsf |
 
 ---
 
@@ -94,13 +94,13 @@
 
 | **Sound** | **Description** | **Pixabay URL** |
 |------------|-----------------|-----------------|
-| Floating SFX | Distortions in the air. To be clear, the animations will show them floating in the air. | https://pixabay.com/sound-effects/film-special-effects-distortion-29695/ |
+| Floating SFX | Distortions in the air. To be clear, the animations will show them floating in the air. | https://pixabay.com/sound-effects/film-special-effects-distortion-29695/ or CyberwavePack/Sounds/S_Cyber |
 | Idle | Ancient and otherworld talking and mumbling. | https://pixabay.com/sound-effects/horror-drone-throat-singing-amp-booms-256198/ |
 | Shield damaged | Cracking, fracturing, and all things sci-fi. | https://pixabay.com/sound-effects/horror-glitch-sound-effect-450447/ |
 | Death | The quiet desperation as the host clings to life. | https://pixabay.com/sound-effects/film-special-effects-system-shutdown-63911/ |
 | Taking damage | A few variations of getting hit. | https://pixabay.com/sound-effects/film-special-effects-robot-taking-damage-98742/ |
 | Teleport | go wild with the sound design. | https://pixabay.com/sound-effects/film-special-effects-warp-sfx-6897/ |
-| Activate platform | The environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. | https://pixabay.com/sound-effects/film-special-effects-stone-tablets-scraping-and-grinding-sound-540353/ |
+| Activate platform | The environment reacts. Stone and rock clash together. Besides that, go crazy with the sound design. | https://pixabay.com/sound-effects/film-special-effects-stone-tablets-scraping-and-grinding-sound-540353/ or CyberwavePack/FX/Waves/S_Sfm_25 |
 | Summons help | Call for enemies | https://pixabay.com/sound-effects/horror-horror-robot-call-32053/ |
 | Range attack | Barrage the player with explosive projectiles. | https://pixabay.com/sound-effects/film-special-effects-cyber-laser-84916/ |
 | Melee attack | Infuse energy into each attack and disperse it on hit. | https://pixabay.com/sound-effects/film-special-effects-energy-charge-4-482504/ |
@@ -154,7 +154,7 @@
 | Charging | Electric static that builds up over time. | https://pixabay.com/sound-effects/technology-camera-shutter-and-flash-combined-6827/ |
 | Shoot | Boom | https://pixabay.com/sound-effects/film-special-effects-shoot-4-102361/ |
 | Projectile impact | The projectiles hitting a object or thing. | https://pixabay.com/sound-effects/technology-taser-38490/ |
-| Electric effect | Electricity is bad for electronics. | https://pixabay.com/sound-effects/film-special-effects-electricity-491772/ |
+| Electric effect | Electricity is bad for electronics. | https://pixabay.com/sound-effects/film-special-effects-electricity-491772/ or CyberwavePack/FX/Waves/S_Hfzipp_3 |
 | Can’t shoot | Some indication that you can not shoot. | https://pixabay.com/sound-effects/film-special-effects-error-sound-39539/ |
 
 ---
@@ -163,9 +163,9 @@
 
 | **Sound** | **Description** | **Pixabay URL** |
 |------------|-----------------|-----------------|
-| Option Hovered | When the player hovers over an option. | https://pixabay.com/sound-effects/film-special-effects-ui-sounds-pack-4-7-359742/ |
-| On option selected | When the player selects an option. | https://pixabay.com/sound-effects/film-special-effects-click-2-384920/ |
-| On option Unhovered | When the player stops hovering over an option. | https://pixabay.com/sound-effects/film-special-effects-ui-sounds-pack-4-2-359741/ |
+| Option Hovered | When the player hovers over an option. | https://pixabay.com/sound-effects/film-special-effects-ui-sounds-pack-4-7-359742/ or SciFiUISFX/Wavs/Clicks/Click_Stutter_High_Wav |
+| On option selected | When the player selects an option. | https://pixabay.com/sound-effects/film-special-effects-click-2-384920/ or SciFiUISFX/Wavs/Click_Combos/Click_Combo_Wav |
+| On option Unhovered | When the player stops hovering over an option. | https://pixabay.com/sound-effects/film-special-effects-ui-sounds-pack-4-2-359741/ or SciFiUISFX/Wavs/Clicks/Click_Stutter_Wav|
 
 ---
 
