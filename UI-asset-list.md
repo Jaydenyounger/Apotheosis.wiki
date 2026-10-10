@@ -63,9 +63,11 @@
 
 **Backdrop - Size: 442 x 32**
 <img width="892" height="75" alt="Health Bar Backdrop" src="https://github.com/user-attachments/assets/91801809-90d4-44f9-bbd5-fa19f86a5aef" />
+- Requires a fill and no fill image.
 
-**Shield Bar - Size: 442 x 32**
+**Health Bar - Size: 442 x 32**
 <img width="896" height="76" alt="Health Bar Health Bar" src="https://github.com/user-attachments/assets/22962826-a9e2-4503-94d8-c31d29531004" />
+- Requires a fill and no fill image.
 
 ### **Shield Bar**
 <img width="1026" height="104" alt="Shield Bar" src="https://github.com/user-attachments/assets/25555153-91dc-40a9-976d-19007978227f" />
@@ -75,9 +77,11 @@
 
 **Backdrop - Size: 442 x 32**
 <img width="1340" height="111" alt="Shield Bar Backdrop" src="https://github.com/user-attachments/assets/dc51fae0-76f6-4daf-a5ac-22eda355c9d6" />
+- Requires a fill and no fill image.
 
 **Shield Bar - Size: 442 x 32**
 <img width="1343" height="115" alt="Shield Bar Shield Bar" src="https://github.com/user-attachments/assets/561c9f14-d5d2-44a7-8c72-ce14cb313f3c" />
+- Requires a fill and no fill image.
 
 ### **Defense Bar**
 
