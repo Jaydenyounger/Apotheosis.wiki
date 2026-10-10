@@ -84,7 +84,7 @@
 - Requires a fill and no fill image.
 
 ### **Defense Bar**
-
+- Same sizes and elements as the previous 2 elements but the scale of the UI is compressed, do not overcomplicate it. 
 
 ---
 
