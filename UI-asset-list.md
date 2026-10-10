@@ -53,6 +53,35 @@
   <img width="690" alt="Basic Enemy UI" src="https://github.com/user-attachments/assets/ed0b1266-855e-404b-bd85-8c00a3b5d0dc" />
 </p>
 
+## Elements
+
+### **Health Bar**
+<img width="916" height="94" alt="Health Bar" src="https://github.com/user-attachments/assets/4e01691e-89b2-4379-a200-ef6344622ca2" />
+
+**Background - Size: 450 x 40**
+<img width="1026" height="102" alt="Shield Bar Background" src="https://github.com/user-attachments/assets/7a2e81f2-2716-4e72-a471-df1bef1d087a" />
+
+**Backdrop - Size: 442 x 32**
+<img width="892" height="75" alt="Health Bar Backdrop" src="https://github.com/user-attachments/assets/91801809-90d4-44f9-bbd5-fa19f86a5aef" />
+
+**Shield Bar - Size: 442 x 32**
+<img width="896" height="76" alt="Health Bar Health Bar" src="https://github.com/user-attachments/assets/22962826-a9e2-4503-94d8-c31d29531004" />
+
+### **Shield Bar**
+<img width="1026" height="104" alt="Shield Bar" src="https://github.com/user-attachments/assets/25555153-91dc-40a9-976d-19007978227f" />
+
+**Background - Size: 450 x 40**
+<img width="1026" height="102" alt="Shield Bar Background" src="https://github.com/user-attachments/assets/d1ac1614-6dee-478b-a5ef-2b0d9985b55e" />
+
+**Backdrop - Size: 442 x 32**
+<img width="1340" height="111" alt="Shield Bar Backdrop" src="https://github.com/user-attachments/assets/dc51fae0-76f6-4daf-a5ac-22eda355c9d6" />
+
+**Shield Bar - Size: 442 x 32**
+<img width="1343" height="115" alt="Shield Bar Shield Bar" src="https://github.com/user-attachments/assets/561c9f14-d5d2-44a7-8c72-ce14cb313f3c" />
+
+### **Defense Bar**
+
+
 ---
 
 # Boss Enemy UI
