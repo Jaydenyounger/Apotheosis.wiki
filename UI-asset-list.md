@@ -98,6 +98,20 @@
   <img width="1000" alt="Boss UI" src="https://github.com/user-attachments/assets/f798f9b1-b71b-45cf-8cb3-92c5bcc59ec8" />
 </p>
 
+## Elements
+
+**Background Box - Size:  1400 x 40**
+<img width="940" height="33" alt="BG-HB" src="https://github.com/user-attachments/assets/b2a7edba-e6b6-442e-b8e1-cde591eea15c" />
+
+**Health Bar - Size:  1400 x 40  - Need a fill and no fill image**
+<img width="940" height="33" alt="BG-HB" src="https://github.com/user-attachments/assets/b2a7edba-e6b6-442e-b8e1-cde591eea15c" />
+
+**Shield Bar - Size:  1400 x 40  - Need a fill and no fill image**
+<img width="892" height="87" alt="SB" src="https://github.com/user-attachments/assets/d15d858c-67d7-4d49-878a-a6014cd885be" />
+
+"Defense Bar - Size:  1400 x 7  - Need a fill and no fill image"
+<img width="778" height="56" alt="DB" src="https://github.com/user-attachments/assets/6f4f0013-7aac-4d35-a780-c4bb6246b912" />
+
 ---
 
 # Player Menu
