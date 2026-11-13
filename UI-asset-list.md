@@ -179,5 +179,18 @@ Buttons are shared under 1 class and are used in every menu. For scope reasons, 
 </p>
 
 ## Design
+- The buttons do not need to be design, we will be using the default design made earlier in design. 
+- The main menu background will bounded by 3840 × 2160 pixels.
+- The design of the death menu must correlate to the design principals and color pallet I have established for definitive works that I have made. 
+
+<p align="center">
+  <img width="1200" alt="Button" src="https://github.com/user-attachments/assets/7f147e3d-7cfa-4204-976e-0ae2d0198c0d" />
+</p>
+
+<p align="center">
+  <img width="1200" alt="Button" src="https://github.com/user-attachments/assets/8bf16e1d-96d3-4d4d-9eec-c5a6151eebf3" />
+</p>
+
+- 
 
 
