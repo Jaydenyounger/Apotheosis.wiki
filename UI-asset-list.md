@@ -191,6 +191,7 @@ Buttons are shared under 1 class and are used in every menu. For scope reasons, 
   <img width="1200" alt="Button" src="https://github.com/user-attachments/assets/8bf16e1d-96d3-4d4d-9eec-c5a6151eebf3" />
 </p>
 
-- 
+- **Note for Erielle**, You have full creative control on how the death menu looks and is ordered. I was mostly fucking around and testing the animation system. The only thing I ask is follow the design and color pallet I have chosen, I am open to for you try something, just let me know.
+- There are no definitive sizes for each element, but if you have elements that are moving around or have a separate animation. You will need to have those elements as separate images that are 3840 × 2160 pixels.
 
 
