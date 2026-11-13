@@ -169,3 +169,15 @@ Buttons are shared under 1 class and are used in every menu. For scope reasons, 
 
 **Lower progress Image - Size: 392 x 6.4 - Need a fill and no fill image**
 <img width="1032" height="133" alt="B_l-PS" src="https://github.com/user-attachments/assets/36a29871-b1e3-4a8d-b7f9-fa03690177e7" />
+
+---
+
+# Player Death Menu
+
+<p align="center">
+  <img width="1200" alt="Button" src="https://github.com/user-attachments/assets/5ecadb54-2d92-480c-a267-f1061b1a43ee" />
+</p>
+
+## Design
+
+
