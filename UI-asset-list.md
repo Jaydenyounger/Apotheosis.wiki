@@ -195,3 +195,4 @@ Buttons are shared under 1 class and are used in every menu. For scope reasons, 
 - There are no definitive sizes for each element, but if you have elements that are moving around or have a separate animation. You will need to have those elements as separate images that are 3840 × 2160 pixels.
 
 
+<img width="1604" height="137" alt="color" src="https://github.com/user-attachments/assets/d0cde3d9-e75c-41f7-8631-337d24543f07" />
